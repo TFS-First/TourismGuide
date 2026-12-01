@@ -12,6 +12,7 @@
     'graeco-roman/lecture-09',
     'graeco-roman/lecture-10',
     'graeco-roman/lecture-11',
+    'history/lecture-01',
     'history/lecture-02',
     'history/lecture-03',
     'history/lecture-04',
