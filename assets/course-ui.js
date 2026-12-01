@@ -1,5 +1,96 @@
 (() => {
   const questionsUrl = new URL('./course-questions.js', document.currentScript.src);
+  const LECTURE_AUDIO_KEYS = new Set([
+    'graeco-roman/lecture-01',
+    'graeco-roman/lecture-02',
+    'graeco-roman/lecture-03',
+    'graeco-roman/lecture-04',
+    'graeco-roman/lecture-05',
+    'graeco-roman/lecture-06',
+    'graeco-roman/lecture-07',
+    'graeco-roman/lecture-08',
+    'graeco-roman/lecture-09',
+    'graeco-roman/lecture-10',
+    'graeco-roman/lecture-11',
+    'history/lecture-02',
+    'history/lecture-03',
+    'history/lecture-04',
+    'history/lecture-05',
+    'history/lecture-06',
+    'islamic-history/lecture-01',
+    'islamic-history/lecture-02',
+    'islamic-history/lecture-03',
+    'islamic-history/lecture-04',
+    'modern-history/lecture-01',
+    'modern-history/lecture-02',
+    'modern-history/lecture-03',
+    'modern-history/lecture-04',
+    'modern-history/lecture-05',
+  ]);
+
+  const addAudioSummary = () => {
+    const match = location.pathname.match(/\/(history|graeco-roman|islamic-history|modern-history)\/(lecture-\d+)\.html$/);
+    const main = document.querySelector('main');
+    if (!match || !main) return;
+    const key = `${match[1]}/${match[2]}`;
+    if (!LECTURE_AUDIO_KEYS.has(key) || document.getElementById('audio-summary')) return;
+
+    const audioUrl = new URL(`./audio/lectures/${match[1]}-${match[2]}.mp3`, questionsUrl);
+    const section = document.createElement('section');
+    section.id = 'audio-summary';
+    section.className = 'course-audio-summary';
+    section.setAttribute('aria-label', 'ملخص الدرس الصوتي');
+    section.setAttribute('dir', 'rtl');
+
+    const header = document.createElement('div');
+    header.className = 'course-audio-head';
+
+    const titleWrap = document.createElement('div');
+    titleWrap.className = 'course-audio-title-wrap';
+
+    const badge = document.createElement('span');
+    badge.className = 'course-audio-badge';
+    badge.setAttribute('aria-hidden', 'true');
+    badge.textContent = '🎧';
+
+    const textGroup = document.createElement('div');
+    const heading = document.createElement('h3');
+    heading.textContent = 'ملخص الدرس الصوتي';
+    const subtitle = document.createElement('p');
+    subtitle.textContent = 'استمع إلى ملخص صوتي مركّز لأهم محاور المحاضرة';
+    textGroup.append(heading, subtitle);
+    titleWrap.append(badge, textGroup);
+
+    const speedGroup = document.createElement('div');
+    speedGroup.className = 'course-audio-speeds';
+    speedGroup.setAttribute('role', 'group');
+    speedGroup.setAttribute('aria-label', 'سرعة التشغيل');
+
+    const audio = document.createElement('audio');
+    audio.className = 'course-audio-player';
+    audio.controls = true;
+    audio.preload = 'metadata';
+    audio.setAttribute('dir', 'ltr');
+    audio.src = audioUrl.href;
+
+    for (const rate of [1, 1.25, 1.5, 2]) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.textContent = `${rate}×`;
+      btn.setAttribute('aria-pressed', String(rate === 1));
+      btn.addEventListener('click', () => {
+        audio.playbackRate = rate;
+        speedGroup.querySelectorAll('button').forEach(b => {
+          b.setAttribute('aria-pressed', String(b === btn));
+        });
+      });
+      speedGroup.append(btn);
+    }
+
+    header.append(titleWrap, speedGroup);
+    section.append(header, audio);
+    main.prepend(section);
+  };
   const addSelfTests = async () => {
     const quiz = document.querySelector('#quiz > details.course-fold > .course-fold-body');
     const match = location.pathname.match(/\/(history|graeco-roman|islamic-history|modern-history)\/(lecture-\d+)\.html$/);
@@ -106,6 +197,7 @@
   };
   window.addEventListener('hashchange', revealHash);
   window.addEventListener('DOMContentLoaded', () => {
+    addAudioSummary();
     addSelfTests();
     document.querySelectorAll('p, h1, h2, h3, h4, h5, h6, small, span').forEach(element => {
       if (element.children.length) return;
