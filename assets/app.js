@@ -10106,7 +10106,7 @@ const LandingHero = ({
     gap: '10px'
   }
 }, /*#__PURE__*/React.createElement("a", {
-  href: "portal.html",
+  href: "../portal.html",
   className: "nile-nav-cta",
   style: {
     display: 'inline-flex',
@@ -10117,7 +10117,7 @@ const LandingHero = ({
     color: '#1e757c',
     fontWeight: 'bold'
   }
-}, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, "\u0628\u0648\u0627\u0628\u0629 \u0633\u064A\u0627\u062D\u0629 2026")), /*#__PURE__*/React.createElement("button", {
+}, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, "\u062F\u0644\u064A\u0644 \u0627\u0644\u0633\u064A\u0627\u062D\u0629")), /*#__PURE__*/React.createElement("button", {
   className: "nile-nav-cta",
   onClick: onStart
 }, "\u0627\u062F\u062E\u0644 \u0639\u0627\u0644\u0645 \u0627\u0644\u0623\u062C\u062F\u0627\u062F \u2190"))), /*#__PURE__*/React.createElement("main", {
@@ -10137,7 +10137,7 @@ const LandingHero = ({
   className: "nile-sample",
   onClick: () => onSelectTab('learn')
 }, "\u0627\u0633\u062A\u0643\u0634\u0641 \u0627\u0644\u0631\u0645\u0648\u0632"), /*#__PURE__*/React.createElement("a", {
-  href: "portal.html",
+  href: "../portal.html",
   style: {
     display: 'inline-flex',
     alignItems: 'center',
@@ -10157,8 +10157,8 @@ const LandingHero = ({
 }, /*#__PURE__*/React.createElement("span", null, "\u2727"), " \u062E\u062F \u0623\u0648\u0644 \u062E\u0637\u0648\u0629. \u0643\u0644 \u062D\u0643\u0627\u064A\u0629 \u0639\u0638\u064A\u0645\u0629 \u0628\u062F\u0623\u062A \u0628\u0631\u0645\u0632.")), /*#__PURE__*/React.createElement("div", {
   className: "nile-art"
 }, /*#__PURE__*/React.createElement("img", {
-  src: "assets/nile-hero.webp",
-  srcSet: "assets/nile-hero-640.webp 640w, assets/nile-hero.webp 1122w",
+  src: "../assets/nile-hero.webp",
+  srcSet: "../assets/nile-hero-640.webp 640w, ../assets/nile-hero.webp 1122w",
   sizes: "(max-width:480px) calc(100vw - 44px), (max-width:900px) 490px, (max-width:1400px) 44vw, 570px",
   width: "1122",
   height: "1402",
