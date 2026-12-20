@@ -24,6 +24,8 @@
     'islamic-history/lecture-04',
     'islamic-history/lecture-05',
     'islamic-history/lecture-06',
+    'islamic-history/lecture-07',
+    'islamic-history/lecture-08',
     'modern-history/lecture-01',
     'modern-history/lecture-02',
     'modern-history/lecture-03',
