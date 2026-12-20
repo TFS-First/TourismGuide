@@ -11157,6 +11157,7 @@ function MainApp() {
     });
   }
   const sortedHieroglyphs = [...hieroglyphsData].sort((a, b) => a.step - b.step);
+  const portalHref = typeof window !== 'undefined' && window?.location?.pathname?.includes('/ancient-egyptian-language') ? '../portal.html' : 'portal.html';
   return /*#__PURE__*/React.createElement("div", {
     dir: "rtl",
     className: `study-shell min-h-screen text-slate-900 font-sans ${selectedSign ? "study-sign-shell" : "pb-12"} ${quickSearchOpen ? "study-search-open" : ""}`
@@ -11177,29 +11178,54 @@ function MainApp() {
     className: "study-wordmark"
   }, "ANCIENT EGYPTIAN"))), /*#__PURE__*/React.createElement("span", {
     className: "study-context"
-  }, "\u0631\u062D\u0644\u062A\u0643 \u0644\u0641\u0647\u0645 \u0644\u063A\u0629 \u0627\u0644\u0623\u062C\u062F\u0627\u062F"), /*#__PURE__*/React.createElement("button", {
+  }, "\u0631\u062D\u0644\u062A\u0643 \u0644\u0641\u0647\u0645 \u0644\u063A\u0629 \u0627\u0644\u0623\u062C\u062F\u0627\u062F"), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2 shrink-0"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: portalHref,
+    className: "study-home",
+    title: "\u0627\u0644\u0627\u0646\u062A\u0642\u0627\u0644 \u0644\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u0645\u0648\u0627\u062F"
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true"
+  }, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, "\u0627\u0644\u0645\u0648\u0627\u062F")), /*#__PURE__*/React.createElement("button", {
     onClick: handleReturnToLanding,
     className: "study-home",
     title: "\u0627\u0644\u0639\u0648\u062F\u0629 \u0644\u0644\u0648\u0627\u062C\u0647\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"
   }, /*#__PURE__*/React.createElement(Icon, {
     name: "Home",
-    size: 17
-  }), /*#__PURE__*/React.createElement("span", null, "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"), /*#__PURE__*/React.createElement("span", {
-    "aria-hidden": "true"
-  }, "\u2197"))), /*#__PURE__*/React.createElement("div", {
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", null, "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629")))), /*#__PURE__*/React.createElement("div", {
     className: "study-tab-row"
-  }, /*#__PURE__*/React.createElement("nav", {
+  }, compactNav && /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-1.5 shrink-0"
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: handleReturnToLanding,
+    className: "study-home-compact",
+    title: "\u0627\u0644\u0639\u0648\u062F\u0629 \u0644\u0644\u0648\u0627\u062C\u0647\u0629 \u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "Home",
+    size: 16
+  }), /*#__PURE__*/React.createElement("span", {
+    className: "hidden md:inline"
+  }, "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629")), /*#__PURE__*/React.createElement("a", {
+    href: portalHref,
+    className: "study-home-compact",
+    title: "\u0627\u0644\u0627\u0646\u062A\u0642\u0627\u0644 \u0644\u0628\u0648\u0627\u0628\u0629 \u0627\u0644\u0645\u0648\u0627\u062F"
+  }, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true"
+  }, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", {
+    className: "hidden lg:inline"
+  }, "\u0627\u0644\u0645\u0648\u0627\u062F"))), /*#__PURE__*/React.createElement("nav", {
     className: "study-tabs",
     "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u062A\u0637\u0628\u064A\u0642"
   }, [{
     id: 'intro',
     icon: 'BookOpen',
-    label: 'المقدمة: اللغة والخطوط',
+    label: 'المقدمة والخطوط',
     mobileLabel: 'تمهيد'
   }, {
     id: 'learn',
     icon: 'Compass',
-    label: 'مسار التعلم والرموز',
+    label: 'الرموز والحروف',
     mobileLabel: 'الرموز'
   }, {
     id: 'vocab',
@@ -11214,7 +11240,7 @@ function MainApp() {
   }, {
     id: 'exercises',
     icon: 'Award',
-    label: 'التدريبات والاختبارات',
+    label: 'التدريبات والاختبار',
     mobileLabel: 'التدريبات'
   }].map(tab => /*#__PURE__*/React.createElement("button", {
     key: tab.id,

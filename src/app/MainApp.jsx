@@ -178,6 +178,7 @@ function MainApp() {
   }
 
   const sortedHieroglyphs = [...hieroglyphsData].sort((a, b) => a.step - b.step);
+  const portalHref = typeof window !== 'undefined' && window?.location?.pathname?.includes('/ancient-egyptian-language') ? '../portal.html' : 'portal.html';
 
   return (
     <div dir="rtl" className={`study-shell min-h-screen text-slate-900 font-sans ${selectedSign ? "study-sign-shell" : "pb-12"} ${quickSearchOpen ? "study-search-open" : ""}`}>
@@ -187,16 +188,25 @@ function MainApp() {
             <div className="study-topbar" aria-hidden={compactNav} inert={compactNav ? "" : undefined}>
               <div className="study-identity"><span className="study-emblem" aria-hidden="true">𓆣</span><div><h1>المصرية القديمة</h1><span className="study-wordmark">ANCIENT EGYPTIAN</span></div></div>
               <span className="study-context">رحلتك لفهم لغة الأجداد</span>
-              <button onClick={handleReturnToLanding} className="study-home" title="العودة للواجهة الرئيسية"><Icon name="Home" size={17} /><span>الرئيسية</span><span aria-hidden="true">↗</span></button>
+              <div className="flex items-center gap-2 shrink-0">
+                <a href={portalHref} className="study-home" title="الانتقال لبوابة المواد"><span aria-hidden="true">🏛️</span><span>المواد</span></a>
+                <button onClick={handleReturnToLanding} className="study-home" title="العودة للواجهة الرئيسية"><Icon name="Home" size={16} /><span>الرئيسية</span></button>
+              </div>
             </div>
             <div className="study-tab-row">
+            {compactNav && (
+              <div className="flex items-center gap-1.5 shrink-0">
+                <button onClick={handleReturnToLanding} className="study-home-compact" title="العودة للواجهة الرئيسية"><Icon name="Home" size={16} /><span className="hidden md:inline">الرئيسية</span></button>
+                <a href={portalHref} className="study-home-compact" title="الانتقال لبوابة المواد"><span aria-hidden="true">🏛️</span><span className="hidden lg:inline">المواد</span></a>
+              </div>
+            )}
             <nav className="study-tabs" aria-label="أقسام التطبيق">
               {[
-                { id: 'intro', icon: 'BookOpen', label: 'المقدمة: اللغة والخطوط', mobileLabel: 'تمهيد' },
-                { id: 'learn', icon: 'Compass', label: 'مسار التعلم والرموز', mobileLabel: 'الرموز' },
+                { id: 'intro', icon: 'BookOpen', label: 'المقدمة والخطوط', mobileLabel: 'تمهيد' },
+                { id: 'learn', icon: 'Compass', label: 'الرموز والحروف', mobileLabel: 'الرموز' },
                 { id: 'vocab', icon: 'Search', label: 'قاموس الكلمات', mobileLabel: 'الكلمات' },
                 { id: 'grammar', icon: 'FileText', label: 'القواعد النحوية', mobileLabel: 'القواعد' },
-                { id: 'exercises', icon: 'Award', label: 'التدريبات والاختبارات', mobileLabel: 'التدريبات' }
+                { id: 'exercises', icon: 'Award', label: 'التدريبات والاختبار', mobileLabel: 'التدريبات' }
               ].map(tab => (
                 <button key={tab.id} onClick={() => handleTabChange(tab.id)} aria-current={activeTab === tab.id ? 'page' : undefined} className={`study-tab ${activeTab === tab.id ? 'is-active' : ''}`}>
                   <Icon name={tab.icon} size={19} /><span className="study-tab-label">{tab.label}</span><span className="study-tab-mobile">{tab.mobileLabel}</span>
