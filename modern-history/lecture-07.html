@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحاضرة ٧: مصر في ظل خلفاء محمد علي (عباس وسعيد) — تاريخ مصر الحديث — دليل السياحة</title>
+  <meta name="description" content="المحاضرة السابعة من مقرر تاريخ مصر الحديث والمعاصر (المستوى الرابع) - قسم الإرشاد السياحي. عهد عباس باشا الأول (1848-1854م) وعهد محمد سعيد باشا (1854-1863م) وقناة السويس واللائحة السعيدية وبداية المديونية." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Cinzel:wght@600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 500: '#f43f5e',
+              600: '#e11d48', 700: '#be123c', 800: '#9f1239', 900: '#881337', 950: '#4c0519',
+            },
+            imperial: {
+              50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 500: '#f59e0b',
+              600: '#d97706', 700: '#b45309', 800: '#92400e', 900: '#78350f',
+            },
+            papyrus: {
+              50: '#fdfbf7', 100: '#faf5ea', 200: '#f4ebd4', 300: '#ebd9b4',
+              400: '#d8bd85', 500: '#c5a360', 800: '#644e27', 900: '#413217',
+            }
+          },
+          fontFamily: { cairo: ['Cairo', 'sans-serif'], cinzel: ['Cinzel', 'serif'], amiri: ['Amiri', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { font-family: 'Cairo', sans-serif; overflow-x: hidden; max-width: 100vw; background-color: #faf6f2; color: #1e293b; }
+    .hero-title, .hero-title * { line-height: 1.65 !important; }
+    p, .leading-relaxed { line-height: 2.05 !important; }
+    .royal-gradient { background: linear-gradient(135deg, #881337 0%, #be123c 50%, #b45309 100%); }
+    .card-hover { transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 16px 30px -10px rgba(136, 19, 55, 0.2); }
+    .story-box { background: #ffffff; border-right: 4px solid #be123c; }
+    .vocab-card { transition: all 0.2s ease; }
+    .vocab-card:hover { background-color: #ffffff; border-color: #be123c; box-shadow: 0 6px 16px -4px rgba(190, 18, 60, 0.2); }
+    ::-webkit-scrollbar { width: 8px; height: 0px; }
+    ::-webkit-scrollbar:horizontal { height: 0px !important; display: none !important; }
+    ::-webkit-scrollbar-thumb:horizontal { display: none !important; }
+    ::-webkit-scrollbar-track { background: #faf5ea; }
+    ::-webkit-scrollbar-thumb { background: #be123c; border-radius: 4px; }
+  </style>
+  <link rel="stylesheet" href="../assets/course-ui.css">
+</head>
+<body class="selection:bg-royal-100 selection:text-royal-950 min-h-screen flex flex-col">
+
+  <!-- Unified Navigation Header -->
+  <header class="course-header sticky top-0 z-50 bg-[#faf5ea]/90 backdrop-blur-md border-b border-[#ad8b5025] transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 text-right group flex-shrink-0">
+        <span class="text-2xl sm:text-3xl leading-none group-hover:scale-105 transition-transform">👑</span>
+        <div>
+          <b class="text-sm sm:text-base font-bold block text-slate-800 leading-tight">تاريخ مصر الحديث والمعاصر</b>
+          <small class="text-[9px] sm:text-[10px] tracking-[2px] uppercase block mt-0.5 font-semibold text-[#9b7949]">MODERN & CONTEMPORARY EGYPT</small>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]">
+        <a href="index.html" class="hover:text-rose-700 transition">فهرس المحاضرات</a>
+        <a href="#succession" class="hover:text-rose-700 transition">انتقال الحكم</a>
+        <a href="#abbas" class="hover:text-rose-700 transition">عباس الأول</a>
+        <a href="#said" class="hover:text-rose-700 transition">محمد سعيد</a>
+        <a href="#vocabulary" class="hover:text-rose-700 transition flex items-center gap-1"><span>📖</span><span>قاموس المرشد</span></a>
+        <a href="#quiz" class="hover:text-rose-700 transition flex items-center gap-1"><span>🎯</span><span>الأسئلة والمقالي</span></a>
+      </nav>
+
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 border border-[#b89a674f] px-3 py-1.5 rounded-full text-xs font-bold text-slate-700 bg-white/70 hover:bg-white hover:text-rose-700 shadow-sm transition">
+          <span>👑</span><span>فهرس المادة</span>
+        </a>
+        <a href="../portal.html" class="inline-flex items-center gap-1.5 border border-[#b89a674f] px-3.5 py-1.5 rounded-full text-xs font-bold text-[#6d593a] bg-white/70 hover:bg-white hover:text-rose-700 shadow-sm transition">
+          <span>🏛️</span><span class="hidden sm:inline">بوابة دليل السياحة</span><span>←</span>
+        </a>
+      </div>
+    </div>
+
+    <details class="course-mobile-nav">
+      <summary>تنقل بين المواد والمحاضرات</summary>
+      <nav class="course-mobile-nav-links" aria-label="تنقل المواد">
+        <a href="../portal.html">بوابة المواد</a>
+        <a href="../ancient-egyptian-language/index.html">اللغة المصرية القديمة</a>
+        <a href="index.html">فهرس المحاضرات</a>
+        <a href="../history/index.html">تاريخ مصر القديمة</a>
+        <a href="../graeco-roman/index.html">اليوناني والروماني</a>
+        <a href="../islamic-history/index.html">التاريخ الإسلامي</a>
+        <span class="course-axis-title">محاور الدرس</span>
+        <a href="#succession">فرمان 1841 وانتقال الحكم</a>
+        <a href="#abbas">أولاً: عباس باشا الأول (1848–1854م)</a>
+        <a href="#said">ثانياً: محمد سعيد باشا (1854–1863م)</a>
+        <a href="#vocabulary">📖 قاموس المرشد</a>
+        <a href="#guide-briefing">🎙️ شرح المرشد بالإنجليزية</a>
+        <a href="#quiz">🎯 الأسئلة والمقالي</a>
+      </nav>
+    </details>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="relative overflow-hidden py-12 sm:py-16 border-b border-papyrus-300 bg-gradient-to-b from-papyrus-100 via-white to-papyrus-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6 pb-6 border-b border-papyrus-200">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-royal-900 text-amber-300 flex items-center justify-center font-bold text-lg shadow">👑</div>
+          <div>
+            <span class="text-xs font-bold text-slate-500 block">جامعة 6 أكتوبر — كلية السياحة والفنادق — قسم الإرشاد السياحي</span>
+            <span class="text-sm font-extrabold text-royal-950">مقرر: تاريخ مصر الحديث والمعاصر (إعداد د./ حسين السيد)</span>
+          </div>
+        </div>
+        <div class="inline-flex items-center gap-2 bg-rose-100 border border-rose-300 text-rose-900 px-3.5 py-1.5 rounded-full text-xs font-extrabold">
+          <span>✨</span><span>المحاضرة السابعة: مصر في ظل خلفاء محمد علي</span>
+        </div>
+      </div>
+
+      <!-- Exam Scope Notice -->
+      <div class="mb-6 bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl leading-none">📝</span>
+          <div class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+            <strong class="font-black block text-amber-900">تحديد الامتحان والأسئلة المقالية:</strong>
+            تندرج هذه المحاضرة ضمن محور <strong>«الحملة الفرنسية ومحمد علي وخلفاؤه» (المحاضرات ٤–٧)</strong>؛ ويأتي عليه <strong>سؤالان مقاليان</strong> في الامتحان من أي جزء داخل هذه المحاضرات.
+          </div>
+        </div>
+        <a href="#quiz" class="flex-shrink-0 inline-flex items-center gap-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition">
+          <span>عرض الأسئلة المقالية والموضوعية</span><span>↓</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 text-right space-y-4">
+          <span class="text-xs font-black text-imperial-700 tracking-widest uppercase block font-cinzel">EGYPT UNDER MUHAMMAD ALI'S SUCCESSORS</span>
+
+          <h2 class="hero-title text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-normal">
+            <span class="block mb-2">مصر في ظل خلفاء محمد علي</span>
+            <span class="block text-transparent bg-clip-text bg-gradient-to-l from-royal-800 via-royal-600 to-imperial-700 pb-1">
+              عباس الأول (1848–1854م) ومحمد سعيد باشا (1854–1863م)
+            </span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">
+            يبدأ عصر خلفاء محمد علي عام 1848م بعد مرضه ووفاة إبراهيم باشا سريعاً، ليتولى عباس باشا الأول ثم محمد سعيد باشا وفقاً لفرمان 1841م. بين تفكيك مؤسسات النهضة في عهد عباس، وإصلاحات اللائحة السعيدية وامتياز قناة السويس وفخ المديونية في عهد سعيد.
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-center">
+            <a href="#succession" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">📜</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">القاعدة القانونية</span>
+              <span class="text-xs font-black text-royal-800">فرمان 1841م</span>
+            </a>
+            <a href="#abbas" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">🚂</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">1848–1854م</span>
+              <span class="text-xs font-black text-royal-800">عباس باشا الأول</span>
+            </a>
+            <a href="#said" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">🚢</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">1854–1863م</span>
+              <span class="text-xs font-black text-royal-800">محمد سعيد وقناة السويس</span>
+            </a>
+            <a href="#quiz" class="bg-rose-50 p-3 rounded-xl border border-rose-200 card-hover block">
+              <span class="text-lg block mb-0.5">🎯</span>
+              <span class="text-[11px] text-rose-800 font-semibold block">المراجعة والامتحان</span>
+              <span class="text-xs font-black text-rose-950">الأسئلة والمقالي ←</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col items-center justify-center">
+          <div class="bg-gradient-to-tr from-royal-950 to-royal-800 p-6 rounded-3xl text-white shadow-xl border-2 border-amber-300/40 w-full max-w-sm text-center">
+            <span class="text-3xl mb-2 block">🚢</span>
+            <h3 class="text-lg font-black font-cinzel text-amber-300 mb-1">1848 – 1863</h3>
+            <p class="text-xs text-royal-200 mb-4">أبرز محطات عهدي عباس وسعيد</p>
+            <div class="text-right text-xs space-y-2 bg-royal-950/60 p-3.5 rounded-xl border border-royal-700">
+              <div class="flex items-center justify-between"><span class="text-slate-300">أول خط سكة حديد (القاهرة–الإسكندرية):</span><span class="font-bold text-amber-300">1852م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">حرب القرم ولقب «العزيز»:</span><span class="font-bold text-amber-300">1853–1856م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">امتيازا قناة السويس:</span><span class="font-bold text-amber-300">1854 و1856م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">اللائحة السعيدية:</span><span class="font-bold text-amber-300">1858م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">قرض أوبنهايم الرسمي:</span><span class="font-bold text-amber-300">1862م</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+    <!-- Guide Briefing -->
+    <section id="guide-briefing" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">للاستزادة: شرح المرشد السياحي بالإنجليزية</summary>
+        <div class="course-fold-body" dir="ltr" style="text-align: left">
+          <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white rounded-3xl p-6 sm:p-8 shadow-xl border-2 border-amber-500/40 space-y-4 font-sans text-xs sm:text-sm text-slate-200 leading-relaxed">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-700/80">
+              <span class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-xl shadow flex-shrink-0">🎙️</span>
+              <div>
+                <span class="text-[10px] sm:text-xs text-amber-300 font-bold tracking-widest uppercase block">TOUR GUIDE SPOKEN SCRIPT</span>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">From Abbas I to Muhammad Said: Railways, the Suez Canal & Early Debt</h4>
+              </div>
+            </div>
+            <p>
+              "Following Muhammad Ali's illness in 1848 and the untimely death of his son Ibrahim Pasha after just three months, rule passed under the <strong class="text-amber-300">1841 Firman</strong> to Muhammad Ali's grandson, <strong class="text-amber-300">Abbas Pasha I (1848–1854)</strong>. Abbas systematically dismantled his grandfather's state institutions—closing schools, exiling Rifa'a al-Tahtawi to Sudan, halving the army, and suspending the Delta Barrages—yet he initiated Egypt's first railway between Cairo and Alexandria in <strong class="text-amber-300">1852</strong> using domestic funds."
+            </p>
+            <p>
+              "In 1854, <strong class="text-amber-300">Muhammad Said Pasha (1854–1863)</strong> succeeded him. Said reformed peasant landholding through the <strong class="text-amber-300">1858 Saidiya Regulation</strong>, abolished agricultural monopolies, and made one-year military conscription mandatory for all classes while opening senior officer ranks to Egyptians. Most famously, he granted <strong class="text-amber-300">Ferdinand de Lesseps</strong> the <strong class="text-amber-300">Suez Canal concessions (1854 & 1856)</strong>. Yet Said's military involvement in the Crimean War and Mexico, coupled with foreign consular claims and the 1862 Oppenheim loan, left Egypt with 11 million pounds sterling in debt."
+            </p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Vocabulary -->
+    <section id="vocabulary" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح قاموس ومصطلحات الدرس</summary>
+        <div class="course-fold-body">
+          <div class="bg-gradient-to-r from-rose-50 via-papyrus-100 to-rose-50 border-2 border-rose-300 rounded-3xl p-6 sm:p-8 shadow-sm">
+            <div class="mb-6">
+              <h3 class="text-lg sm:text-xl font-black text-slate-900">قاموس ومصطلحات المحاضرة السابعة</h3>
+              <span class="text-xs text-rose-800 font-bold tracking-wider block font-cinzel" dir="ltr" style="text-align: left;">TOUR GUIDE BILINGUAL GLOSSARY</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Firman of 1841</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">فرمان عام 1841م</h4>
+                <p class="text-xs text-slate-600">المرسوم العثماني الذي حصر وراثة حكم مصر في الأكبر فالأكبر من أبناء وأحفاد محمد علي من الذكور.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Gülhane Hatt-ı Şerif</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">خط شريف جلخانة</h4>
+                <p class="text-xs text-slate-600">تنظيمات عثمانية حاول السلطان فرضها داخل مصر في عهد عباس، فرفضها باعتبارها انتقاصاً من حقوقه الموروثة.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Saidiya Regulation (1858)</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">اللائحة السعيدية (1858م)</h4>
+                <p class="text-xs text-slate-600">قانون منح الفلاح حق توريث الأرض أو وقفها أو البناء عليها إذا زرعها ودفع خراجها 5 سنوات متتالية.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Suez Canal Concessions (1854/1856)</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">امتيازا قناة السويس</h4>
+                <p class="text-xs text-slate-600">عقدا امتياز منحهما سعيد لفرديناند ديليسبس لاستغلال القناة 99 سنة مع تقديم أربعة أخماس العمالة ومقابل 15% من الأرباح.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Battle of Eupatoria</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">معركة إيفباتوريا</h4>
+                <p class="text-xs text-slate-600">ذروة المشاركة المصرية في حرب القرم حيث أذهلت القوات المصرية المراقبين بشجاعتها في صد الهجمات الروسية.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Oppenheim Loan (1862) & Floating Debt</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">قرض أوبنهايم والدين السائر</h4>
+                <p class="text-xs text-slate-600">أول قرض رسمي (3.3 مليون جنيه) إضافة للدين السائر (7 ملايين جنيه) لتبلغ مديونية سعيد نحو 11 مليون جنيه إسترليني.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Succession Intro -->
+    <section id="succession" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">📜</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">SUCCESSION & THE 1841 FIRMAN</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">بداية عصر خلفاء محمد علي (1848م)</h3>
+        </div>
+      </div>
+
+      <div class="story-box rounded-2xl p-6 shadow-sm border border-papyrus-300 space-y-3 text-sm sm:text-base text-slate-700 leading-relaxed">
+        <p>
+          يبدأ عصر خلفاء محمد علي منذ عام <strong>1848م</strong> عندما أصيب والي مصر بضعف واضطراب عقلي في أواخر أيامه، مما جعله غير قادر على الاضطلاع بأعباء الحكم، وجعل الباب العالي يعهد بحكم مصر إلى ابنه <strong>إبراهيم باشا</strong> منذ بداية سبتمبر 1848م، بيد أن إبراهيم لم يلبث أن أصيب بمرض خطير أودى بحياته بعد نحو <strong>ثلاثة شهور</strong> من توليه الحكم.
+        </p>
+        <p>
+          ولما كانت وراثة الحكم في مصر قد حددها <strong>فرمان عام 1841م</strong>، الذي نص على انتقال الحكم إلى الأكبر ثم من يليه من أبناء وأحفاد محمد علي من الذكور، فقد استقر الأمر على تولية <strong>عباس باشا</strong> حفيد محمد علي حكم مصر في ديسمبر 1848م.
+        </p>
+      </div>
+    </section>
+
+    <!-- Section 1: Abbas I -->
+    <section id="abbas" class="scroll-mt-36 space-y-8">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">١</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">FIRST: ABBAS PASHA I (1848–1854)</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">أولاً: عباس باشا الأول (1848–1854م)</h3>
+        </div>
+      </div>
+
+      <div class="bg-sky-50 border-r-4 border-sky-600 p-5 rounded-2xl text-sm text-slate-800">
+        لم يكن عباس كجده محمد علي أو عمه إبراهيم في ممارسة أمور الحكم والقيادة؛ فلم تكن سياسته الداخلية سوى محاولة منظمة لتفكيك «دولة المؤسسات»، إذ نظر لمنجزات جده بريبة وعدائية معتبراً إياها أعباء مالية وسياسية لا طائل منها.
+      </div>
+
+      <h4 class="text-xl font-black text-royal-900">أ- السياسة الداخلية في عهد عباس الأول</h4>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-amber-300 shadow-sm space-y-3">
+          <h5 class="text-base font-black text-amber-900">١- تفكيك البنية التعليمية والثقافية</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أُغلقت معظم المدارس الابتدائية والتجهيزية بدعوى توفير النفقات، ولم يتبق من المدارس العليا سوى <strong>«المهندسخانة»</strong> و<strong>«الطب»</strong> (نُقلت من القصر العيني إلى أبي زعبل وضُيق عليها الخناق). وامتد الأمر لضرب «العقل المفكر» للنهضة؛ فنفى <strong>رفاعة الطهطاوي</strong> إلى السودان تحت ستار تعيينه مديراً لمدرسة هناك، وألغى صحيفة <strong>«الوقائع المصرية»</strong>، واستغنى عن معظم الأساتذة والخبراء الأجانب، مما عطل حركة التأليف والترجمة والنشر.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h5 class="text-base font-black text-royal-900">٢- إضعاف الجيش والمشروعات القومية</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أنقص عدد الجيش المصري إلى <strong>نصف ما سمح به فرمان 1841م</strong>، وأهمل الأسطول البحري تماماً وترك السفن والترسانة للتهالك. كما عطل العمل في بناء <strong>القناطر الخيرية</strong>، وشرع في تصفية ما تبقى من المصانع الحكومية التي أنشئت في عهد محمد علي.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h5 class="text-base font-black text-royal-900">٣- عمارة القصور ونزعة العزلة الإدارية</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            انتهج نمطاً إدارياً يقوم على «التشييد المنعزل»؛ فأنفق مبالغ طائلة من الخزانة العامة لبناء قصور فارهة في مناطق نائية وصحراوية، مثل <strong>حي العباسية</strong> و<strong>قصره في بنها</strong>، وأمضى فيها معظم وقته محاطاً بالجواري وخيوله العربية الأصيلة، مما أدى لترهل الرقابة الإدارية وغياب الإشراف المباشر.
+          </p>
+        </div>
+
+        <div class="bg-emerald-50/70 rounded-3xl p-6 border-2 border-emerald-300 shadow-sm space-y-3">
+          <h5 class="text-base font-black text-emerald-900">٤- الجانب الإيجابي: منظومة النقل (سكة حديد 1852م)</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            شهد عهد عباس إنجازاً هيكلياً واحداً وهو البدء في إنشاء <strong>«أول خط سكة حديد في مصر» عام 1852م</strong> لربط القاهرة بالإسكندرية، وهو المشروع الذي نُفذ بامتياز لشركة بريطانية، ومثّل بداية تحول مصر لـ «محطة ارتكاز لنقل التجارة الدولية» بين الشرق والغرب، وقد تم <strong>بتمويل ذاتي</strong> دون اللجوء للاستدانة الأجنبية.
+          </p>
+        </div>
+      </div>
+
+      <h4 class="text-xl font-black text-royal-900">ب- السياسة الخارجية في عهد عباس الأول</h4>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">01 — من التقارب إلى الصراع مع الدولة العثمانية</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            سعى بدايةً لتوثيق الصلة بالباب العالي، لكن السلطان العثماني استغل ذلك لمحاولة سلب مصر امتيازاتها وفرض تطبيق <strong>«خط شريف جلخانة»</strong> بحذافيرها داخل مصر، فرفض عباس بشدة وشرع في تحصين الإسكندرية والاستعداد للمواجهة العسكرية.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">02 — الميل للسياسة البريطانية</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            بحث عن ظهير دولي للجم أطماع السلطان، فمال لبريطانيا ومنح شركة بريطانية امتياز سكة حديد 1852م (مما أثار حفيظة فرنسا). ومع ذلك أدار الملف بحرص فلم يمنح الشركة أرضاً ولم يقترض من الخارج، وظلت الحكومة المصرية المالك والمدير الوحيد.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">03 — عودة العلاقات وحرب القرم</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أمام التهديد الروسي بادر لمعاونة الدولة العثمانية في <strong>حرب القرم</strong> بقوة بحرية وبرية ضخمة شاركت عامي 1853 و1854م وأبلت بلاءً حسناً، فكسب ثقة السلطان الذي منحه لقب <strong>«العزيز»</strong> (أسمى قدراً من لقب «والي»).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Muhammad Said -->
+    <section id="said" class="scroll-mt-36 space-y-8">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">٢</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">SECOND: MUHAMMAD SAID PASHA (1854–1863)</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">ثانياً: محمد سعيد باشا (1854–1863م)</h3>
+        </div>
+      </div>
+
+      <p class="text-sm sm:text-base text-slate-700 bg-white p-5 rounded-2xl border border-papyrus-300 shadow-sm">
+        محمد سعيد باشا هو ابن محمد علي، وقد تولى أمور الحكم باعتباره أكبر أفراد الأسرة العلوية سناً بعد ابن أخيه عباس.
+      </p>
+
+      <h4 class="text-xl font-black text-royal-900">أ- السياسة الداخلية في عهد محمد سعيد</h4>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-2">
+          <h5 class="text-base font-black text-emerald-900">١- الزراعة واللائحة السعيدية (1858م)</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            نصت <strong>اللائحة السعيدية (1858م)</strong> على أن كل من يزرع الأرض ويدفع خراجها بانتظام لمدة <strong>خمس سنوات متتالية</strong> يثبت له حق توريثها لورثته الشرعيين أو وقفها أو البناء عليها، مع احتفاظ الحكومة بالملكية التامة للرقبة. كما ألغى «نظام الاحتكار» للحاصلات الزراعية، وجعل سداد الضرائب نقداً وتجاوز عن المتأخرات المالية القديمة.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-2">
+          <h5 class="text-base font-black text-royal-900">٢- المنظومة العسكرية والجيش</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            جعل التجنيد <strong>إجبارياً على جميع الطبقات (أغنياء وفقراء) ولمدة عام واحد فقط</strong> بعد أن كانت قاصرة على الفقراء ولفترات غير محددة. ومنح الضباط المصريين حق الترقي إلى الرتب العليا التي كانت حكراً على العناصر التركية والشركسية، وأدخل الزي الأوروبي للمؤسسة العسكرية.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-2">
+          <h5 class="text-base font-black text-royal-900">٣- التعليم والبعثات العلمية</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أغلق الكثير من المدارس القائمة واقتصر الأمر في معظم عهده على مدرستي <strong>«الطب»</strong> و<strong>«الحربية»</strong> بالقلعة (أسند نظارتها لرفاعة الطهطاوي بعد استقدامه من السودان)، وأعاد افتتاح المهندسخانة لفترة وجيزة، ومال نحو تقليص المدارس الحكومية مقابل رعاية واسعة لمدارس الجاليات والإرساليات الأجنبية.
+          </p>
+        </div>
+
+        <div class="bg-rose-50/70 rounded-3xl p-6 border-2 border-rose-300 shadow-sm space-y-2 md:col-span-2">
+          <h5 class="text-base font-black text-rose-950">٤- مشروع قناة السويس (1854 و1856م)</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            منح سعيد صديقه المهندس الفرنسي <strong>«فرديناند ديليسبس»</strong> امتيازاً أولاً عام <strong>1854م</strong>، أتبعه بامتياز ثانٍ عام <strong>1856م</strong> حدد شروط الشركة: حصول الشركة على الأراضي اللازمة وحق استغلال القناة لمدة <strong>99 سنة</strong> من تاريخ الافتتاح، مع التزام الحكومة المصرية بتقديم <strong>أربعة أخماس العمالة</strong> اللازمة للحفر، مقابل حصول مصر على <strong>15% من الأرباح السنوية</strong>.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-2">
+          <h5 class="text-base font-black text-sky-900">٥- النقل والمشروعات العمرانية</h5>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أتم مشروع <strong>«القناطر الخيرية»</strong>، وأنجز الخط الحديدي الذي ربط بين الإسكندرية والقاهرة ثم استكمله ليصل إلى <strong>السويس</strong>، كما اهتم بالملاحة النيلية والبحرية عبر تأسيس شركات متخصصة.
+          </p>
+        </div>
+      </div>
+
+      <h4 class="text-xl font-black text-royal-900">ب- السياسة الخارجية في عهد محمد سعيد</h4>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h5 class="text-base font-black text-royal-900">١- المشاركات العسكرية الدولية</h5>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>حرب القرم (1853–1856م):</strong> واصل دعم الدولة العثمانية ضد روسيا براً وبحراً في البحر الأسود، وتجلى ذروة هذا الدور في <strong>«معركة إيفباتوريا»</strong> حيث أذهلت القوات المصرية المراقبين بشجاعتها.</li>
+            <li><strong>حملة المكسيك (1863–1867م):</strong> استجاب لطلب الإمبراطور الفرنسي نابليون الثالث بإرسال «أورطة» مصرية ضمت نحو <strong>450 جندياً وضابطاً</strong> لدعم العرش الإمبراطوري بالمكسيك؛ صمد المصريون ببسالة، وكان هدف سعيد كسب ود فرنسا لضمان حماية سياسية لمشروع قناة السويس.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-rose-300 shadow-sm space-y-3">
+          <h5 class="text-base font-black text-rose-900">٢- الانفتاح الأوروبي وفخ المديونية (11 مليون جنيه)</h5>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>التدخل الأوروبي:</strong> أفسح المجال أمام أخلاط من المغامرين والتجار، ومع لين جانبه تكالب القناصل لانتزاع امتيازات وابتزاز الحكومة عبر نظام <strong>«المطالبات التعويضية»</strong>.</li>
+            <li><strong>المديونية:</strong> بلغت الالتزامات المالية عند وفاته نحو <strong>11 مليون جنيه إسترليني</strong>، وهي حصيلة: القرض الرسمي (<strong>قرض أوبنهايم 1862م</strong> البالغ 3.3 مليون جنيه)، <strong>الدين السائر</strong> (نحو 7 ملايين جنيه نتيجة سندات الخزانة والمطالبات)، والتزامات شركة القناة بفوائدها المتراكمة.</li>
+          </ul>
+          <p class="text-xs text-slate-500 pt-2 border-t border-papyrus-200">
+            توفي سعيد وله من العمر 42 عاماً بعد مرض عضال، بعد أن حكم مصر نحو تسع سنوات.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz & Essay Section -->
+    <section id="quiz" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح تدريبات وأسئلة الدرس (المقالي والاختيار من متعدد)</summary>
+        <div class="course-fold-body">
+          <div class="bg-white rounded-3xl p-6 sm:p-10 border-2 border-papyrus-300 shadow-lg space-y-10">
+
+            <div class="bg-amber-50/80 border-2 border-amber-300 rounded-2xl p-6 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">📝</span>
+                <div>
+                  <span class="text-xs font-bold text-amber-800 uppercase tracking-wider block font-cinzel">ESSAY EXAM QUESTIONS</span>
+                  <h4 class="text-lg sm:text-xl font-black text-slate-900">الأسئلة المقالية المتوقعة بنظام الامتحان (محور خلفاء محمد علي)</h4>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700">
+                تذكير: محور <strong>الحملة الفرنسية ومحمد علي وخلفاؤه</strong> عليه <strong>سؤالان مقاليان</strong> في الامتحان. راجع عناصر الإجابة النموذجية التالية:
+              </p>
+              <div class="space-y-3">
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س١: قارن بين السياسة الداخلية لعباس الأول والسياسة الداخلية لمحمد سعيد باشا.</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• <strong>عباس الأول:</strong> فكك دولة المؤسسات (أغلق المدارس ونفى الطهطاوي وألغى الوقائع المصرية، أنقص الجيش لنصف ما سمح به فرمان 1841 وأهمل الأسطول، عطل القناطر الخيرية وصفى المصانع)، وانعزل في قصور العباسية وبنها؛ وإيجابيته الوحيدة البدء بأول خط سكة حديد 1852م بتمويل ذاتي.</p>
+                    <p>• <strong>محمد سعيد:</strong> أصدر اللائحة السعيدية 1858م وألغى الاحتكار الزراعي؛ جعل التجنيد إجبارياً للجميع عاماً واحداً وأتاح ترقية المصريين؛ قلص المدارس الحكومية ورعى الإرساليات الأجنبية؛ منح ديليسبس امتيازي قناة السويس 1854 و1856م؛ وأتم القناطر الخيرية وخط سكة حديد السويس.</p>
+                  </div>
+                </details>
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س٢: تحدث عن السياسة الخارجية لمحمد سعيد باشا وأسباب وتطورات أزمة المديونية في عهده.</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• <strong>المشاركات العسكرية:</strong> حرب القرم 1853–1856م (معركة إيفباتوريا)، وحملة المكسيك 1863–1867م (إرسال أورطة من 450 جندياً وضابطاً لكسب ود فرنسا وحماية مشروع القناة).</p>
+                    <p>• <strong>التدخل الأوروبي:</strong> فتح الأبواب للأجانب، لين الجانب، وتكالب القناصل بـ«المطالبات التعويضية».</p>
+                    <p>• <strong>المديونية:</strong> ترك نحو 11 مليون جنيه إسترليني (قرض أوبنهايم 1862م بـ 3.3 مليون جنيه + الدين السائر 7 ملايين جنيه + التزامات شركة القناة).</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <!-- Interactive MCQs -->
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-papyrus-200 mb-6">
+                <div>
+                  <h4 class="text-lg font-bold text-slate-900">اختبر استيعابك للمحاضرة السابعة (٦ أسئلة تفاعلية)</h4>
+                  <p class="text-xs text-slate-500">اختر الإجابة الصحيحة لتكتشف التعليل فوراً.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span id="quizScore" class="bg-rose-100 text-rose-900 px-3 py-1.5 rounded-full text-xs font-extrabold border border-rose-300">النتيجة: ٠ / ٦</span>
+                  <button onclick="resetQuiz()" class="text-xs text-slate-500 hover:text-royal-700 underline font-semibold">إعادة الاختبار</button>
+                </div>
+              </div>
+
+              <div class="space-y-6" id="quizContainer">
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الأول</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما اللقب الذي منحه السلطان العثماني لعباس باشا الأول بعد معاونته في حرب القرم (1853–1854م)؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 1, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) الخديوي.</button>
+                    <button onclick="checkAnswer(this, 1, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) العزيز.</button>
+                    <button onclick="checkAnswer(this, 1, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) السلطان.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الثاني</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">كم المدة التي اشترطتها «اللائحة السعيدية» (1858م) لزراعة الأرض ودفع خراجها بانتظام حتى يثبت للفلاح حق توريثها؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 2, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) ثلاث سنوات متتالية.</button>
+                    <button onclick="checkAnswer(this, 2, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) خمس سنوات متتالية.</button>
+                    <button onclick="checkAnswer(this, 2, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) عشر سنوات متتالية.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الثالث</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما نسبة الأرباح السنوية التي حصلت عليها مصر بموجب عقد امتياز قناة السويس، وما مدة الاستغلال للشركة؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 3, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) 15% من الأرباح السنوية، وحق الاستغلال لمدة 99 سنة من تاريخ الافتتاح.</button>
+                    <button onclick="checkAnswer(this, 3, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) 50% من الأرباح السنوية، وحق الاستغلال لمدة 50 سنة.</button>
+                    <button onclick="checkAnswer(this, 3, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) 25% من الأرباح السنوية، وحق الاستغلال لمدة 75 سنة.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الرابع</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما اسم المعركة التي تجلت فيها شجاعة القوات المصرية خلال حرب القرم في عهد محمد سعيد؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 4, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) معركة إيفباتوريا.</button>
+                    <button onclick="checkAnswer(this, 4, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) معركة نافارين.</button>
+                    <button onclick="checkAnswer(this, 4, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) معركة كانوب.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الخامس</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">لماذا استجاب سعيد باشا لطلب نابليون الثالث بإرسال «أورطة» مصرية إلى المكسيك؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 5, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) لضم أراضٍ زراعية في أمريكا.</button>
+                    <button onclick="checkAnswer(this, 5, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) لكسب ود فرنسا لضمان حماية سياسية لمشروع قناة السويس.</button>
+                    <button onclick="checkAnswer(this, 5, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) تنفيذًا لفرمان 1841م.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال السادس</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">كم بلغ إجمالي الالتزامات المالية التي تركها سعيد باشا عند وفاته؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 6, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) 3.3 مليون جنيه إسترليني فقط.</button>
+                    <button onclick="checkAnswer(this, 6, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) نحو 11 مليون جنيه إسترليني (تشمل قرض أوبنهايم 1862م والدين السائر والتزامات القناة).</button>
+                    <button onclick="checkAnswer(this, 6, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) 7 ملايين جنيه إسترليني فقط.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Navigation Footer Next / Prev -->
+    <nav aria-label="تنقل المحاضرات" class="border-t border-papyrus-300 pt-8 pb-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="lecture-06.html" class="p-4 rounded-2xl bg-white border border-papyrus-300 shadow-sm hover:border-royal-400 transition flex items-center gap-4 text-right">
+          <div class="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center text-xl flex-shrink-0 text-slate-700">←</div>
+          <div>
+            <span class="text-xs font-bold text-slate-400 block">المحاضرة السابقة</span>
+            <span class="text-sm font-black text-slate-800 block">المحاضرة ٦: محمد علي وبناء مصر الحديثة</span>
+          </div>
+        </a>
+        <a href="lecture-08.html" class="p-4 rounded-2xl bg-white border border-papyrus-300 shadow-sm hover:border-royal-400 transition flex items-center justify-between gap-4 text-right">
+          <div>
+            <span class="text-xs font-bold text-royal-600 block">المحاضرة التالية</span>
+            <span class="text-sm font-black text-slate-800 block">المحاضرة ٨: الحركة الوطنية المصرية وثورة 1919</span>
+          </div>
+          <div class="w-12 h-12 rounded-xl royal-gradient text-white flex items-center justify-center text-xl flex-shrink-0">👑</div>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="bg-royal-950 text-white border-t border-royal-800 py-8 px-4 mt-16 text-center text-xs space-y-3">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span>👑</span>
+        <span class="font-bold text-white">تاريخ مصر الحديث والمعاصر • المستوى الرابع • قسم الإرشاد السياحي</span>
+      </div>
+      <div class="text-slate-400">
+        <a href="../portal.html" class="text-amber-400 hover:underline">بوابة دليل السياحة</a> • قسم الإرشاد السياحي
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let correctCount = 0;
+    const totalQ = 6;
+    const feedbacks = {
+      1: { true: 'إجابة صحيحة! منحه السلطان لقب «العزيز» وهو لقب بروتوكولي أسمى قدراً من لقب «والي».', false: 'غير صحيح؛ منحه السلطان لقب «العزيز».' },
+      2: { true: 'إجابة صحيحة! اشترطت اللائحة السعيدية (1858م) خمس سنوات متتالية.', false: 'غير صحيح؛ المدة هي خمس سنوات متتالية.' },
+      3: { true: 'إجابة صحيحة! حصلت مصر على 15% من الأرباح السنوية مقابل استغلال الشركة للقناة 99 سنة من الافتتاح.', false: 'غير صحيح؛ النسبة 15% والمدة 99 سنة.' },
+      4: { true: 'إجابة صحيحة! معركة إيفباتوريا في حرب القرم أظهرت بسالة القوات المصرية.', false: 'غير صحيح؛ الإجابة الصحيحة هي معركة إيفباتوريا.' },
+      5: { true: 'إجابة صحيحة! هدف سعيد من ذلك هو كسب ود فرنسا لضمان حماية سياسية لمشروع قناة السويس.', false: 'غير صحيح؛ كان الهدف كسب ود فرنسا لحماية مشروع قناة السويس.' },
+      6: { true: 'إجابة صحيحة! بلغت نحو 11 مليون جنيه إسترليني (قرض أوبنهايم 3.3 مليون + الدين السائر 7 ملايين + التزامات القناة).', false: 'غير صحيح؛ الإجمالي بلغ نحو 11 مليون جنيه إسترليني.' }
+    };
+    function checkAnswer(btn, qNum, isCorrect) {
+      const parent = btn.closest('.quiz-item');
+      if (parent.dataset.answered === 'true') return;
+      parent.dataset.answered = 'true';
+      parent.querySelectorAll('.quiz-option').forEach(opt => opt.disabled = true);
+      const feedback = parent.querySelector('.quiz-feedback');
+      feedback.classList.remove('hidden');
+      if (isCorrect) {
+        btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'font-bold');
+        feedback.classList.add('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900');
+        feedback.textContent = '✨ ' + feedbacks[qNum].true;
+        correctCount++;
+      } else {
+        btn.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-950', 'font-bold');
+        feedback.classList.add('bg-rose-50', 'border', 'border-rose-200', 'text-rose-900');
+        feedback.textContent = '❌ ' + feedbacks[qNum].false;
+      }
+      document.getElementById('quizScore').textContent = `النتيجة: ${correctCount} / ${totalQ}`;
+    }
+    function resetQuiz() {
+      correctCount = 0;
+      document.getElementById('quizScore').textContent = `النتيجة: ٠ / ٦`;
+      document.querySelectorAll('.quiz-item').forEach(item => {
+        item.dataset.answered = 'false';
+        item.querySelectorAll('.quiz-option').forEach(opt => {
+          opt.disabled = false;
+          opt.classList.remove('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'bg-rose-100', 'border-rose-500', 'text-rose-950', 'font-bold');
+        });
+        const feedback = item.querySelector('.quiz-feedback');
+        feedback.classList.add('hidden');
+        feedback.classList.remove('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+      });
+    }
+  </script>
+  <script src="../assets/course-ui.js" defer></script>
+</body>
+</html>

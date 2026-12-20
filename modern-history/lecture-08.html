@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحاضرة ٨: الحركة الوطنية المصرية وثورة 1919 — تاريخ مصر الحديث — دليل السياحة</title>
+  <meta name="description" content="المحاضرة الثامنة من مقرر تاريخ مصر الحديث والمعاصر (المستوى الرابع) - قسم الإرشاد السياحي. أسباب ثورة 1919، وقائع الثورة، تصريح 28 فبراير 1922، ونتائج الثورة السياسية والدستورية والاقتصادية والاجتماعية والثقافية." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Cinzel:wght@600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              50: '#fff1f2', 100: '#ffe4e6', 200: '#fecdd3', 500: '#f43f5e',
+              600: '#e11d48', 700: '#be123c', 800: '#9f1239', 900: '#881337', 950: '#4c0519',
+            },
+            imperial: {
+              50: '#fffbeb', 100: '#fef3c7', 200: '#fde68a', 500: '#f59e0b',
+              600: '#d97706', 700: '#b45309', 800: '#92400e', 900: '#78350f',
+            },
+            papyrus: {
+              50: '#fdfbf7', 100: '#faf5ea', 200: '#f4ebd4', 300: '#ebd9b4',
+              400: '#d8bd85', 500: '#c5a360', 800: '#644e27', 900: '#413217',
+            }
+          },
+          fontFamily: { cairo: ['Cairo', 'sans-serif'], cinzel: ['Cinzel', 'serif'], amiri: ['Amiri', 'serif'] }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body { font-family: 'Cairo', sans-serif; overflow-x: hidden; max-width: 100vw; background-color: #faf6f2; color: #1e293b; }
+    .hero-title, .hero-title * { line-height: 1.65 !important; }
+    p, .leading-relaxed { line-height: 2.05 !important; }
+    .royal-gradient { background: linear-gradient(135deg, #881337 0%, #be123c 50%, #b45309 100%); }
+    .card-hover { transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+    .card-hover:hover { transform: translateY(-4px); box-shadow: 0 16px 30px -10px rgba(136, 19, 55, 0.2); }
+    .story-box { background: #ffffff; border-right: 4px solid #be123c; }
+    .vocab-card { transition: all 0.2s ease; }
+    .vocab-card:hover { background-color: #ffffff; border-color: #be123c; box-shadow: 0 6px 16px -4px rgba(190, 18, 60, 0.2); }
+    ::-webkit-scrollbar { width: 8px; height: 0px; }
+    ::-webkit-scrollbar:horizontal { height: 0px !important; display: none !important; }
+    ::-webkit-scrollbar-thumb:horizontal { display: none !important; }
+    ::-webkit-scrollbar-track { background: #faf5ea; }
+    ::-webkit-scrollbar-thumb { background: #be123c; border-radius: 4px; }
+  </style>
+  <link rel="stylesheet" href="../assets/course-ui.css">
+</head>
+<body class="selection:bg-royal-100 selection:text-royal-950 min-h-screen flex flex-col">
+
+  <header class="course-header sticky top-0 z-50 bg-[#faf5ea]/90 backdrop-blur-md border-b border-[#ad8b5025] transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 text-right group flex-shrink-0">
+        <span class="text-2xl sm:text-3xl leading-none group-hover:scale-105 transition-transform">👑</span>
+        <div>
+          <b class="text-sm sm:text-base font-bold block text-slate-800 leading-tight">تاريخ مصر الحديث والمعاصر</b>
+          <small class="text-[9px] sm:text-[10px] tracking-[2px] uppercase block mt-0.5 font-semibold text-[#9b7949]">MODERN & CONTEMPORARY EGYPT</small>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]">
+        <a href="index.html" class="hover:text-rose-700 transition">فهرس المحاضرات</a>
+        <a href="#causes" class="hover:text-rose-700 transition">أسباب الثورة</a>
+        <a href="#events" class="hover:text-rose-700 transition">الوقائع والتصريح</a>
+        <a href="#results-political" class="hover:text-rose-700 transition">النتائج السياسية</a>
+        <a href="#results-other" class="hover:text-rose-700 transition">باقي النتائج</a>
+        <a href="#vocabulary" class="hover:text-rose-700 transition flex items-center gap-1"><span>📖</span><span>قاموس المرشد</span></a>
+        <a href="#quiz" class="hover:text-rose-700 transition flex items-center gap-1"><span>🎯</span><span>الأسئلة والمقالي</span></a>
+      </nav>
+
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 border border-[#b89a674f] px-3 py-1.5 rounded-full text-xs font-bold text-slate-700 bg-white/70 hover:bg-white hover:text-rose-700 shadow-sm transition">
+          <span>👑</span><span>فهرس المادة</span>
+        </a>
+        <a href="../portal.html" class="inline-flex items-center gap-1.5 border border-[#b89a674f] px-3.5 py-1.5 rounded-full text-xs font-bold text-[#6d593a] bg-white/70 hover:bg-white hover:text-rose-700 shadow-sm transition">
+          <span>🏛️</span><span class="hidden sm:inline">بوابة دليل السياحة</span><span>←</span>
+        </a>
+      </div>
+    </div>
+
+    <details class="course-mobile-nav">
+      <summary>تنقل بين المواد والمحاضرات</summary>
+      <nav class="course-mobile-nav-links" aria-label="تنقل المواد">
+        <a href="../portal.html">بوابة المواد</a>
+        <a href="../ancient-egyptian-language/index.html">اللغة المصرية القديمة</a>
+        <a href="index.html">فهرس المحاضرات</a>
+        <a href="../history/index.html">تاريخ مصر القديمة</a>
+        <a href="../graeco-roman/index.html">اليوناني والروماني</a>
+        <a href="../islamic-history/index.html">التاريخ الإسلامي</a>
+        <span class="course-axis-title">محاور الدرس</span>
+        <a href="#causes">أسباب ثورة 1919</a>
+        <a href="#events">وقائع الثورة وتصريح 28 فبراير</a>
+        <a href="#results-political">أولاً: النتائج السياسية (نهاية المقالي)</a>
+        <a href="#results-other">ثانياً – خامساً: باقي النتائج</a>
+        <a href="#vocabulary">📖 قاموس المرشد</a>
+        <a href="#guide-briefing">🎙️ شرح المرشد بالإنجليزية</a>
+        <a href="#quiz">🎯 الأسئلة والمقالي</a>
+      </nav>
+    </details>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="relative overflow-hidden py-12 sm:py-16 border-b border-papyrus-300 bg-gradient-to-b from-papyrus-100 via-white to-papyrus-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6 pb-6 border-b border-papyrus-200">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-royal-900 text-amber-300 flex items-center justify-center font-bold text-lg shadow">👑</div>
+          <div>
+            <span class="text-xs font-bold text-slate-500 block">جامعة 6 أكتوبر — كلية السياحة والفنادق — قسم الإرشاد السياحي</span>
+            <span class="text-sm font-extrabold text-royal-950">مقرر: تاريخ مصر المعاصر (إعداد د./ حسين السيد)</span>
+          </div>
+        </div>
+        <div class="inline-flex items-center gap-2 bg-rose-100 border border-rose-300 text-rose-900 px-3.5 py-1.5 rounded-full text-xs font-extrabold">
+          <span>✨</span><span>المحاضرة الثامنة: الحركة الوطنية المصرية وثورة 1919</span>
+        </div>
+      </div>
+
+      <!-- Exam Scope Notice -->
+      <div class="mb-6 bg-amber-50 border-2 border-amber-400 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl leading-none">📝</span>
+          <div class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+            <strong class="font-black block text-amber-900">تحديد الامتحان والأسئلة المقالية (هام جداً):</strong>
+            تأتي على <strong>ثورة 1919 سؤال مقالي واحد (١)</strong>: <strong>من بداية الثورة (الأسباب والوقائع) وحتى «أولاً: النتائج السياسية» فقط</strong>. (باقي النتائج من ثانياً إلى خامساً موجودة لإتمام الفائدة والاستيعاب).
+          </div>
+        </div>
+        <a href="#quiz" class="flex-shrink-0 inline-flex items-center gap-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition">
+          <span>الأسئلة المقالية والموضوعية</span><span>↓</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 text-right space-y-4">
+          <span class="text-xs font-black text-imperial-700 tracking-widest uppercase block font-cinzel">THE NATIONAL MOVEMENT & THE 1919 REVOLUTION</span>
+
+          <h2 class="hero-title text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-normal">
+            <span class="block mb-2">الحركة الوطنية المصرية وثورة 1919</span>
+            <span class="block text-transparent bg-clip-text bg-gradient-to-l from-royal-800 via-royal-600 to-imperial-700 pb-1">
+              الأسباب السياسية والاقتصادية، وقائع الثورة، تصريح 28 فبراير، والنتائج الشاملة
+            </span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">
+            من القضاء على آمال الاستقلال بعد الاحتلال 1882م وإخلاف بريطانيا وعودها، إلى الشرارة المباشرة بنفي سعد زغلول، وتلاحم المسلمين والأقباط والنساء والعمال، وصولاً إلى تصريح 28 فبراير 1922م، ودستور 1923م، وبنك مصر، ونهضة الفنون والآداب.
+          </p>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-center">
+            <a href="#causes" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">🔥</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">نطاق المقالي</span>
+              <span class="text-xs font-black text-royal-800">أسباب ثورة 1919</span>
+            </a>
+            <a href="#events" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">📜</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">نطاق المقالي</span>
+              <span class="text-xs font-black text-royal-800">الوقائع وتصريح 28 فبراير</span>
+            </a>
+            <a href="#results-political" class="bg-amber-50 p-3 rounded-xl border border-amber-300 card-hover block">
+              <span class="text-lg block mb-0.5">🛑</span>
+              <span class="text-[11px] text-amber-800 font-semibold block">نهاية المقالي</span>
+              <span class="text-xs font-black text-amber-950">النتائج السياسية</span>
+            </a>
+            <a href="#results-other" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">🏛️</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">استكمال المحاضرة</span>
+              <span class="text-xs font-black text-royal-800">النتائج الدستورية والثقافية</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col items-center justify-center">
+          <div class="bg-gradient-to-tr from-royal-950 to-royal-800 p-6 rounded-3xl text-white shadow-xl border-2 border-amber-300/40 w-full max-w-sm text-center">
+            <span class="text-3xl mb-2 block">🕊️</span>
+            <h3 class="text-lg font-black font-cinzel text-amber-300 mb-1">1919 REVOLUTION</h3>
+            <p class="text-xs text-royal-200 mb-4">أبرز التواريخ المحورية</p>
+            <div class="text-right text-xs space-y-2 bg-royal-950/60 p-3.5 rounded-xl border border-royal-700">
+              <div class="flex items-center justify-between"><span class="text-slate-300">الاتفاق الودي (إنجلترا وفرنسا):</span><span class="font-bold text-amber-300">1904م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">تعيين اللورد اللنبي:</span><span class="font-bold text-amber-300">أواخر مارس 1919م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">نفي سعد لجزيرة سيشل:</span><span class="font-bold text-amber-300">ديسمبر 1921م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">تصريح الاستقلال:</span><span class="font-bold text-amber-300">28 فبراير 1922م</span></div>
+              <div class="flex items-center justify-between"><span class="text-slate-300">صدور الدستور الرسمي:</span><span class="font-bold text-amber-300">19 إبريل 1923م</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+    <!-- Guide Briefing -->
+    <section id="guide-briefing" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">للاستزادة: شرح المرشد السياحي بالإنجليزية</summary>
+        <div class="course-fold-body" dir="ltr" style="text-align: left">
+          <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white rounded-3xl p-6 sm:p-8 shadow-xl border-2 border-amber-500/40 space-y-4 font-sans text-xs sm:text-sm text-slate-200 leading-relaxed">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-700/80">
+              <span class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-xl shadow flex-shrink-0">🎙️</span>
+              <div>
+                <span class="text-[10px] sm:text-xs text-amber-300 font-bold tracking-widest uppercase block">TOUR GUIDE SPOKEN SCRIPT</span>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Egypt's 1919 Revolution: National Unity, Saad Zaghloul & Independence</h4>
+              </div>
+            </div>
+            <p>
+              "Standing before the <strong class="text-amber-300">Cairo University</strong> sculpture of <em>Nahdet Misr</em> ('Egypt's Awakening') by Mahmoud Mokhtar, or visiting <strong class="text-amber-300">Beit El-Umma</strong> (Saad Zaghloul's House), we connect directly to the <strong class="text-amber-300">1919 Revolution</strong>. Decades of British occupation since 1882, broken promises after World War I, wartime confiscation of crops and livestock, and the exile of <strong class="text-amber-300">Saad Zaghloul</strong> sparked a nationwide uprising."
+            </p>
+            <p>
+              "Muslims and Copts marched together under the banner of the Crescent and the Cross, while Egyptian women entered political life in unprecedented numbers. Following the boycotted Milner Commission and failed negotiations, Britain issued the <strong class="text-amber-300">Unilateral Declaration of February 28, 1922</strong>, ending the British Protectorate and recognizing Egypt as an independent kingdom—though constrained by four British reservations."
+            </p>
+            <p>
+              "Politically, Egypt restored its Ministry of Foreign Affairs and became a Kingdom under <strong class="text-amber-300">King Fuad I</strong> on March 15, 1922. This paved the way for the <strong class="text-amber-300">1923 Constitution</strong>, the founding of <strong class="text-amber-300">Banque Misr (1920)</strong>, and an unforgettable artistic renaissance led by Sayed Darwish and Mahmoud Mokhtar."
+            </p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Vocabulary -->
+    <section id="vocabulary" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح قاموس ومصطلحات الدرس</summary>
+        <div class="course-fold-body">
+          <div class="bg-gradient-to-r from-rose-50 via-papyrus-100 to-rose-50 border-2 border-rose-300 rounded-3xl p-6 sm:p-8 shadow-sm">
+            <div class="mb-6">
+              <h3 class="text-lg sm:text-xl font-black text-slate-900">قاموس ومصطلحات المحاضرة الثامنة</h3>
+              <span class="text-xs text-rose-800 font-bold tracking-wider block font-cinzel" dir="ltr" style="text-align: left;">TOUR GUIDE BILINGUAL GLOSSARY</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Entente Cordiale (1904)</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">الاتفاق الودي (1904م)</h4>
+                <p class="text-xs text-slate-600">اتفاق بين بريطانيا وفرنسا أطلقت فيه فرنسا يد إنجلترا في مصر مقابل إطلاق يد فرنسا في المغرب.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Wilson's Fourteen Points</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">مبادئ «ولسن» وحق تقرير المصير</h4>
+                <p class="text-xs text-slate-600">مبادئ الرئيس الأمريكي ولسن حول حق الشعوب في تقرير مصيرها، والتي تجاهلها مؤتمر الصلح بباريس.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Milner Commission</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">لجنة ملنر</h4>
+                <p class="text-xs text-slate-600">لجنة بريطانية أوفدت للتحقيق في أسباب الاضطرابات واقتراح نظام سياسي يلائم مصر تحت الحماية، قاطعها المصريون تماماً.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Declaration of Feb 28, 1922</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">تصريح 28 فبراير 1922م</h4>
+                <p class="text-xs text-slate-600">تصريح أنهى الحماية البريطانية واعترف بمصر دولة مستقلة ذات سيادة مع تقييده بالتحفظات الأربعة.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">1923 Constitution</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">دستور 19 إبريل 1923م</h4>
+                <p class="text-xs text-slate-600">أقر مبدأ «الأمة هي مصدر السلطات» والحقوق والحريات، لكنه عاب بوجود ازدواجية سلطات منحت الملك حل البرلمان وإقالة الوزارة.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Banque Misr (1920) & Nahdet Misr</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">بنك مصر (1920م) وتمثال نهضة مصر</h4>
+                <p class="text-xs text-slate-600">ركيزة الاستقلال الاقتصادي بعيداً عن البنوك الأجنبية، وتمثال محمود مختار الذي جسد انبعاث الأمة.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Section 1: Causes -->
+    <section id="causes" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">١</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">CAUSES OF THE 1919 REVOLUTION</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">أسباب ثورة 1919 (السياسية والاقتصادية والاجتماعية)</h3>
+        </div>
+      </div>
+
+      <!-- أولاً: الأسباب السياسية -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-papyrus-300 shadow-sm space-y-4">
+        <h4 class="text-lg font-black text-royal-900">أولاً: الأسباب السياسية</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 text-xs sm:text-sm text-slate-700 leading-relaxed">
+          <div class="bg-papyrus-50 p-4 rounded-2xl border border-papyrus-200 space-y-1.5">
+            <strong class="text-royal-800 block">١- القضاء على آمال المصريين في الاستقلال</strong>
+            <p>مثّل احتلال بريطانيا للبلاد عام 1882م طعنة في قلب المشروع الوطني وقضاءً على آمال المصريين التي انتعشت في العهد العرابي (وقول عرابي للخديوي توفيق: «لقد خلقنا الله أحراراً ولم يخلقنا تراثاً أو عقاراً...»)، مما خلف صدمة واحتقاناً استمر لعقود.</p>
+          </div>
+          <div class="bg-papyrus-50 p-4 rounded-2xl border border-papyrus-200 space-y-1.5">
+            <strong class="text-royal-800 block">٢- الهيمنة الإنجليزية وإبطال الحياة الدستورية</strong>
+            <p>شهد عهد الاحتلال تهميش المصريين بتعيين مستشارين إنجليز في كافة الوزارات، وإلغاء مجلس النواب وإبطال الدستور، مما جعل السلطة المطلقة في يد سلطات الاحتلال بعيداً عن الرقابة الشعبية.</p>
+          </div>
+          <div class="bg-papyrus-50 p-4 rounded-2xl border border-papyrus-200 space-y-1.5">
+            <strong class="text-royal-800 block">٣- إخلاف بريطانيا وعودها</strong>
+            <p>أثبت <strong>«الاتفاق الودي» عام 1904م</strong> بين بريطانيا وفرنسا أن وعود الجلاء كانت مناورة سياسية، حيث أطلقت فرنسا يد إنجلترا في مصر مقابل المغرب، مما أفقد المصريين الثقة في نوايا لندن.</p>
+          </div>
+          <div class="bg-papyrus-50 p-4 rounded-2xl border border-papyrus-200 space-y-1.5">
+            <strong class="text-royal-800 block">٤- خيبة الأمل في وعود الحلفاء ومبادئ «ولسن»</strong>
+            <p>بعد تضحيات مصر في الحرب العالمية الأولى، صُدم الشعب بحنث إنجلترا بوعودها ورفضها السماح للوفد المصري بالسفر لمؤتمر الصلح بباريس، متجاهلة مبادئ الرئيس الأمريكي «ولسن» حول حق تقرير المصير.</p>
+          </div>
+          <div class="bg-rose-50 p-4 rounded-2xl border-2 border-rose-300 space-y-1.5 md:col-span-2">
+            <strong class="text-rose-900 block">٥- نفي سعد زغلول (الشرارة المباشرة)</strong>
+            <p>كان اعتقال سعد زغلول ورفاقه ونفيهم بمثابة «القشة التي قصمت ظهر البعير» والسبب المباشر الذي فجر الثورة في كافة أرجاء البلاد.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ثانياً وثالثاً -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-lg font-black text-royal-900">ثانياً: الأسباب الاقتصادية</h4>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>١- الأزمات المعيشية:</strong> عانى المصريون من تقلبات أسعار القطن واضطراب الأسواق عقب الحرب، مما وضع الفلاحين والعمال والموظفين في ضيق مادي شديد جعلهم أكثر استعداداً للانفجار ضد الوضع القائم.</li>
+            <li><strong>٢- استنزاف الموارد ومصادرة الممتلكات:</strong> لجأت إنجلترا أثناء الحرب للاستيلاء على المحاصيل والدواب لسد حاجات جيوشها، مما ولد حنقاً كبيراً لدى الريف المصري الذي نُهبت موارده لخدمة مجهود حربي لا ناقة له فيه ولا جمل.</li>
+          </ul>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-lg font-black text-royal-900">ثالثاً: الأسباب الاجتماعية</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <strong>١- انتشار التعليم والوعي بالحقوق الوطنية:</strong> أدى نمو الوعي الثقافي إلى إدراك المصريين بمختلف طبقاتهم لحقوقهم السياسية، وتحول مطلب «الاستقلال» من حلم للنخبة إلى ضرورة شعبية ملحة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Events -->
+    <section id="events" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">٢</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">EVENTS OF THE REVOLUTION</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">وقائع الثورة (من الاندلاع إلى تصريح 28 فبراير 1922)</h3>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">١- اندلاع الثورة والمواجهة الشعبية</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            بمجرد انتشار أخبار القبض على الزعماء أضرب طلاب المدارس، وانتشرت الثورة بين الموظفين والمحامين والعمال والتجار والفلاحين، واشترك فيها النساء، وظهر التضامن بين المسلمين والأقباط وتبادل الخطباء الخطابة في المساجد والكنائس، وأقيمت المتاريس في الشوارع وأُتلفت محطات السكك الحديدية.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">٢- رد فعل سلطات الاحتلال</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            اضطرت السلطات البريطانية لفرض حظر التجول ليلاً، واستخدمت الطائرات الحربية لتعقب المتظاهرين وتفريقهم، وتعرض الجنود الإنجليز للاعتداء من قبل الثوار في المدن والقرى، وأدى لجوء الإنجليز للعنف والقوة إلى وقوع عدد كبير من الشهداء.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">٣- تغيير القيادة البريطانية (سياسة اللنبي)</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            اضطرت إنجلترا في أواخر يناير 1919م لاستدعاء مندوبها السير رجنالد ونجت وعينت مكانه <strong>اللورد اللنبي</strong>، الذي وصل القاهرة أواخر مارس 1919م وبدأ ينفذ بصرامة سياسة القمع، وحاول التقرب لكبار رجال الدولة؛ وفي تلك الأثناء سمحت بسفر الوفد المصري إلى باريس بعد أن كان المؤتمر قد استقر على فرض الحماية الإنجليزية على مصر.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">٤- لجنة ملنر والتمهيد لمفاوضات لندن</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أدرك اللنبي أن سياسته لن تجدي نفعاً، فأوفدت بريطانيا <strong>لجنة ملنر</strong> للتحقيق واقتراح نظام سياسي في ظل الحماية، إلا أن المصريين قاطعوها تماماً فانتهت دون أهدافها. وبناءً على نصيحة «عدلي باشا يكن» دُعي الوفد المصري من باريس إلى لندن للتفاوض باعتباره الممثل الشرعي والوحيد.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">٥- مفاوضات لندن (مشروع سعد–ملنر)</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            تضمن مشروع الاتفاق مزايا لأول مرة (الاعتراف بالتمثيل السياسي بالخارج، إنهاء خدمات الموظفين الإنجليز خلال عامين، تعديل الامتيازات، وضع دستور)، لكنه نص على بقاء قوات إنجليزية وتكفل إنجلترا بحماية الأجانب ومنح ممثلها وضعاً خاصاً. رأى سعد أنه لا يحقق الاستقلال الكامل فعرضه على الأمة التي رفضته، وتوقفت المفاوضات وانقسمت صفوف الوفد.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-2">
+          <span class="text-xs font-black text-royal-700">٦- مفاوضات عدلي–كيرزون وفشلها</span>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            حاولت إنجلترا استئناف المفاوضات مع وفد رسمي برئاسة «عدلي يكن»، لكن الخلاف دب بين عدلي وسعد زغلول، وانقسم المصريون إلى «سعديين وعدليين». سافر عدلي للتفاوض مع اللورد «كيرزون»، إلا أن انقسام الصف الداخلي أضعف الموقف التفاوضي المصري مما أدى لفشل المفاوضات تماماً.
+          </p>
+        </div>
+      </div>
+
+      <!-- 7- تصريح 28 فبراير 1922 -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-royal-300 shadow-sm space-y-5">
+        <div>
+          <span class="text-xs font-black text-royal-700 block">٧- استقلال مصر — تصريح 28 فبراير 1922م</span>
+          <p class="text-xs sm:text-sm text-slate-700 mt-1 leading-relaxed">
+            بعد فشل مفاوضات عدلي–كيرزون، رأت إنجلترا أن سعد زغلول وزملاءه يقفون عقبة أمام الوصول لاتفاق، فقررت نفيه للمرة الثانية في ديسمبر 1921م إلى <strong>جزيرة سيشل</strong>، وأصدرت في <strong>28 فبراير 1922م</strong> تصريحاً شمل النقاط التالية:
+          </p>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 text-xs sm:text-sm">
+          <div class="bg-emerald-50 p-3.5 rounded-xl border border-emerald-200"><strong>١.</strong> اعتراف إنجلترا بمصر دولة مستقلة ذات سيادة، وانتهاء الحماية التي كانت مفروضة عليها.</div>
+          <div class="bg-emerald-50 p-3.5 rounded-xl border border-emerald-200"><strong>٢.</strong> حالما تصدر حكومة عظمة السلطان قانون تضمينات نافذ المفعول تلغى الأحكام العرفية.</div>
+          <div class="bg-rose-50 p-3.5 rounded-xl border border-rose-200"><strong>٣. (تحفظ ١)</strong> تأمين مواصلات الإمبراطورية البريطانية في مصر.</div>
+          <div class="bg-rose-50 p-3.5 rounded-xl border border-rose-200"><strong>٤. (تحفظ ٢)</strong> الدفاع عن مصر ضد كل اعتداء أو تدخل أجنبي بالذات أو بواسطة.</div>
+          <div class="bg-rose-50 p-3.5 rounded-xl border border-rose-200"><strong>٥. (تحفظ ٣)</strong> حماية المصالح الأجنبية في مصر وحماية الأقليات.</div>
+          <div class="bg-rose-50 p-3.5 rounded-xl border border-rose-200"><strong>٦. (تحفظ ٤)</strong> السودان وبقاء السيطرة الإنجليزية عليه.</div>
+        </div>
+        <div class="bg-amber-50 p-4 rounded-2xl border border-amber-200 text-xs sm:text-sm text-slate-700">
+          <strong>أبرز الملاحظات على التصريح:</strong> لم يحل مشكلة العلاقة بين مصر وبريطانيا؛ وحصلت مصر على اعتراف باستقلالها لكنه قُيد بالتحفظات الأربعة (النقاط من ٣–٦)؛ ومن جهة إنجلترا فرضت وجودها بالقوة ولم تنجح في إضفاء الشرعية على وجودها باتفاق مع الحكومة أو الثورة الشعبية.
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Results - Political (End of Essay Scope) -->
+    <section id="results-political" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-amber-600 text-white flex items-center justify-center font-bold text-lg shadow">٣</div>
+        <div>
+          <span class="text-xs font-bold text-amber-800 tracking-wider uppercase block font-cinzel">POLITICAL RESULTS (ESSAY SCOPE LIMIT)</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">نتائج الثورة — أولاً: النتائج السياسية (السيادة والاستقلال)</h3>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-amber-300 shadow-sm space-y-2">
+          <h4 class="text-base font-black text-royal-900">١- إنهاء الحماية البريطانية</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            نجحت الثورة في إجبار بريطانيا على إصدار «تصريح 28 فبراير 1922م»، الذي أنهى رسمياً الحماية البريطانية التي فُرضت عام 1914م، واعترف بمصر كدولة مستقلة ذات سيادة (رغم وجود التحفظات الأربعة التي قيدت هذا الاستقلال).
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border-2 border-amber-300 shadow-sm space-y-2">
+          <h4 class="text-base font-black text-royal-900">٢- إعادة وزارة الخارجية المصرية</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            استعادت مصر حقها في إدارة شؤونها الخارجية؛ حيث قام <strong>«عبد الخالق ثروت»</strong> بتأليف وزارة شملت حقيبة للخارجية كانت قد أُلغيت تماماً في ظل الحماية، مما مكن مصر من استعادة تمثيلها السياسي والقنصلي والسيادي أمام دول العالم.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border-2 border-amber-300 shadow-sm space-y-2">
+          <h4 class="text-base font-black text-royal-900">٣- التحول إلى الملكية</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            تحول نظام الحكم في مصر من «سلطنة» إلى «مملكة» وراثية، وأُعلن السلطان فؤاد ملكاً على مصر في <strong>15 مارس 1922م</strong>، مما أعطى للدولة كياناً سياسياً جديداً ومعترفاً به دولياً.
+          </p>
+        </div>
+        <div class="bg-white rounded-3xl p-6 border-2 border-amber-300 shadow-sm space-y-2">
+          <h4 class="text-base font-black text-royal-900">٤- تحجيم الأطماع الاستعمارية</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            وضعت الثورة حداً لمساعي إنجلترا التي كانت ترمي لبسط سلطانها الكامل على مصر وحلولها محل الدول الأجنبية في التمتع بالامتيازات؛ وبدأ العمل الفعلي منذ عام <strong>1937م</strong> على بسط السلطان المصري على الأجانب في مجالات التشريع والإدارة والأمن العام.
+          </p>
+        </div>
+      </div>
+
+      <!-- Essay Scope End Divider -->
+      <div class="bg-rose-950 text-white rounded-2xl p-5 border-2 border-amber-400 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-md">
+        <div class="flex items-center gap-3">
+          <span class="text-2xl">🛑</span>
+          <div class="text-xs sm:text-sm leading-relaxed">
+            <strong class="text-amber-300 block font-black">نهاية نطاق السؤال المقالي لثورة 1919</strong>
+            السؤال المقالي في الامتحان يمتد <strong>من بداية الثورة (الأسباب والوقائع) حتى «أولاً: النتائج السياسية»</strong> فقط. الأقسام التالية (ثانياً إلى خامساً) لاستكمال المحاضرة والفهم العام.
+          </div>
+        </div>
+        <a href="#quiz" class="flex-shrink-0 bg-amber-400 hover:bg-amber-300 text-rose-950 text-xs font-black px-4 py-2 rounded-xl transition">اذهب لأسئلة المقالي</a>
+      </div>
+    </section>
+
+    <!-- Section 4: Other Results (2nd to 5th) -->
+    <section id="results-other" class="scroll-mt-36 space-y-8">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-slate-700 text-white flex items-center justify-center font-bold text-lg shadow">٤</div>
+        <div>
+          <span class="text-xs font-bold text-slate-600 tracking-wider uppercase block font-cinzel">ADDITIONAL RESULTS (CONSTITUTIONAL, ECONOMIC, SOCIAL & CULTURAL)</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">استكمال نتائج الثورة (ثانياً إلى خامساً)</h3>
+        </div>
+      </div>
+
+      <!-- ثانياً: الدستورية والنيابية -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-papyrus-300 shadow-sm space-y-4">
+        <h4 class="text-lg font-black text-royal-900">ثانياً: النتائج الدستورية والنيابية</h4>
+        <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+          تُشكلت لجنة في 13 إبريل 1922م لوضع المسودة، وشهدت صراعاً محتدماً نتيجة ضغوط الملك فؤاد (مما أدى لاستقالة وزارة ثروت باشا)، حتى صدر الدستور رسمياً في <strong>19 إبريل 1923م</strong>.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+          <div class="bg-emerald-50 p-4 rounded-2xl border border-emerald-200 space-y-1.5">
+            <strong class="text-emerald-900 block">مزايا الدستور (المكتسبات الشعبية)</strong>
+            <p class="text-slate-700">أقر مبدأ «الأمة هي مصدر السلطات»، المساواة التامة أمام القانون، كفالة الحرية المطلقة في الاعتقاد وإبداء الرأي، وتأسيس حياة نيابية من مجلسين: «الشيوخ» و«النواب».</p>
+          </div>
+          <div class="bg-rose-50 p-4 rounded-2xl border border-rose-200 space-y-1.5">
+            <strong class="text-rose-900 block">عيوب الدستور (النزعة الأوتوقراطية)</strong>
+            <p class="text-slate-700">وجود «ازدواجية واضحة في السلطة»؛ حيث أُعطي الملك الحق في حل البرلمان وإقالة الوزارة بقرار فردي، وإصدار مراسيم لها قوة القانون.</p>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-slate-700 bg-papyrus-50 p-4 rounded-2xl border border-papyrus-200">
+          <strong>النتائج النيابية:</strong> إجراء أول انتخابات عامة حرة ونزيهة انتهت بفوز «حزب الوفد» بأغلبية ساحقة، وتشكيل أول وزارة شعبية دستورية برئاسة <strong>سعد زغلول عام 1924م</strong>.
+        </p>
+      </div>
+
+      <!-- ثالثاً ورابعاً وخامساً -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-base font-black text-royal-900">ثالثاً: النتائج الاقتصادية (الاستقلال المالي)</h4>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>تأسيس بنك مصر (1920م):</strong> ليرعى الاقتصاد الوطني ويحافظ على حقوق المصريين بعيداً عن سيطرة البنوك الأجنبية.</li>
+            <li><strong>إحباط المشاريع البريطانية:</strong> وأد مشروع السير «وليم بروبنت» (المستشار المالي البريطاني) الذي هدف لفرض سيطرة مالية إنجليزية.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-base font-black text-royal-900">رابعاً: النتائج الاجتماعية والعمالية</h4>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>الوحدة الوطنية:</strong> شعار «الهلال مع الصليب» وتبادل الخطباء بين المساجد والكنائس.</li>
+            <li><strong>النهضة النسائية:</strong> مشاركة المرأة في المظاهرات وتأسيس جمعيات نسائية (مثل لجنة الوفد المركزية للسيدات).</li>
+            <li><strong>النهضة العمالية:</strong> الإضرابات العامة والتمهيد لحركة نقابية منظمة.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-base font-black text-royal-900">خامساً: النتائج الثقافية والفنية</h4>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>الفنون التشكيلية:</strong> تمثال «نهضة مصر» للفنان <strong>محمود مختار</strong>.</li>
+            <li><strong>الموسيقى والغناء:</strong> ألحان <strong>سيد درويش</strong> («قوم يا مصري») وكلمات بديع خيري.</li>
+            <li><strong>الأدب والشعر:</strong> أحمد شوقي وحافظ إبراهيم، والصحافة الوطنية والكاريكاتير الساخر.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz & Essay Section -->
+    <section id="quiz" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح تدريبات وأسئلة الدرس (المقالي والاختيار من متعدد)</summary>
+        <div class="course-fold-body">
+          <div class="bg-white rounded-3xl p-6 sm:p-10 border-2 border-papyrus-300 shadow-lg space-y-10">
+
+            <div class="bg-amber-50/80 border-2 border-amber-300 rounded-2xl p-6 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">📝</span>
+                <div>
+                  <span class="text-xs font-bold text-amber-800 uppercase tracking-wider block font-cinzel">ESSAY EXAM QUESTIONS</span>
+                  <h4 class="text-lg sm:text-xl font-black text-slate-900">الأسئلة المقالية المتوقعة بنظام الامتحان (من البداية حتى النتائج السياسية)</h4>
+                </div>
+              </div>
+              <div class="space-y-3">
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س١: تناول بالشرح أسباب ثورة 1919 (السياسية والاقتصادية والاجتماعية).</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• <strong>الأسباب السياسية:</strong> (1) القضاء على آمال الاستقلال باحتلال 1882م، (2) الهيمنة الإنجليزية وإبطال الدستور ومجلس النواب، (3) إخلاف بريطانيا وعودها والاتفاق الودي 1904م، (4) خيبة الأمل في وعود الحلفاء ومبادئ ولسن ومنع الوفد من السفر لباريس، (5) نفي سعد زغلول ورفاقه (الشرارة المباشرة).</p>
+                    <p>• <strong>الأسباب الاقتصادية:</strong> تقلبات أسعار القطن والأزمات المعيشية، واستنزاف الموارد ومصادرة المحاصيل والدواب أثناء الحرب.</p>
+                    <p>• <strong>الأسباب الاجتماعية:</strong> انتشار التعليم ونمو الوعي الثقافي بالحقوق الوطنية.</p>
+                  </div>
+                </details>
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س٢: تتبع وقائع ثورة 1919 من اندلاعها حتى صدور تصريح 28 فبراير 1922م وأبرز الملاحظات عليه.</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• اندلاع الثورة بمشاركة كافة الطوائف والنساء والمسلمين والأقباط، وقمع الاحتلال، وتعيين اللورد اللنبي مارس 1919م.</p>
+                    <p>• مقاطعة لجنة ملنر، ثم مفاوضات لندن (مشروع سعد-ملنر) ورفض الأمة له، ثم مفاوضات عدلي-كيرزون وفشلها لانقسام الصف الداخلي.</p>
+                    <p>• نفي سعد لسيشل (ديسمبر 1921م) وإصدار تصريح 28 فبراير 1922م (إنهاء الحماية وإلغاء الأحكام العرفية + التحفظات الأربعة: المواصلات، الدفاع، حماية الأجانب والأقليات، السودان) والملاحظات عليه.</p>
+                  </div>
+                </details>
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س٣: ما النتائج السياسية لثورة 1919 (السيادة والاستقلال)؟</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>١- إنهاء الحماية البريطانية رسمياً بموجب تصريح 28 فبراير 1922م.</p>
+                    <p>٢- إعادة وزارة الخارجية المصرية (تأليف عبد الخالق ثروت وزارة شملت حقيبة الخارجية) واستعادة التمثيل السياسي والقنصلي.</p>
+                    <p>٣- التحول من «سلطنة» إلى «مملكة» وراثية وإعلان السلطان فؤاد ملكاً في 15 مارس 1922م.</p>
+                    <p>٤- تحجيم الأطماع الاستعمارية وبداية العمل الفعلي منذ 1937م لبسط السلطان المصري على الأجانب.</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <!-- Interactive MCQs -->
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-papyrus-200 mb-6">
+                <div>
+                  <h4 class="text-lg font-bold text-slate-900">اختبر استيعابك للمحاضرة الثامنة (٦ أسئلة تفاعلية)</h4>
+                  <p class="text-xs text-slate-500">اختر الإجابة الصحيحة لتكتشف التعليل فوراً.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span id="quizScore" class="bg-rose-100 text-rose-900 px-3 py-1.5 rounded-full text-xs font-extrabold border border-rose-300">النتيجة: ٠ / ٦</span>
+                  <button onclick="resetQuiz()" class="text-xs text-slate-500 hover:text-royal-700 underline font-semibold">إعادة الاختبار</button>
+                </div>
+              </div>
+
+              <div class="space-y-6" id="quizContainer">
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الأول</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما الاتفاق الذي أثبت للمصريين عام 1904م أن وعود بريطانيا بالجلاء كانت مجرد مناورة سياسية؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 1, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) الاتفاق الودي بين بريطانيا وفرنسا.</button>
+                    <button onclick="checkAnswer(this, 1, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) اتفاقية العريش.</button>
+                    <button onclick="checkAnswer(this, 1, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) بروتوكول سيفر.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الثاني</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">إلى أين نُفي سعد زغلول للمرة الثانية في ديسمبر 1921م قبل إصدار تصريح 28 فبراير 1922م؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 2, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) جزيرة مالطة.</button>
+                    <button onclick="checkAnswer(this, 2, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) جزيرة سيشل.</button>
+                    <button onclick="checkAnswer(this, 2, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) السودان.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الثالث</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">في أي تاريخ أُعلن السلطان فؤاد ملكاً على مصر بعد التحول من سلطنة إلى مملكة؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 3, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) 15 مارس 1922م.</button>
+                    <button onclick="checkAnswer(this, 3, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) 19 إبريل 1923م.</button>
+                    <button onclick="checkAnswer(this, 3, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) 28 فبراير 1922م.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الرابع</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">من هو رئيس الوزارة التي شملت إعادة حقيبة وزارة الخارجية المصرية بعد تصريح 28 فبراير 1922م؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 4, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) عدلي يكن.</button>
+                    <button onclick="checkAnswer(this, 4, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) عبد الخالق ثروت.</button>
+                    <button onclick="checkAnswer(this, 4, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) سعد زغلول.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الخامس</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما المشروع البريطاني الذي نجحت الثورة في وأده، والذي كان يهدف لفرض سيطرة مالية إنجليزية مقيدة لسيادة مصر؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 5, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) مشروع دالاس.</button>
+                    <button onclick="checkAnswer(this, 5, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) مشروع السير «وليم بروبنت».</button>
+                    <button onclick="checkAnswer(this, 5, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) قرض أوبنهايم.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال السادس</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">مَن أبدع تمثال «نهضة مصر» الذي صور مصر في هيئة فلاحة توقظ أبو الهول تعبيراً عن انبعاث الأمة؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 6, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) الفنان محمود مختار.</button>
+                    <button onclick="checkAnswer(this, 6, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) سيد درويش.</button>
+                    <button onclick="checkAnswer(this, 6, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) بديع خيري.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Navigation Footer Next / Prev -->
+    <nav aria-label="تنقل المحاضرات" class="border-t border-papyrus-300 pt-8 pb-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="lecture-07.html" class="p-4 rounded-2xl bg-white border border-papyrus-300 shadow-sm hover:border-royal-400 transition flex items-center gap-4 text-right">
+          <div class="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center text-xl flex-shrink-0 text-slate-700">←</div>
+          <div>
+            <span class="text-xs font-bold text-slate-400 block">المحاضرة السابقة</span>
+            <span class="text-sm font-black text-slate-800 block">المحاضرة ٧: مصر في ظل خلفاء محمد علي</span>
+          </div>
+        </a>
+        <a href="lecture-09.html" class="p-4 rounded-2xl bg-white border border-papyrus-300 shadow-sm hover:border-royal-400 transition flex items-center justify-between gap-4 text-right">
+          <div>
+            <span class="text-xs font-bold text-royal-600 block">المحاضرة التالية</span>
+            <span class="text-sm font-black text-slate-800 block">المحاضرة ٩: العدوان الثلاثي على مصر 1956</span>
+          </div>
+          <div class="w-12 h-12 rounded-xl royal-gradient text-white flex items-center justify-center text-xl flex-shrink-0">👑</div>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="bg-royal-950 text-white border-t border-royal-800 py-8 px-4 mt-16 text-center text-xs space-y-3">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span>👑</span>
+        <span class="font-bold text-white">تاريخ مصر الحديث والمعاصر • المستوى الرابع • قسم الإرشاد السياحي</span>
+      </div>
+      <div class="text-slate-400">
+        <a href="../portal.html" class="text-amber-400 hover:underline">بوابة دليل السياحة</a> • قسم الإرشاد السياحي
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let correctCount = 0;
+    const totalQ = 6;
+    const feedbacks = {
+      1: { true: 'إجابة صحيحة! الاتفاق الودي 1904م بين بريطانيا وفرنسا أطلق يد إنجلترا في مصر مقابل المغرب.', false: 'غير صحيح؛ الإجابة الصحيحة هي الاتفاق الودي عام 1904م.' },
+      2: { true: 'إجابة صحيحة! نُفي سعد زغلول للمرة الثانية في ديسمبر 1921م إلى جزيرة سيشل.', false: 'غير صحيح؛ نُفي في المرة الثانية إلى جزيرة سيشل.' },
+      3: { true: 'إجابة صحيحة! أُعلن السلطان فؤاد ملكاً على مصر في 15 مارس 1922م.', false: 'غير صحيح؛ التاريخ هو 15 مارس 1922م.' },
+      4: { true: 'إجابة صحيحة! قام عبد الخالق ثروت بتأليف وزارة شملت حقيبة الخارجية.', false: 'غير صحيح؛ هو عبد الخالق ثروت.' },
+      5: { true: 'إجابة صحيحة! نجحت الثورة في وأد مشروع السير وليم بروبنت.', false: 'غير صحيح؛ المشروع هو مشروع السير وليم بروبنت.' },
+      6: { true: 'إجابة صحيحة! الفنان محمود مختار هو مبدع تمثال «نهضة مصر».', false: 'غير صحيح؛ مبدع التمثال هو الفنان محمود مختار.' }
+    };
+    function checkAnswer(btn, qNum, isCorrect) {
+      const parent = btn.closest('.quiz-item');
+      if (parent.dataset.answered === 'true') return;
+      parent.dataset.answered = 'true';
+      parent.querySelectorAll('.quiz-option').forEach(opt => opt.disabled = true);
+      const feedback = parent.querySelector('.quiz-feedback');
+      feedback.classList.remove('hidden');
+      if (isCorrect) {
+        btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'font-bold');
+        feedback.classList.add('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900');
+        feedback.textContent = '✨ ' + feedbacks[qNum].true;
+        correctCount++;
+      } else {
+        btn.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-950', 'font-bold');
+        feedback.classList.add('bg-rose-50', 'border', 'border-rose-200', 'text-rose-900');
+        feedback.textContent = '❌ ' + feedbacks[qNum].false;
+      }
+      document.getElementById('quizScore').textContent = `النتيجة: ${correctCount} / ${totalQ}`;
+    }
+    function resetQuiz() {
+      correctCount = 0;
+      document.getElementById('quizScore').textContent = `النتيجة: ٠ / ٦`;
+      document.querySelectorAll('.quiz-item').forEach(item => {
+        item.dataset.answered = 'false';
+        item.querySelectorAll('.quiz-option').forEach(opt => {
+          opt.disabled = false;
+          opt.classList.remove('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'bg-rose-100', 'border-rose-500', 'text-rose-950', 'font-bold');
+        });
+        const feedback = item.querySelector('.quiz-feedback');
+        feedback.classList.add('hidden');
+        feedback.classList.remove('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+      });
+    }
+  </script>
+  <script src="../assets/course-ui.js" defer></script>
+</body>
+</html>

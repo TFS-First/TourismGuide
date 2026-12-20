@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحاضرة ٦: محمد علي وبناء مصر الحديثة — تاريخ مصر الحديث — دليل السياحة</title>
+  <meta name="description" content="المحاضرة السادسة من مقرر تاريخ مصر الحديث والمعاصر (المستوى الرابع) - قسم الإرشاد السياحي. سياسة محمد علي الداخلية: بناء الجيش والأسطول، التنظيم الإداري والقضائي، نظام الاحتكار، والتعليم والبعثات." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Cinzel:wght@600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            royal: {
+              50: '#fff1f2',
+              100: '#ffe4e6',
+              200: '#fecdd3',
+              500: '#f43f5e',
+              600: '#e11d48',
+              700: '#be123c',
+              800: '#9f1239',
+              900: '#881337',
+              950: '#4c0519',
+            },
+            imperial: {
+              50: '#fffbeb',
+              100: '#fef3c7',
+              200: '#fde68a',
+              500: '#f59e0b',
+              600: '#d97706',
+              700: '#b45309',
+              800: '#92400e',
+              900: '#78350f',
+            },
+            papyrus: {
+              50: '#fdfbf7',
+              100: '#faf5ea',
+              200: '#f4ebd4',
+              300: '#ebd9b4',
+              400: '#d8bd85',
+              500: '#c5a360',
+              800: '#644e27',
+              900: '#413217',
+            }
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            cinzel: ['Cinzel', 'serif'],
+            amiri: ['Amiri', 'serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+    }
+    body {
+      font-family: 'Cairo', sans-serif;
+      overflow-x: hidden;
+      max-width: 100vw;
+      background-color: #faf6f2;
+      color: #1e293b;
+    }
+    .hero-title, .hero-title * {
+      line-height: 1.65 !important;
+    }
+    p, .leading-relaxed {
+      line-height: 2.05 !important;
+    }
+    .royal-gradient {
+      background: linear-gradient(135deg, #881337 0%, #be123c 50%, #b45309 100%);
+    }
+    .card-hover {
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 30px -10px rgba(136, 19, 55, 0.2);
+    }
+    .story-box {
+      background: #ffffff;
+      border-right: 4px solid #be123c;
+    }
+    .vocab-card {
+      transition: all 0.2s ease;
+    }
+    .vocab-card:hover {
+      background-color: #ffffff;
+      border-color: #be123c;
+      box-shadow: 0 6px 16px -4px rgba(190, 18, 60, 0.2);
+    }
+    ::-webkit-scrollbar { width: 8px; height: 0px; }
+    ::-webkit-scrollbar:horizontal { height: 0px !important; display: none !important; }
+    ::-webkit-scrollbar-thumb:horizontal { display: none !important; }
+    ::-webkit-scrollbar-track { background: #faf5ea; }
+    ::-webkit-scrollbar-thumb { background: #be123c; border-radius: 4px; }
+  </style>
+  <link rel="stylesheet" href="../assets/course-ui.css">
+</head>
+<body class="selection:bg-royal-100 selection:text-royal-950 min-h-screen flex flex-col">
+
+  <!-- Unified Navigation Header -->
+  <header class="course-header sticky top-0 z-50 bg-[#faf5ea]/90 backdrop-blur-md border-b border-[#ad8b5025] transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 text-right group flex-shrink-0">
+        <span class="text-2xl sm:text-3xl leading-none group-hover:scale-105 transition-transform">👑</span>
+        <div>
+          <b class="text-sm sm:text-base font-bold block text-slate-800 leading-tight">تاريخ مصر الحديث والمعاصر</b>
+          <small class="text-[9px] sm:text-[10px] tracking-[2px] uppercase block mt-0.5 font-semibold text-[#9b7949]">MODERN & CONTEMPORARY EGYPT</small>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]">
+        <a href="index.html" class="hover:text-rose-700 transition">فهرس المحاضرات</a>
+        <a href="#army" class="hover:text-rose-700 transition">الجيش</a>
+        <a href="#admin" class="hover:text-rose-700 transition">الإدارة والقضاء</a>
+        <a href="#economy" class="hover:text-rose-700 transition">الاحتكار</a>
+        <a href="#education" class="hover:text-rose-700 transition">التعليم</a>
+        <a href="#vocabulary" class="hover:text-rose-700 transition flex items-center gap-1">
+          <span>📖</span><span>قاموس المرشد</span>
+        </a>
+        <a href="#quiz" class="hover:text-rose-700 transition flex items-center gap-1">
+          <span>🎯</span><span>الأسئلة والمقالي</span>
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 border border-[#b89a674f] px-3 py-1.5 rounded-full text-xs font-bold text-slate-700 bg-white/70 hover:bg-white hover:text-rose-700 shadow-sm transition">
+          <span>👑</span>
+          <span>فهرس المادة</span>
+        </a>
+        <a href="../portal.html" class="inline-flex items-center gap-1.5 border border-[#b89a674f] px-3.5 py-1.5 rounded-full text-xs font-bold text-[#6d593a] bg-white/70 hover:bg-white hover:text-rose-700 shadow-sm transition">
+          <span>🏛️</span>
+          <span class="hidden sm:inline">بوابة دليل السياحة</span>
+          <span>←</span>
+        </a>
+      </div>
+    </div>
+
+    <details class="course-mobile-nav">
+      <summary>تنقل بين المواد والمحاضرات</summary>
+      <nav class="course-mobile-nav-links" aria-label="تنقل المواد">
+        <a href="../portal.html">بوابة المواد</a>
+        <a href="../ancient-egyptian-language/index.html">اللغة المصرية القديمة</a>
+        <a href="index.html">فهرس المحاضرات</a>
+        <a href="../history/index.html">تاريخ مصر القديمة</a>
+        <a href="../graeco-roman/index.html">اليوناني والروماني</a>
+        <a href="../islamic-history/index.html">التاريخ الإسلامي</a>
+        <span class="course-axis-title">محاور الدرس</span>
+        <a href="#army">أولاً: بناء الجيش</a>
+        <a href="#admin">ثانياً: التنظيم الإداري والسياسي والقضائي</a>
+        <a href="#economy">ثالثاً: الاقتصاد ونظام الاحتكار</a>
+        <a href="#education">رابعاً: التعليم والبعثات</a>
+        <a href="#vocabulary">📖 قاموس المرشد</a>
+        <a href="#guide-briefing">🎙️ شرح المرشد بالإنجليزية</a>
+        <a href="#quiz">🎯 الأسئلة والمقالي</a>
+      </nav>
+    </details>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="relative overflow-hidden py-12 sm:py-16 border-b border-papyrus-300 bg-gradient-to-b from-papyrus-100 via-white to-papyrus-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6 pb-6 border-b border-papyrus-200">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-royal-900 text-amber-300 flex items-center justify-center font-bold text-lg shadow">
+            👑
+          </div>
+          <div>
+            <span class="text-xs font-bold text-slate-500 block">جامعة 6 أكتوبر — كلية السياحة والفنادق — قسم الإرشاد السياحي</span>
+            <span class="text-sm font-extrabold text-royal-950">مقرر: تاريخ مصر الحديث والمعاصر (إعداد د./ حسين السيد)</span>
+          </div>
+        </div>
+
+        <div class="inline-flex items-center gap-2 bg-rose-100 border border-rose-300 text-rose-900 px-3.5 py-1.5 rounded-full text-xs font-extrabold">
+          <span>✨</span>
+          <span>المحاضرة السادسة: محمد علي وبناء مصر الحديثة</span>
+        </div>
+      </div>
+
+      <!-- Exam Scope Notice -->
+      <div class="mb-6 bg-amber-50 border-2 border-amber-300 rounded-2xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+        <div class="flex items-start gap-3">
+          <span class="text-2xl leading-none">📝</span>
+          <div class="text-xs sm:text-sm text-amber-950 leading-relaxed">
+            <strong class="font-black block text-amber-900">تحديد الامتحان والأسئلة المقالية:</strong>
+            تندرج هذه المحاضرة ضمن محور <strong>«الحملة الفرنسية ومحمد علي وخلفاؤه» (المحاضرات ٤–٧)</strong>؛ ويأتي عليه <strong>سؤالان مقاليان</strong> في الامتحان من أي جزء داخل هذه المحاضرات.
+          </div>
+        </div>
+        <a href="#quiz" class="flex-shrink-0 inline-flex items-center gap-1.5 bg-amber-600 hover:bg-amber-700 text-white text-xs font-bold px-4 py-2 rounded-xl transition">
+          <span>عرض الأسئلة المقالية والموضوعية</span>
+          <span>↓</span>
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 text-right space-y-4">
+          <span class="text-xs font-black text-imperial-700 tracking-widest uppercase block font-cinzel">MUHAMMAD ALI & THE BUILDING OF MODERN EGYPT</span>
+
+          <h2 class="hero-title text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-normal">
+            <span class="block mb-2">محمد علي وبناء مصر الحديثة</span>
+            <span class="block text-transparent bg-clip-text bg-gradient-to-l from-royal-800 via-royal-600 to-imperial-700 pb-1">
+              الجيش والأسطول، الدولة المركزية، نظام الاحتكار، والتعليم والبعثات
+            </span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-3xl">
+            اعتمد محمد علي في تحقيق مشروعه الطموح لبناء مصر الحديثة على تنفيذ سياسة من شقين: الأول يختص بالشأن الداخلي، والآخر بالشأن الخارجي. وتعرض هذه المحاضرة ركائز السياسة الداخلية الأربع التي حولت مصر إلى دولة مؤسسات حديثة وقوة إقليمية كبرى.
+          </p>
+
+          <!-- Jump Pills -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-center">
+            <a href="#army" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">⚔️</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">المحور الأول</span>
+              <span class="text-xs font-black text-royal-800">بناء الجيش والأسطول</span>
+            </a>
+            <a href="#admin" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">⚖️</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">المحور الثاني</span>
+              <span class="text-xs font-black text-royal-800">الإدارة والسياسة والقضاء</span>
+            </a>
+            <a href="#economy" class="bg-white p-3 rounded-xl border border-papyrus-300 card-hover block">
+              <span class="text-lg block mb-0.5">🌾</span>
+              <span class="text-[11px] text-slate-500 font-semibold block">المحور الثالث</span>
+              <span class="text-xs font-black text-royal-800">الاقتصاد ونظام الاحتكار</span>
+            </a>
+            <a href="#education" class="bg-rose-50 p-3 rounded-xl border border-rose-200 card-hover block">
+              <span class="text-lg block mb-0.5">🎓</span>
+              <span class="text-[11px] text-rose-800 font-semibold block">المحور الرابع</span>
+              <span class="text-xs font-black text-rose-950">التعليم والبعثات ←</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-4 flex flex-col items-center justify-center">
+          <div class="bg-gradient-to-tr from-royal-950 to-royal-800 p-6 rounded-3xl text-white shadow-xl border-2 border-amber-300/40 w-full max-w-sm text-center">
+            <span class="text-3xl mb-2 block">🏛️</span>
+            <h3 class="text-lg font-black font-cinzel text-amber-300 mb-1">MODERN STATE</h3>
+            <p class="text-xs text-royal-200 mb-4">ملخص التواريخ والمؤسسات المحورية</p>
+            <div class="text-right text-xs space-y-2 bg-royal-950/60 p-3.5 rounded-xl border border-royal-700">
+              <div class="flex items-center justify-between">
+                <span class="text-slate-300">إصلاح الملكية وإلغاء الالتزام:</span>
+                <span class="font-bold text-amber-300">1808–1814م</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-300">مدرسة الضباط بأسوان:</span>
+                <span class="font-bold text-amber-300">1820م</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-300">تجنيد المصريين بنجاح:</span>
+                <span class="font-bold text-amber-300">1824م</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-300">القانون الأساسي (سياستنامة):</span>
+                <span class="font-bold text-amber-300">1837م</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-300">جمعية الحقانية:</span>
+                <span class="font-bold text-amber-300">1842م</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16">
+
+    <!-- Guide Briefing -->
+    <section id="guide-briefing" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">للاستزادة: شرح المرشد السياحي بالإنجليزية</summary>
+        <div class="course-fold-body" dir="ltr" style="text-align: left">
+          <div class="bg-gradient-to-br from-slate-950 via-slate-900 to-slate-950 text-white rounded-3xl p-6 sm:p-8 shadow-xl border-2 border-amber-500/40 space-y-4 font-sans text-xs sm:text-sm text-slate-200 leading-relaxed">
+            <div class="flex items-center gap-3 pb-3 border-b border-slate-700/80">
+              <span class="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-300 flex items-center justify-center text-xl shadow flex-shrink-0">🎙️</span>
+              <div>
+                <span class="text-[10px] sm:text-xs text-amber-300 font-bold tracking-widest uppercase block">TOUR GUIDE SPOKEN SCRIPT</span>
+                <h4 class="text-sm sm:text-base font-bold text-white leading-snug">Muhammad Ali Pasha: Architect of Modern Egypt</h4>
+              </div>
+            </div>
+            <p>
+              "Welcome to the Citadel of Cairo, the command center from which <strong class="text-amber-300">Muhammad Ali Pasha</strong> laid the foundations of modern Egypt. To protect his ambitious state-building project, Muhammad Ali placed the <strong class="text-amber-300">modern army</strong> at the heart of every reform—establishing the School of Medicine for army doctors and the School of Engineering (Muhandiskhana) for military industries."
+            </p>
+            <p>
+              "In 1820, he opened a modern officers' academy in distant <strong class="text-amber-300">Aswan</strong> under the French officer <strong class="text-amber-300">Colonel Sève (Suleiman Pasha al-Faransawi)</strong>. By 1824, after initial experiments, Egyptian peasants proved their exceptional discipline as regular soldiers, while shipyards in Bulaq and Alexandria forged a navy commanding the Eastern Mediterranean by 1830."
+            </p>
+            <p>
+              "Administratively, he divided Egypt into seven agricultural provinces (<strong class="text-amber-300">Mudiriyas</strong>) and five major urban governorates, capped by the <strong class="text-amber-300">Siyastname</strong> (Fundamental Law) of 1837. Economically, he implemented a strict <strong class="text-amber-300">Monopoly System</strong> across agriculture—introducing long-staple cotton in 1827 and the Delta Barrages—industry, and trade. Meanwhile, nine educational missions to Europe, notably <strong class="text-amber-300">Rifa'a al-Tahtawi's</strong> 1826 mission to France, the Bulaq Press (1820), and the School of Languages (1835), ignited Egypt's modern cultural renaissance."
+            </p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Vocabulary -->
+    <section id="vocabulary" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح قاموس ومصطلحات الدرس</summary>
+        <div class="course-fold-body">
+          <div class="bg-gradient-to-r from-rose-50 via-papyrus-100 to-rose-50 border-2 border-rose-300 rounded-3xl p-6 sm:p-8 shadow-sm">
+            <div class="mb-6">
+              <h3 class="text-lg sm:text-xl font-black text-slate-900">قاموس ومصطلحات المحاضرة السادسة</h3>
+              <span class="text-xs text-rose-800 font-bold tracking-wider block font-cinzel" dir="ltr" style="text-align: left;">TOUR GUIDE BILINGUAL GLOSSARY</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Monopoly System</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">نظام الاحتكار</h4>
+                <p class="text-xs text-slate-600">تحديد الحكومة لنوع الغلات والمصنوعات وأثمان شرائها وبيعها للمنافسة في التجارة الدولية.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Suleiman Pasha al-Faransawi</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">الكولونيل سيف (سليمان باشا الفرنساوي)</h4>
+                <p class="text-xs text-slate-600">الضابط الفرنسي الذي استقدمه محمد علي لتدريب الضباط بالنظام الحديث في مدرسة أسوان 1820م.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Siyastname (Fundamental Law 1837)</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">القانون الأساسي (سياستنامة 1837م)</h4>
+                <p class="text-xs text-slate-600">لائحة أصدرت لتنظيم الاختصاصات بين الدواوين السبعة في الحكومة المركزية.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Jami'iyat al-Haqqaniya (1842)</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">جمعية الحقانية (1842م)</h4>
+                <p class="text-xs text-slate-600">هيئة قضائية عليا (محكمة جنايات وجنح) لمحاكمة كبار الموظفين في قضايا الفساد أو التجاوز.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Delta Barrages & Perennial Irrigation</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">القناطر الخيرية والري الدائم</h4>
+                <p class="text-xs text-slate-600">مشروع عند رأس الدلتا حوّل أراضي الوجه البحري إلى الري الدائم وزراعة الأرض أكثر من مرة سنوياً.</p>
+              </div>
+              <div class="vocab-card bg-white/80 p-4 rounded-2xl border border-papyrus-300">
+                <span class="text-xs font-bold text-royal-700 block mb-1" dir="ltr">Bulaq Press & School of Languages</span>
+                <h4 class="text-sm font-black text-slate-900 mb-1">مطبعة بولاق (1820م) ومدرسة الألسن (1835م)</h4>
+                <p class="text-xs text-slate-600">أول مطبعة حكومية مصرية رسمية، ومدرسة أسسها رفاعة الطهطاوي لنقل علوم الغرب عبر الترجمة.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Section 1: Building the Army -->
+    <section id="army" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">١</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">FIRST: BUILDING THE ARMY</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">أولاً: سياسة محمد علي الداخلية — بناء الجيش</h3>
+        </div>
+      </div>
+
+      <div class="story-box rounded-2xl p-6 shadow-sm border border-papyrus-300">
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          كان <strong>الجيش</strong> هو المحور الأساسي والمحرك لسياسة محمد علي الإصلاحية وتحديث مرافق الدولة المختلفة؛ ومن ثَمَّ جاءت باقي الإصلاحات مرتبطة بالجيش: فكان إنشاء <strong>مدرسة الطب</strong> يرجع في الأصل لضرورة إعداد أطباء للجيش، كما كان إنشاء <strong>المهندسخانة</strong> لإعداد خبراء الصناعات التي ترتبط بالجيش من سلاح وذخيرة ومرافق. وعلى هذا، كان الجيش أداة لتقدم العمران في مصر بالإضافة إلى مهمته العسكرية الصرفة.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- أ- إعداد الضباط -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <div class="flex items-center gap-2 text-royal-800 font-black text-lg">
+            <span>🎖️</span>
+            <h4>أ- إعداد الضباط</h4>
+          </div>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>محاولة 1815م:</strong> أمر بتدريب فرقة من الجنود الألبان التي اشتركت في الحروب الوهابية، إلا أنهم رفضوا الخضوع للتدريب وتآمروا لخلعه، فتراجع عن المحاولة مؤقتاً.</li>
+            <li><strong>مدرسة أسوان (1820م):</strong> اعتزم فتح مدرسة في أسوان لتخريج ضباط على النظام الحديث، واستقدم لها <strong>الكولونيل سيف (سليمان باشا الفرنساوي)</strong>.</li>
+            <li><strong>سبب اختيار أسوان:</strong> لبعدها عن جو المؤامرات في القاهرة، وتجنباً لإثارة خواطر الناس ضد قيام مدرب أجنبي بتنظيم الجيش.</li>
+            <li><strong>النتيجة:</strong> لاقى الكولونيل سيف متاعب جمة في تعويد المماليك على النظام والطاعة حتى فكروا في اغتياله، لكنه صمد أمامهم بحزم، واستمر التدريب <strong>ثلاث سنوات</strong> تكونت بعدها الهيئة الأولى من الضباط، وتوسع لاحقاً بإنشاء مدارس للمشاة والفرسان والمدفعية.</li>
+          </ul>
+        </div>
+
+        <!-- ب- إعداد الجنود -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <div class="flex items-center gap-2 text-royal-800 font-black text-lg">
+            <span>🪖</span>
+            <h4>ب- إعداد الجنود</h4>
+          </div>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>استبعاد الترك والأرناؤوط والمصريين بدايةً:</strong> ابتعد عن الترك والأرناؤوط لطبيعتهم المتمردة، وعن المصريين في البداية خوفاً من ثورتهم.</li>
+            <li><strong>تجربة السودانيين:</strong> لجأ لتجنيد السودانيين، لكن التجربة فشلت لموت معظمهم لعدم ملاءمة الجو.</li>
+            <li><strong>الاعتماد على المصريين (1824م):</strong> قرر الاعتماد على المصريين عام 1824م وتمت التجربة بنجاح باهر أثبت فيه الفلاح المصري كفاءة في النظام والقتال بساحات اليونان.</li>
+            <li><strong>التطوير:</strong> استقدم طائفة من كبار الضباط الفرنسيين لمساعدته في التنظيم، وأرسل شباناً لأوروبا لدراسة الفنون العسكرية، وعند عودتهم حلوا محل المعلمين الأجانب في المدارس الحربية، وصار الجيش المصري الأقوى في المنطقة.</li>
+          </ul>
+        </div>
+
+        <!-- ج- الأسطول -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <div class="flex items-center gap-2 text-royal-800 font-black text-lg">
+            <span>⚓</span>
+            <h4>ج- الأسطول البحري</h4>
+          </div>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>البداية (1811م):</strong> بدأ ظهور البحرية عام 1811م حين شرع في بناء السفن لنقل الجنود للحجاز عبر البحر الأحمر.</li>
+            <li><strong>الترسانات:</strong> أنشأ ترسانة في <strong>بولاق</strong> ثم ترسانة كبرى في <strong>الإسكندرية</strong> لصناعة السفن الحربية والفرقاطات الضخمة.</li>
+            <li><strong>التدريب والبعثات:</strong> أنشأ معسكراً لتعليم البحارة التجديف وفنون القتال، وأقام مستشفى ومدرسة بحرية على ظهر إحدى السفن لإعداد الضباط، وأرسل البعثات إلى فرنسا وبريطانيا لإتمام علومهم عملياً.</li>
+            <li><strong>القوة الإقليمية:</strong> بحلول عام <strong>1830م</strong> كان لدى مصر أسطول قوي يفرض سيطرته على شرق البحر المتوسط.</li>
+          </ul>
+        </div>
+
+        <!-- د- مصانع الأسلحة والذخيرة -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <div class="flex items-center gap-2 text-royal-800 font-black text-lg">
+            <span>🛡️</span>
+            <h4>د- مصانع الأسلحة والذخيرة والتحصينات</h4>
+          </div>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>الاكتفاء الذاتي:</strong> بذل جهوده للاستغناء عن الاستيراد تماماً حتى لا تبقى قوة الدفاع تحت رحمة الدول الأجنبية.</li>
+            <li><strong>ترسانة القلعة والسبك:</strong> أقام ترسانة في القلعة لصنع الأسلحة الخفيفة وصب المدافع الضخمة، وأنشأ معاملاً للسبك وصناعة السيوف والحراب.</li>
+            <li><strong>مصانع البارود:</strong> أقام مصنعين كبار للبارود بـ <strong>الحوض المرصود</strong> و<strong>المقياس بجزيرة الروضة</strong> لضمان تدفق الذخيرة.</li>
+            <li><strong>تحصين البلاد:</strong> أصلح قلعة صلاح الدين، وبنى قلعة المقطم وقلاع الإسكندرية ورشيد ودمياط، وزودها بالمدافع الحديثة لتكون خط دفاع منيع.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Administrative, Political & Judicial -->
+    <section id="admin" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">٢</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">SECOND: ADMINISTRATION, POLITICS & JUDICIARY</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">ثانياً: التنظيم الإداري والسياسي والقضائي</h3>
+        </div>
+      </div>
+
+      <p class="text-sm sm:text-base text-slate-700 bg-white p-5 rounded-2xl border border-papyrus-300 shadow-sm">
+        أرسى محمد علي دعائم الدولة المركزية المنظمة، محولاً الفوضى الإدارية التي خلفتها العصور السابقة إلى نظام مؤسسي دقيق يخدم مشروعه التوسعي.
+      </p>
+
+      <!-- أ- التنظيم الإداري -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-papyrus-300 shadow-sm space-y-5">
+        <h4 class="text-lg font-black text-royal-900">أ- التنظيم الإداري (المديريات السبع والمحافظات الخمس)</h4>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div class="bg-papyrus-50 p-5 rounded-2xl border border-papyrus-200 space-y-2">
+            <span class="text-xs font-extrabold text-royal-700 block">الأقاليم الزراعية — 7 مديريات</span>
+            <p class="text-sm font-bold text-slate-900">المنوفية، الغربية، الدقهلية، الشرقية، الجيزة، البحيرة، وجرجا</p>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              يرأس كل مديرية <strong>«مدير»</strong>، وتقسم المديرية إلى مركز (<strong>مأمور</strong>)، وأقسام (<strong>ناظر</strong>)، وصولاً للقرى (<strong>عمدة أو شيخ بلد</strong>).
+            </p>
+          </div>
+          <div class="bg-rose-50 p-5 rounded-2xl border border-rose-200 space-y-2">
+            <span class="text-xs font-extrabold text-rose-800 block">الحواضر الكبرى والثغور — 5 محافظات</span>
+            <p class="text-sm font-bold text-slate-900">القاهرة، الإسكندرية، دمياط، رشيد، والسويس</p>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              استقلت إدارياً ويرأس كل منها <strong>«محافظ»</strong>، وكانت تتبع رقابة المركز (الحكومة المركزية بالقلعة) مباشرة دون وسيط لأهميتها الاستراتيجية والتجارية وحماية العاصمة والموانئ الحيوية.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ب & ج -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-lg font-black text-royal-900">ب- التنظيم السياسي والنيابي</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            اتسم الحكم بالطابع المطلق الفردي، لكنه استحدث دواوين استشارية لتنظيم العمل:
+          </p>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>الديوان العالي (1824م):</strong> برئاسة نائب الوالي (الكتخدا) ليكون بمثابة المكتب التنفيذي للوالي ومقره القلعة.</li>
+            <li><strong>مجلس المشورة (1829م):</strong> جمعية عمومية استشارية تضم الأعيان والعلماء للنظر في مسائل الإدارة والتعليم والأشغال العمومية الكبرى.</li>
+            <li><strong>المجلس العالي (1834م):</strong> يماثل «مجلس الوزراء» حالياً ويضم نظار الدواوين ورؤساء المصالح واثنين من الأعيان عن كل مديرية واثنين من المحاسبين.</li>
+            <li><strong>القانون الأساسي «سياستنامة» (1837م):</strong> لتنظيم الاختصاصات بين سبعة دواوين (الخديوي، الإيرادات، الجهادية، البحرية، المدارس، الأمور الإفرنجية والتجارة المصرية، الفابريقات).</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-lg font-black text-royal-900">ج- التنظيم القضائي</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            لم يكتفِ محمد علي بالقضاء الشرعي، بل استحدث هيئات قضائية متخصصة:
+          </p>
+          <ul class="list-disc list-inside space-y-2 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li><strong>الديوان الخديوي:</strong> أضاف له اختصاصات قضائية للفصل في المسائل العامة.</li>
+            <li><strong>جمعية الحقانية (1842م):</strong> كانت بمثابة محكمة جنايات وجنح عليا لمحاكمة كبار الموظفين في الدولة في قضايا الفساد أو التجاوز.</li>
+            <li><strong>مجلس التجارة (قومسيون التجارة):</strong> للنظر في المنازعات التجارية بين المصريين، أو بين المصريين والأجانب، وضمت عضويته تجاراً أجانب ومصريين لضمان العدالة في التعاملات الدولية وحماية الاستقرار الاقتصادي العام.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Economy & Monopoly -->
+    <section id="economy" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">٣</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">THIRD: ECONOMY & MONOPOLY SYSTEM</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">ثالثاً: الاقتصاد ونظام الاحتكار</h3>
+        </div>
+      </div>
+
+      <div class="bg-amber-50 border-r-4 border-amber-600 p-5 rounded-2xl text-sm text-slate-800 leading-relaxed">
+        <strong>تعريف نظام الاحتكار:</strong> نظم محمد علي الاقتصاد في الزراعة والصناعة والتجارة على قاعدة الاحتكار، ويعني أن تقوم الحكومة بتحديد نوع الغلات والمصنوعات وتحديد أثمان شرائها وبيعها، لضمان الدخول في سوق التجارة الدولية منافساً قوياً للدول الكبرى.
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- 1- الزراعة -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-4">
+          <h4 class="text-lg font-black text-emerald-900 flex items-center gap-2"><span>🌾</span> ١- الزراعة</h4>
+          <div class="text-xs sm:text-sm text-slate-700 space-y-3 leading-relaxed">
+            <p><strong>إصلاح الملكية (1808–1814م):</strong> ألغى نظام الالتزام وصادر أراضي الملتزمين وسجلها باسم الدولة، وضبط أراضي الأوقاف لتوجيه الفائض المالي لبناء القوة العسكرية.</p>
+            <p><strong>إجراءات النهوض بالإنتاج:</strong> (1) توزيع الأرض للانتفاع بواقع 3 إلى 5 أفدنة لكل أسرة، (2) إحلال أساليب جديدة واستقدام خبراء، (3) إنشاء مدرسة للزراعة، (4) شق ترعة المحمودية وإنشاء <strong>القناطر الخيرية</strong> عند رأس الدلتا مما حول الوجه البحري إلى <strong>«الري الدائم»</strong>، (5) تطوير زراعة <strong>القطن طويل التيلة (1827م)</strong>.</p>
+            <p class="bg-emerald-50 p-3 rounded-xl border border-emerald-200"><strong>تطبيق الاحتكار:</strong> تزويد الفلاح بالبذور والمواشي والآلات كقرض عيني وخصم قيمتها عند التسليم للشون الحكومية، وإلزامه بزراعة ما تقرره الحكومة.</p>
+          </div>
+        </div>
+
+        <!-- 2- الصناعة -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-4">
+          <h4 class="text-lg font-black text-royal-900 flex items-center gap-2"><span>🏭</span> ٢- الصناعة</h4>
+          <div class="text-xs sm:text-sm text-slate-700 space-y-3 leading-relaxed">
+            <p><strong>الأوضاع عند تولي الحكم:</strong> كانت يدوية بسيطة لا تفي بحاجة الجيش، وأصبح نظام الطوائف مجرد وسيلة للجباية دون نظر للكفاءة.</p>
+            <p><strong>إجراءات النهوض:</strong> (1) إقامة مصانع كبرى حكومية (<strong>الفابريقات</strong>) واستقدام خبراء أجانب، (2) إجبار مشايخ الحارات على جمع الصبية للعمل بالمصانع فصارت مدارس صناعية عملية، (3) بعثات للخارج لترجمة الكتب الفنية، (4) إنشاء ترسانات الأسلحة ومصانع الغزل والنسيج والسكر والورق والجلود.</p>
+            <p class="bg-rose-50 p-3 rounded-xl border border-rose-200"><strong>تطبيق الاحتكار:</strong> إمداد الصناع بالمواد الخام بالثمن الذي تحدده الحكومة، وشراء المنتجات النهائية بالسعر الذي تقرره، وتحقيق ربح للدولة من فارق السعرين.</p>
+          </div>
+        </div>
+
+        <!-- 3- التجارة -->
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-4">
+          <h4 class="text-lg font-black text-sky-900 flex items-center gap-2"><span>🚢</span> ٣- التجارة</h4>
+          <div class="text-xs sm:text-sm text-slate-700 space-y-3 leading-relaxed">
+            <p><strong>إجراءات التطوير:</strong> تمهيد الطرق البرية، تطهير البحر الأحمر من القرصنة، بناء أسطول تجاري قوي، وإصلاح الموانئ مما أعاد لمصر مكانتها كمركز للتجارة العالمية وجذب <strong>شركة الهند الشرقية البريطانية</strong> لاستخدام طريق مصر بدلاً من طريق رأس الرجاء الصالح الطويل.</p>
+            <p class="bg-sky-50 p-3 rounded-xl border border-sky-200"><strong>تطبيق الاحتكار:</strong> احتكار تسويق الحاصلات في الداخل عبر مخازن الدولة، والبيع للأجانب في الداخل أو الخارج عبر وكلاء تجاريين تابعين للحكومة، مع احتكار الواردات لضمان الميزان التجاري الإيجابي.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Education & Missions -->
+    <section id="education" class="scroll-mt-36 space-y-6">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-royal-800 text-white flex items-center justify-center font-bold text-lg shadow">٤</div>
+        <div>
+          <span class="text-xs font-bold text-royal-700 tracking-wider uppercase block font-cinzel">FOURTH: EDUCATION & MISSIONS</span>
+          <h3 class="text-2xl sm:text-3xl font-black text-slate-900">رابعاً: التعليم والبعثات</h3>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-base font-black text-royal-900">١- التعليم المدني الموازي</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            كان التعليم قبل محمد علي مقتصراً على المسار الديني المتمثل في الأزهر والكتاتيب. وبإدخال المدارس الحديثة (المهندسخانة، الطب، الزراعة، الصيدلة، الطب البيطري) ظهر مسار «تعليم مدني» موازٍ، مما أوجد تنوعاً فكرياً وثقافياً وتفاعلاً بناءً بين العلوم التراثية والعصرية.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-base font-black text-royal-900">٢- البعثات العلمية (1813–1847م)</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            أرسل <strong>تسع بعثات كبرى</strong> إلى أوروبا ضمت مئات الطلاب لدراسة الفنون العسكرية والطب والبناء والسفن والملاحة. ويُعد عام <strong>1826م العصر الذهبي للبعثات</strong> حين أوفدت البعثة الكبرى إلى فرنسا برئاسة <strong>رفاعة الطهطاوي</strong>، الذي عاد ليؤسس <strong>«مدرسة الألسن» (1835م)</strong> لتكون جسراً لنقل علوم الغرب عبر الترجمة وتخريج كوادر الدواوين.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 border-2 border-papyrus-300 shadow-sm space-y-3">
+          <h4 class="text-base font-black text-royal-900">٣- المطبعة وديوان المدارس</h4>
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            واكب ذلك حركة ترجمة واسعة وطباعة الكتب العلمية والأدبية في <strong>مطبعة بولاق (1820م)</strong>، وهي أول مطبعة حكومية مصرية رسمية. وتوج ذلك بإنشاء <strong>ديوان المدارس (1837م)</strong> كأول وزارة للتعليم في تاريخ مصر والمنطقة لتنظيم هذا الصرح وربطه باحتياجات الدولة.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz & Essay Section -->
+    <section id="quiz" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح تدريبات وأسئلة الدرس (المقالي والاختيار من متعدد)</summary>
+        <div class="course-fold-body">
+          <div class="bg-white rounded-3xl p-6 sm:p-10 border-2 border-papyrus-300 shadow-lg space-y-10">
+
+            <!-- Essay Questions Block -->
+            <div class="bg-amber-50/80 border-2 border-amber-300 rounded-2xl p-6 space-y-4">
+              <div class="flex items-center gap-3">
+                <span class="text-2xl">📝</span>
+                <div>
+                  <span class="text-xs font-bold text-amber-800 uppercase tracking-wider block font-cinzel">ESSAY EXAM QUESTIONS</span>
+                  <h4 class="text-lg sm:text-xl font-black text-slate-900">الأسئلة المقالية المتوقعة بنظام الامتحان (محور محمد علي)</h4>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-700">
+                تذكير: محور <strong>الحملة الفرنسية ومحمد علي وخلفاؤه</strong> عليه <strong>سؤالان مقاليان</strong> في الامتحان. راجع عناصر الإجابة النموذجية التالية:
+              </p>
+              <div class="space-y-3">
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س١: وضح جهود محمد علي في بناء الجيش المصري والأسطول ومصانع الأسلحة والذخيرة.</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• <strong>أهمية الجيش:</strong> محور السياسة الإصلاحية؛ ارتبطت به مدرسة الطب والمهندسخانة.</p>
+                    <p>• <strong>الضباط:</strong> فشل تجربة الألبان 1815م ← مدرسة أسوان 1820م بقيادة الكولونيل سيف (سليمان باشا الفرنساوي) بعيداً عن مؤامرات القاهرة واستمر التدريب 3 سنوات.</p>
+                    <p>• <strong>الجنود:</strong> استبعاد الترك والأرناؤوط، فشل تجربة السودانيين، ونجاح تجنيد المصريين 1824م (اليونان) وإرسال البعثات العسكرية.</p>
+                    <p>• <strong>الأسطول:</strong> بدأ 1811م (الحجاز)، ترسانة بولاق ثم الإسكندرية، مدرسة بحرية على سفينة، وبحلول 1830م سيطر على شرق المتوسط.</p>
+                    <p>• <strong>الأسلحة والذخيرة:</strong> ترسانة القلعة، مصنعا البارود بالحوض المرصود والمقياس بالروضة، وتحصين القلاع.</p>
+                  </div>
+                </details>
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س٢: اشرح مفهوم نظام الاحتكار وكيف طبقه محمد علي في الزراعة والصناعة والتجارة.</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• <strong>التعريف:</strong> قيام الحكومة بتحديد نوع الغلات والمصنوعات وأثمان شرائها وبيعها للمنافسة دولياً.</p>
+                    <p>• <strong>الزراعة:</strong> إلغاء الالتزام (1808–1814م)، توزيع 3–5 أفدنة، القناطر الخيرية والري الدائم، القطن طويل التيلة (1827م)، وإمداد الفلاح بقرض عيني يخصم عند التسليم للشون.</p>
+                    <p>• <strong>الصناعة:</strong> الفابريقات، جمع الصبية، البعثات الفنية، إمداد الصناع بالخامات وشراء المنتجات وتحقيق ربح من فارق السعرين.</p>
+                    <p>• <strong>التجارة:</strong> تطهير البحر الأحمر، جذب شركة الهند الشرقية، تسويق الحاصلات عبر مخازن ووكلاء الدولة واحتكار الواردات.</p>
+                  </div>
+                </details>
+                <details class="bg-white rounded-xl border border-amber-200 p-4">
+                  <summary class="font-bold text-sm text-slate-900 cursor-pointer">س٣: تحدث عن التنظيم الإداري والسياسي والقضائي، أو عن التعليم والبعثات في عهد محمد علي.</summary>
+                  <div class="mt-3 pt-3 border-t border-amber-100 text-xs sm:text-sm text-slate-700 space-y-1.5 leading-relaxed">
+                    <p>• <strong>الإدارة:</strong> 7 مديريات زراعية و5 محافظات رئيسية تتبع القلعة مباشرة.</p>
+                    <p>• <strong>السياسة والنيابة:</strong> الديوان العالي (1824م)، مجلس المشورة (1829م)، المجلس العالي (1834م)، والقانون الأساسي سياستنامة (1837م) لسبعة دواوين.</p>
+                    <p>• <strong>القضاء:</strong> الديوان الخديوي، جمعية الحقانية (1842م) لمحاكمة كبار الموظفين، ومجلس التجارة (قومسيون التجارة).</p>
+                    <p>• <strong>التعليم والبعثات:</strong> التعليم المدني الموازي، 9 بعثات (1813–1847م) أبرزها بعثة 1826م برئاسة رفاعة الطهطاوي، مدرسة الألسن (1835م)، مطبعة بولاق (1820م)، وديوان المدارس (1837م).</p>
+                  </div>
+                </details>
+              </div>
+            </div>
+
+            <!-- Interactive MCQs -->
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-papyrus-200 mb-6">
+                <div>
+                  <h4 class="text-lg font-bold text-slate-900">اختبر استيعابك للمحاضرة السادسة (٦ أسئلة تفاعلية)</h4>
+                  <p class="text-xs text-slate-500">اختر الإجابة الصحيحة لتكتشف التعليل فوراً.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                  <span id="quizScore" class="bg-rose-100 text-rose-900 px-3 py-1.5 rounded-full text-xs font-extrabold border border-rose-300">النتيجة: ٠ / ٦</span>
+                  <button onclick="resetQuiz()" class="text-xs text-slate-500 hover:text-royal-700 underline font-semibold">إعادة الاختبار</button>
+                </div>
+              </div>
+
+              <div class="space-y-6" id="quizContainer">
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الأول</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">لماذا اختار محمد علي مدينة أسوان عام 1820م لفتح مدرسة إعداد الضباط تحت قيادة الكولونيل سيف؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 1, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) لبعدها عن جو المؤامرات في القاهرة وتجنباً لإثارة خواطر الناس ضد مدرب أجنبي.</button>
+                    <button onclick="checkAnswer(this, 1, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) لوجود ترسانة السفن الكبرى فيها.</button>
+                    <button onclick="checkAnswer(this, 1, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) لأنها كانت مقر الديوان العالي.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الثاني</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">في أي عام قرر محمد علي الاعتماد على تجنيد المصريين بنجاح باهر أثبت فيه الفلاح المصري كفاءته في القتال باليونان؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 2, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) عام 1815م.</button>
+                    <button onclick="checkAnswer(this, 2, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) عام 1824م.</button>
+                    <button onclick="checkAnswer(this, 2, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) عام 1837م.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الثالث</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما الهيئة القضائية التي أنشأها محمد علي عام 1842م بمثابة محكمة جنايات وجنح عليا لمحاكمة كبار الموظفين في قضايا الفساد؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 3, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) مجلس المشورة.</button>
+                    <button onclick="checkAnswer(this, 3, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) جمعية الحقانية.</button>
+                    <button onclick="checkAnswer(this, 3, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) مجلس التجارة (قومسيون التجارة).</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الرابع</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما اسم القانون الذي أصدره محمد علي عام 1837م لتنظيم الاختصاصات بين سبعة دواوين؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 4, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) القانون الأساسي (سياستنامة).</button>
+                    <button onclick="checkAnswer(this, 4, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) اللائحة السعيدية.</button>
+                    <button onclick="checkAnswer(this, 4, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) قانون نامة.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال الخامس</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">ما المشروع الزراعي الذي كان نقطة تحول تاريخية سمح بتحويل أراضي الوجه البحري إلى «الري الدائم»؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 5, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) حفر قناة السويس.</button>
+                    <button onclick="checkAnswer(this, 5, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) إنشاء القناطر الخيرية عند رأس الدلتا.</button>
+                    <button onclick="checkAnswer(this, 5, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) تجفيف بحيرة المنزلة.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+
+                <div class="quiz-item p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200" data-answered="false">
+                  <span class="inline-block bg-royal-100 text-royal-800 text-xs font-bold px-2.5 py-0.5 rounded-md mb-2">السؤال السادس</span>
+                  <h5 class="text-base font-bold text-slate-800 mb-3">مَن ترأس البعثة الكبرى إلى فرنسا عام 1826م وعاد ليؤسس «مدرسة الألسن» عام 1835م؟</h5>
+                  <div class="space-y-2 text-sm text-slate-700">
+                    <button onclick="checkAnswer(this, 6, true)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">أ) رفاعة الطهطاوي.</button>
+                    <button onclick="checkAnswer(this, 6, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ب) علي مبارك.</button>
+                    <button onclick="checkAnswer(this, 6, false)" class="quiz-option w-full text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 transition">ج) عبد الرحمن الجبرتي.</button>
+                  </div>
+                  <div class="quiz-feedback hidden mt-3 p-3 rounded-xl text-xs font-bold"></div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Navigation Footer Next / Prev -->
+    <nav aria-label="تنقل المحاضرات" class="border-t border-papyrus-300 pt-8 pb-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <a href="lecture-05.html" class="p-4 rounded-2xl bg-white border border-papyrus-300 shadow-sm hover:border-royal-400 transition flex items-center gap-4 text-right">
+          <div class="w-12 h-12 rounded-xl bg-slate-100 flex items-center justify-center text-xl flex-shrink-0 text-slate-700">←</div>
+          <div>
+            <span class="text-xs font-bold text-slate-400 block">المحاضرة السابقة</span>
+            <span class="text-sm font-black text-slate-800 block">المحاضرة ٥: مصر من المقاومة حتى رحيل الحملة الفرنسية</span>
+          </div>
+        </a>
+        <a href="lecture-07.html" class="p-4 rounded-2xl bg-white border border-papyrus-300 shadow-sm hover:border-royal-400 transition flex items-center justify-between gap-4 text-right">
+          <div>
+            <span class="text-xs font-bold text-royal-600 block">المحاضرة التالية</span>
+            <span class="text-sm font-black text-slate-800 block">المحاضرة ٧: مصر في ظل خلفاء محمد علي (عباس وسعيد)</span>
+          </div>
+          <div class="w-12 h-12 rounded-xl royal-gradient text-white flex items-center justify-center text-xl flex-shrink-0">👑</div>
+        </a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="bg-royal-950 text-white border-t border-royal-800 py-8 px-4 mt-16 text-center text-xs space-y-3">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span>👑</span>
+        <span class="font-bold text-white">تاريخ مصر الحديث والمعاصر • المستوى الرابع • قسم الإرشاد السياحي</span>
+      </div>
+      <div class="text-slate-400">
+        <a href="../portal.html" class="text-amber-400 hover:underline">بوابة دليل السياحة</a> • قسم الإرشاد السياحي
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let correctCount = 0;
+    const totalQ = 6;
+    const feedbacks = {
+      1: { true: 'إجابة صحيحة! اختار أسوان لبعدها عن جو المؤامرات في القاهرة وتجنباً لإثارة خواطر الناس ضد مدرب أجنبي.', false: 'غير صحيح؛ اختارها لبعدها عن مؤامرات القاهرة وتجنباً لإثارة خواطر الناس.' },
+      2: { true: 'إجابة صحيحة! بدأ الاعتماد على المصريين عام 1824م بنجاح باهر في اليونان.', false: 'غير صحيح؛ عام 1824م هو عام نجاح تجنيد المصريين.' },
+      3: { true: 'إجابة صحيحة! جمعية الحقانية (1842م) كانت محكمة جنايات وجنح عليا لمحاكمة كبار الموظفين.', false: 'غير صحيح؛ الإجابة الصحيحة هي جمعية الحقانية (1842م).' },
+      4: { true: 'إجابة صحيحة! القانون الأساسي (سياستنامة) صدر عام 1837م لتنظيم اختصاصات الدواوين السبعة.', false: 'غير صحيح؛ الإجابة الصحيحة هي القانون الأساسي (سياستنامة) 1837م.' },
+      5: { true: 'إجابة صحيحة! القناطر الخيرية عند رأس الدلتا حولت الوجه البحري إلى الري الدائم.', false: 'غير صحيح؛ المشروع هو القناطر الخيرية عند رأس الدلتا.' },
+      6: { true: 'إجابة صحيحة! رفاعة الطهطاوي ترأس بعثة 1826م وأسس مدرسة الألسن عام 1835م.', false: 'غير صحيح؛ هو رفاعة الطهطاوي.' }
+    };
+    function checkAnswer(btn, qNum, isCorrect) {
+      const parent = btn.closest('.quiz-item');
+      if (parent.dataset.answered === 'true') return;
+      parent.dataset.answered = 'true';
+      parent.querySelectorAll('.quiz-option').forEach(opt => opt.disabled = true);
+      const feedback = parent.querySelector('.quiz-feedback');
+      feedback.classList.remove('hidden');
+      if (isCorrect) {
+        btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'font-bold');
+        feedback.classList.add('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900');
+        feedback.textContent = '✨ ' + feedbacks[qNum].true;
+        correctCount++;
+      } else {
+        btn.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-950', 'font-bold');
+        feedback.classList.add('bg-rose-50', 'border', 'border-rose-200', 'text-rose-900');
+        feedback.textContent = '❌ ' + feedbacks[qNum].false;
+      }
+      document.getElementById('quizScore').textContent = `النتيجة: ${correctCount} / ${totalQ}`;
+    }
+    function resetQuiz() {
+      correctCount = 0;
+      document.getElementById('quizScore').textContent = `النتيجة: ٠ / ٦`;
+      document.querySelectorAll('.quiz-item').forEach(item => {
+        item.dataset.answered = 'false';
+        item.querySelectorAll('.quiz-option').forEach(opt => {
+          opt.disabled = false;
+          opt.classList.remove('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'bg-rose-100', 'border-rose-500', 'text-rose-950', 'font-bold');
+        });
+        const feedback = item.querySelector('.quiz-feedback');
+        feedback.classList.add('hidden');
+        feedback.classList.remove('bg-emerald-50', 'border', 'border-emerald-200', 'text-emerald-900', 'bg-rose-50', 'border-rose-200', 'text-rose-900');
+      });
+    }
+  </script>
+  <script src="../assets/course-ui.js" defer></script>
+</body>
+</html>
