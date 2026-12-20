@@ -10092,6 +10092,8 @@ const LandingHero = ({
   className: "nile-links",
   "aria-label": "\u0627\u0644\u062A\u0646\u0642\u0644"
 }, /*#__PURE__*/React.createElement("button", {
+  onClick: () => onSelectTab('intro')
+}, "\u0627\u0644\u0645\u0642\u062F\u0645\u0629 (\u0627\u0644\u0645\u0642\u0627\u0644\u064A)"), /*#__PURE__*/React.createElement("button", {
   onClick: onStart
 }, "\u0631\u062D\u0644\u0629 \u0627\u0644\u062A\u0639\u0644\u0651\u0645"), /*#__PURE__*/React.createElement("button", {
   onClick: () => onSelectTab('learn')
@@ -10104,7 +10106,7 @@ const LandingHero = ({
     gap: '10px'
   }
 }, /*#__PURE__*/React.createElement("a", {
-  href: "../portal.html",
+  href: "portal.html",
   className: "nile-nav-cta",
   style: {
     display: 'inline-flex',
@@ -10115,7 +10117,7 @@ const LandingHero = ({
     color: '#1e757c',
     fontWeight: 'bold'
   }
-}, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, "\u062F\u0644\u064A\u0644 \u0627\u0644\u0633\u064A\u0627\u062D\u0629")), /*#__PURE__*/React.createElement("button", {
+}, /*#__PURE__*/React.createElement("span", null, "\uD83C\uDFDB\uFE0F"), /*#__PURE__*/React.createElement("span", null, "\u0628\u0648\u0627\u0628\u0629 \u0633\u064A\u0627\u062D\u0629 2026")), /*#__PURE__*/React.createElement("button", {
   className: "nile-nav-cta",
   onClick: onStart
 }, "\u0627\u062F\u062E\u0644 \u0639\u0627\u0644\u0645 \u0627\u0644\u0623\u062C\u062F\u0627\u062F \u2190"))), /*#__PURE__*/React.createElement("main", {
@@ -10135,7 +10137,7 @@ const LandingHero = ({
   className: "nile-sample",
   onClick: () => onSelectTab('learn')
 }, "\u0627\u0633\u062A\u0643\u0634\u0641 \u0627\u0644\u0631\u0645\u0648\u0632"), /*#__PURE__*/React.createElement("a", {
-  href: "../portal.html",
+  href: "portal.html",
   style: {
     display: 'inline-flex',
     alignItems: 'center',
@@ -10155,8 +10157,8 @@ const LandingHero = ({
 }, /*#__PURE__*/React.createElement("span", null, "\u2727"), " \u062E\u062F \u0623\u0648\u0644 \u062E\u0637\u0648\u0629. \u0643\u0644 \u062D\u0643\u0627\u064A\u0629 \u0639\u0638\u064A\u0645\u0629 \u0628\u062F\u0623\u062A \u0628\u0631\u0645\u0632.")), /*#__PURE__*/React.createElement("div", {
   className: "nile-art"
 }, /*#__PURE__*/React.createElement("img", {
-  src: "../assets/nile-hero.webp",
-  srcSet: "../assets/nile-hero-640.webp 640w, ../assets/nile-hero.webp 1122w",
+  src: "assets/nile-hero.webp",
+  srcSet: "assets/nile-hero-640.webp 640w, assets/nile-hero.webp 1122w",
   sizes: "(max-width:480px) calc(100vw - 44px), (max-width:900px) 490px, (max-width:1400px) 44vw, 570px",
   width: "1122",
   height: "1402",
@@ -10436,26 +10438,369 @@ const SignPicker = ({
     className: "sign-picker-foot"
   }, "\u0627\u062E\u062A\u0627\u0631 \u0623\u064A \u0631\u0645\u0632 \u0644\u0639\u0631\u0636 \u0634\u0631\u062D\u0647 \u0648\u0623\u0645\u062B\u0644\u062A\u0647 \u0648\u0627\u0644\u062A\u062F\u0631\u0651\u0628 \u0639\u0644\u0649 \u0631\u0633\u0645\u0647.")));
 };
+const introData = {
+  "titleAr": "القسم التمهيدي: اللغة المصرية القديمة وخطوطها ومراحلها",
+  "titleEn": "Introduction: The Egyptian Language, Its Scripts & Stages (Gardiner §4)",
+  "subtitleAr": "ملخص شامل للمقالي والصح والخطأ — مستند إلى إلين جاردنر (§4، ص 5) ومحاضرة المقدمة",
+  "goldenRule": {
+    "title": "القاعدة الذهبية قبل المذاكرة",
+    "rule": "الهيروغليفية ليست لغة — الهيروغليفية خط!",
+    "explanation": "اللغة المصرية القديمة لغة واحدة عاشت أكثر من 3000 سنة، وكُتبت بأربعة خطوط (الهيروغليفي، الهيراطيقي، الديموطيقي، القبطي)، مثل العربية تماماً: لغة واحدة تُكتب بخطوط متعددة (النسخ، الرقعة، الثلث، الكوفي، الديواني). فلو جاء في الامتحان أن «الهيروغليفية إحدى لغات مصر القديمة» فالإجابة خطأ لأنها خط لا لغة.",
+    "names": ["لسان مصر", "كلام مصر", "كلام أهل مصر", "كلام الإله / الكلام المقدس (مِدو نِتر)"],
+    "whyInvented": ["الانتقال من الصيد والتنقل إلى الاستقرار على ضفاف النيل والزراعة، فظهرت الحاجة لتسجيل حدود الأرض وحساب المحصول وأحداث الحياة.", "الإيمان بالبعث والخلود بعد الموت، وضرورة حفظ اسم المتوفى على جدران المقبرة والتماثيل لتتعرّف عليه الروح.", "الكتابة هي الحد الفاصل بين عصور ما قبل التاريخ والعصور التاريخية؛ بدأت في مصر قبل الأسرة الأولى بنحو قرنين، وظهرت أولى العلامات التصويرية على أواني عصر نقادة (كما ذكر فلندرز بتري)."]
+  },
+  "scripts": [{
+    "id": "hieroglyphic",
+    "order": 1,
+    "nameAr": "الخط الهيروغليفي",
+    "nameEn": "Hieroglyphic",
+    "etymology": "من اليونانية: hieros (مقدس) + glyphein (نقش) = «النقش المقدس»",
+    "material": "النقش بالأزاميل على الحجر: جدران المعابد والمقابر والتماثيل واللوحات.",
+    "direction": "يُكتب من اليمين إلى اليسار أو من اليسار إلى اليمين (أو رأسياً)، والقاعدة أن تقرأ باتجاه وجه العلامة (الإنسان/الطير ينظر لبداية السطر).",
+    "features": "خط العلامات الكاملة المستمدة من الطبيعة (أحادية الصوت، ثنائية، ثلاثية، وقليل رباعية) مع مخصصات في آخر الكلمة لا تُنطق لكنها تحدد المعنى العام. أسماء الملوك توضع داخل إطار بيضاوي يُسمى «الخرطوش».",
+    "memoryKey": "الهيروغليفي = حجر"
+  }, {
+    "id": "hieratic",
+    "order": 2,
+    "nameAr": "الخط الهيراطيقي",
+    "nameEn": "Hieratic",
+    "etymology": "من اليونانية: hieratikos = «كهنوتي» (لأن الكهنة أكثر من استخدمه)",
+    "material": "يُكتب بقلم البوص والحبر على ورق البردي والشقافة (الأوستراكا).",
+    "direction": "من اليمين إلى اليسار فقط.",
+    "features": "تبسيط واختصار للعلامات الهيروغليفية لتسريع الكتابة في المعاملات اليومية والنصوص الدينية والأدبية والإدارية.",
+    "memoryKey": "الهيراطيقي = بوص"
+  }, {
+    "id": "demotic",
+    "order": 3,
+    "nameAr": "الخط الديموطيقي",
+    "nameEn": "Demotic",
+    "etymology": "من اليونانية: demos = «شعبي» (بمعنى خط المعاملات اليومية، لا خط الطبقات الشعبية فقط)",
+    "material": "البردي والأوستراكا (قطعة فخار أو حجر جيري مكسور مثل المسودة).",
+    "direction": "من اليمين إلى اليسار فقط.",
+    "features": "تبسيط ثالث أشد سرعة واختصاراً من الهيراطيقي (أقرب لخط الرقعة في العربية). ظهر من القرن 8 ق.م حتى القرن 5 م. لم يُلغِ الهيروغليفي ولا الهيراطيقي بل تقاسمت الخطوط الثلاثة العمل.",
+    "memoryKey": "الديموطيقي = معاملات"
+  }, {
+    "id": "coptic",
+    "order": 4,
+    "nameAr": "الخط القبطي",
+    "nameEn": "Coptic",
+    "etymology": "من اليونانية: Aigyptios = «مصري» (نسبة إلى مصر)",
+    "material": "البردي والرقوق والمخطوطات الكنسية (من القرن 3 م فصاعداً).",
+    "direction": "من اليسار إلى اليمين (تبعاً للأبجدية اليونانية).",
+    "features": "كسر سلسلة العلامات المصرية؛ استخدم الأبجدية اليونانية (24 حرفاً) + 7 علامات من الديموطيقي للأصوات غير الموجودة في اليونانية. وهو أول خط مصري يكتب حروف الحركة (الصوائت)، مما كشف النطق الحقيقي للكلمات المصرية القديمة.",
+    "memoryKey": "القبطي = يوناني + 7"
+  }],
+  "stages": [{
+    "id": "old-egyptian",
+    "order": 1,
+    "nameAr": "المصرية القديمة",
+    "nameEn": "Old Egyptian",
+    "dynasties": "الأسرات 1 – 8 (العصر العتيق والدولة القديمة)",
+    "dates": "نحو 3180 – 2240 ق.م",
+    "gardinerSummary": "لغة الأسرات 1–8؛ تشمل نصوص الأهرام (التي تحتفظ بخصائص وإملاء خاصين)، والصيغ الجنائزية، ونقوش المقابر، وبعض السير الذاتية الرسمية.",
+    "lectureSummary": "مرحلة التأسيس ووضع اللبنات الأولى في بناء اللغة؛ أشهر نصوصها نصوص الأهرام."
+  }, {
+    "id": "middle-egyptian",
+    "order": 2,
+    "nameAr": "المصرية الوسطى (الكلاسيكية)",
+    "nameEn": "Middle Egyptian",
+    "dynasties": "الأسرات 9 – منتصف 18 (الانتقال الأول، الدولة الوسطى، وبداية الحديثة)",
+    "dates": "نحو 2240 – 1990 ق.م (وبقيت لغة الأدب والدين حتى العصر اليوناني الروماني)",
+    "gardinerSummary": "ربما كانت عامية الأسرات 9–11 ثم شابتها عناصر شعبية لاحقة؛ استمرت في النقوش التذكارية والأدب حتى العصر اليوناني الروماني، وظلت الصيغة الأقدم لغةً دينية.",
+    "lectureSummary": "أهم مرحلة عند العلماء: مرحلة النضج الكامل والكلاسيكية، كُتبت بها أغلب النصوص الأدبية والدينية، وهي اللغة التي تُدرَس في القواعد."
+  }, {
+    "id": "late-egyptian",
+    "order": 3,
+    "nameAr": "المصرية المتأخرة",
+    "nameEn": "Late Egyptian",
+    "dynasties": "الأسرات 18 – 24 (الدولة الحديثة والعصر المتأخر)",
+    "dates": "نحو 1573 – 715 ق.م",
+    "gardinerSummary": "عامية الأسرات 18–24؛ تظهر أساساً في الوثائق التجارية والرسائل والقصص، وبقدر ما في النقوش الرسمية منذ الأسرة 19، مع دخول كلمات أجنبية وتداخلها غالباً مع الأسلوب الكلاسيكي.",
+    "lectureSummary": "لغة الدولة الحديثة والعصر المتأخر في الرسائل والقصص والمعاملات، كُتبت بالهيراطيقي والديموطيقي."
+  }, {
+    "id": "demotic-stage",
+    "order": 4,
+    "nameAr": "المرحلة الديموطيقية",
+    "nameEn": "Demotic",
+    "dynasties": "الأسرة 25 – أواخر العصر الروماني",
+    "dates": "715 ق.م – 470 م",
+    "gardinerSummary": "تُطلق على اللغة المستخدمة في الكتب والوثائق المكتوبة بالخط الديموطيقي، وتمزج بين الأسلوب الكلاسيكي القديم والعناصر المتأخرة.",
+    "lectureSummary": "مرحلة لغوية مستقلة كُتبت بالخط الديموطيقي؛ انتبه: المرحلة اللغوية غير الخط نفسه."
+  }, {
+    "id": "coptic-stage",
+    "order": 5,
+    "nameAr": "المرحلة القبطية",
+    "nameEn": "Coptic",
+    "dynasties": "من القرن 3 م حتى انقراضها كلغة منطوقة في القرن 16 م",
+    "dates": "القرن 3 م – 16 م (تراجع بعد الفتح العربي 640 / 641 م)",
+    "gardinerSummary": "آخر تطورات اللغة المصرية القديمة مكتوبةً بالأبجدية اليونانية مضافاً إليها 7 علامات مشتقة من الهيروغليفية (عبر الديموطيقي). بعد الفتح العربي حلت العربية محلها تدريجياً وانقرضت كلغة منطوقة في القرن 16 م، ولا تزال تُقرأ في الكنائس.",
+    "lectureSummary": "تعددت لهجاتها (الصعيدية، البحيرية، الفيومية، الأخميمية)، وما زالت البحيرية مستخدمة في صلوات الكنائس حتى اليوم."
+  }],
+  "rosettaAndScholars": {
+    "manethoNote": "تقسيم مصر إلى 30 أسرة وضعه المؤرخ مانيتون، أما تقسيم المراحل اللغوية الخمس فوضعَه العلماء المحدثون بناءً على تغيرات النحو والصرف والمخصصات والقيم الصوتية.",
+    "rosettaPoints": ["اكتشفته الحملة الفرنسية عام 1799 م أثناء حفر خندق حول قلعة سان جوليان في رشيد (وهو من البازلت الأسود، محفوظ الآن في المتحف البريطاني منذ 1801 م).", "يتضمن مرسوماً صادراً من كهنة منف عام 196 ق.م شكراً لبطليموس الخامس، ومكتوباً بثلاثة خطوط: الهيروغليفي (أعلى)، الديموطيقي (وسط)، اليوناني (أسفل).", "الخطوة الأولى كانت للإنجليزي توماس يونج الذي أدرك أن الخراطيش تحوي أسماءً ملكية واستعان بمسلة فيلة (اسم كليوباترا).", "الفضل الأكبر لجان فرانسوا شامبليون (1822 م) الذي أتقن اليونانية والقبطية وقارن خرطوش بطليموس بكليوباترا، وأثبت أن الكتابة تجمع بين العلامات الصوتية (أحادية وثنائية وثلاثية) والمخصصات غير المنطوقة."],
+    "arabScholars": ["سبق العلماء العرب شامبليون بقرون في محاولة قراءة العلامات المصرية، ومن أبرزهم: ابن وحشية النبطي، وذو النون المصري، والمقريزي.", "وصلوا إلى قيم صوتية صحيحة لبعض العلامات، وأدركوا أن العلامات في آخر الكلمة مخصصات تحدد المعنى."]
+  },
+  "examTraps": [{
+    "statement": "الهيروغليفية إحدى لغات مصر القديمة.",
+    "isTrue": false,
+    "correction": "خطأ — الهيروغليفية خطّ (كتابة) لا لغة؛ اللغة المصرية القديمة لغة واحدة كُتبت بأربعة خطوط."
+  }, {
+    "statement": "الديموطيقي هو خط النصوص الدينية.",
+    "isTrue": false,
+    "correction": "خطأ — الديموطيقي خط المعاملات اليومية (مثل الرقعة)، أما الهيراطيقي (الكهنوتي) فهو الذي ارتبط أكثر بالنصوص الدينية."
+  }, {
+    "statement": "استخدم الخط القبطي الأبجدية اليونانية وزاد عليها 7 علامات من الديموطيقي.",
+    "isTrue": true,
+    "correction": "صح — 24 حرفاً يونانياً + 7 علامات ديموطيقية للأصوات المصرية غير الموجودة في اليونانية، وهو أول خط يكتب حروف الحركة."
+  }, {
+    "statement": "الهيروغليفي يُكتب من اليمين إلى اليسار فقط.",
+    "isTrue": false,
+    "correction": "خطأ — يُكتب في الاتجاهين (من اليمين لليسار ومن اليسار لليمين، أو رأسياً) ويُقرأ باتجاه وجه العلامات، بينما الهيراطيقي والديموطيقي من اليمين لليسار فقط."
+  }, {
+    "statement": "أعلن شامبليون فك رموز اللغة المصرية القديمة سنة 1822 م.",
+    "isTrue": true,
+    "correction": "صح — بعد مقارنة خرطوش بطليموس على حجر رشيد بخرطوش كليوباترا على مسلة فيلة بالاستعانة بالقبطية واليونانية."
+  }, {
+    "statement": "كُتب حجر رشيد بثلاثة خطوط (هيروغليفي، ديموطيقي، يوناني).",
+    "isTrue": true,
+    "correction": "صح — مرسوم كهنة منف سنة 196 ق.م لبطليموس الخامس."
+  }],
+  "essayPlan": ["1) التمهيد: اللغة المصرية القديمة لغة واحدة عاشت أكثر من 3000 سنة، والهيروغليفية خط لا لغة، وبداية الكتابة كحد فاصل بين ما قبل التاريخ والعصور التاريخية (عصر نقادة / الحاجة الإدارية والعقائدية).", "2) الخطوط الأربعة بالترتيب الزمني: الهيروغليفي (الحجر والمعابد، العلامات الصوتية والمخصصات، الخرطوش)، الهيراطيقي (الكهنوتي بالبوص على البردي)، الديموطيقي (خط المعاملات اليومية)، القبطي (اليوناني + 7 علامات ديموطيقية + حروف الحركة).", "3) المراحل اللغوية الخمس عند جاردنر (§4): القديمة (الأسرات 1–8 / نصوص الأهرام)، الوسطى الكلاسيكية (9–منتصف 18 / لغة الأدب والقواعد)، المتأخرة (18–24)، الديموطيقية (الأسرة 25–الروماني)، القبطية (القرن 3–16 م)، مع التنبيه على الفرق بين المرحلة اللغوية والخط.", "4) اتجاه الكتابة وحجر رشيد (1799 م / 196 ق.م / ثلاث خطوط) وجهود توماس يونج وشامبليون (1822 م) مع الإشارة لسبق العلماء العرب (ابن وحشية، ذو النون المصري، المقريزي)."]
+};
+
+// Source: src/sections/IntroSection.jsx
+const IntroSection = () => {
+  const [revealedTraps, setRevealedTraps] = useState({});
+  const toggleTrap = index => setRevealedTraps(prev => ({
+    ...prev,
+    [index]: !prev[index]
+  }));
+  return /*#__PURE__*/React.createElement("div", {
+    className: "max-w-5xl mx-auto p-3 sm:p-4 md:p-6 mt-2 sm:mt-4 space-y-5 sm:space-y-6",
+    dir: "rtl"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-gradient-to-l from-amber-500/15 via-amber-50 to-white border border-amber-200 rounded-2xl p-4 sm:p-6 shadow-sm"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-2 mb-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "inline-flex items-center gap-1.5 bg-amber-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow-2xs"
+  }, /*#__PURE__*/React.createElement(Icon, {
+    name: "BookOpen",
+    size: 14
+  }), /*#__PURE__*/React.createElement("span", null, "\u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u0642\u0627\u0644\u064A \u0627\u0644\u0623\u0633\u0627\u0633\u064A")), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-amber-900 bg-amber-100 border border-amber-200 px-2.5 py-0.5 rounded-md",
+    dir: "ltr"
+  }, "Gardiner \xA74 (p. 5)")), /*#__PURE__*/React.createElement("h2", {
+    className: "text-lg sm:text-2xl font-bold text-slate-900 leading-snug"
+  }, introData.titleAr), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm font-medium text-stone-500 mt-1",
+    dir: "ltr"
+  }, introData.titleEn), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-700 mt-2 leading-relaxed"
+  }, introData.subtitleAr)), /*#__PURE__*/React.createElement("section", {
+    id: "intro-basics",
+    "data-nav-target": "intro-basics",
+    "data-content-id": "intro-basics",
+    "data-content-detail": "\u0627\u0644\u0642\u0627\u0639\u062F\u0629 \u0627\u0644\u0630\u0647\u0628\u064A\u0629 \u0648\u0646\u0634\u0623\u0629 \u0627\u0644\u0643\u062A\u0627\u0628\u0629",
+    className: "bg-white border border-stone-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 scroll-mt-20"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "border-r-4 border-amber-500 bg-amber-50/70 p-3.5 sm:p-4 rounded-xl"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-amber-800 block mb-1"
+  }, introData.goldenRule.title), /*#__PURE__*/React.createElement("h3", {
+    className: "text-base sm:text-xl font-bold text-slate-900"
+  }, introData.goldenRule.rule), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-700 leading-relaxed mt-2"
+  }, introData.goldenRule.explanation)), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-2 gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-stone-50 border border-stone-200 rounded-xl p-3.5 sm:p-4 space-y-2"
+  }, /*#__PURE__*/React.createElement("h4", {
+    className: "font-bold text-slate-800 text-sm sm:text-base"
+  }, "\u062A\u0633\u0645\u064A\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u064A\u0646 \u0644\u0644\u063A\u062A\u0647\u0645"), /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap gap-1.5"
+  }, introData.goldenRule.names.map((name, i) => /*#__PURE__*/React.createElement("span", {
+    key: i,
+    className: "text-xs bg-white border border-amber-200 text-amber-900 font-semibold px-2.5 py-1 rounded-lg"
+  }, name)))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-stone-50 border border-stone-200 rounded-xl p-3.5 sm:p-4 space-y-2"
+  }, /*#__PURE__*/React.createElement("h4", {
+    className: "font-bold text-slate-800 text-sm sm:text-base"
+  }, "\u0644\u0645\u0627\u0630\u0627 \u0627\u062E\u062A\u0631\u0639 \u0627\u0644\u0645\u0635\u0631\u064A \u0627\u0644\u0643\u062A\u0627\u0628\u0629\u061F"), /*#__PURE__*/React.createElement("ul", {
+    className: "space-y-1.5 text-xs sm:text-sm text-stone-700 list-disc pr-4 leading-relaxed"
+  }, introData.goldenRule.whyInvented.map((point, i) => /*#__PURE__*/React.createElement("li", {
+    key: i
+  }, point)))))), /*#__PURE__*/React.createElement("section", {
+    id: "intro-scripts",
+    "data-nav-target": "intro-scripts",
+    "data-content-id": "intro-scripts",
+    "data-content-detail": "\u0627\u0644\u062E\u0637\u0648\u0637 \u0627\u0644\u0623\u0631\u0628\u0639\u0629 \u0644\u0644\u063A\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629",
+    className: "bg-white border border-stone-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 scroll-mt-20"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base sm:text-xl font-bold text-slate-900"
+  }, "\u0627\u0644\u062E\u0637\u0648\u0637 \u0627\u0644\u0623\u0631\u0628\u0639\u0629 \u0644\u0644\u063A\u0629 \u0627\u0644\u0645\u0635\u0631\u064A\u0629 \u0627\u0644\u0642\u062F\u064A\u0645\u0629"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-500"
+  }, "\u0627\u0644\u062B\u0644\u0627\u062B\u0629 \u0627\u0644\u0623\u0648\u0644\u0649 \u0645\u0631\u0627\u062D\u0644 \u062A\u0628\u0633\u064A\u0637 \u0644\u0646\u0641\u0633 \u0627\u0644\u0646\u0638\u0627\u0645\u060C \u0648\u0627\u0644\u0631\u0627\u0628\u0639 (\u0627\u0644\u0642\u0628\u0637\u064A) \u0627\u0633\u062A\u062E\u062F\u0645 \u0627\u0644\u0623\u0628\u062C\u062F\u064A\u0629 \u0627\u0644\u064A\u0648\u0646\u0627\u0646\u064A\u0629")), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-amber-900 bg-amber-100 border border-amber-200 px-3 py-1 rounded-full"
+  }, "4 \u062E\u0637\u0648\u0637")), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-2 gap-3.5 sm:gap-4"
+  }, introData.scripts.map(s => /*#__PURE__*/React.createElement("div", {
+    key: s.id,
+    className: "bg-stone-50/80 border border-stone-200 rounded-xl p-4 space-y-2 hover:border-amber-300 transition-colors"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-7 h-7 rounded-full bg-amber-600 text-white font-bold text-xs flex items-center justify-center shrink-0"
+  }, s.order), /*#__PURE__*/React.createElement("h4", {
+    className: "font-bold text-slate-900 text-sm sm:text-base"
+  }, s.nameAr)), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-amber-800 bg-amber-100/80 px-2 py-0.5 rounded-md",
+    dir: "ltr"
+  }, s.nameEn)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-amber-900 font-semibold"
+  }, s.etymology), /*#__PURE__*/React.createElement("div", {
+    className: "text-xs text-stone-700 space-y-1 leading-relaxed"
+  }, /*#__PURE__*/React.createElement("p", null, /*#__PURE__*/React.createElement("b", null, "\u0627\u0644\u0623\u062F\u0627\u0629 \u0648\u0627\u0644\u0645\u0627\u062F\u0629:"), " ", s.material), /*#__PURE__*/React.createElement("p", null, /*#__PURE__*/React.createElement("b", null, "\u0627\u0644\u0627\u062A\u062C\u0627\u0647:"), " ", s.direction), /*#__PURE__*/React.createElement("p", null, /*#__PURE__*/React.createElement("b", null, "\u0627\u0644\u062E\u0635\u0627\u0626\u0635:"), " ", s.features)), /*#__PURE__*/React.createElement("div", {
+    className: "pt-1"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "inline-block text-[11px] font-bold bg-white border border-amber-300 text-amber-900 px-2.5 py-0.5 rounded-md"
+  }, "\u0645\u0641\u062A\u0627\u062D \u0627\u0644\u062D\u0641\u0638: ", s.memoryKey)))))), /*#__PURE__*/React.createElement("section", {
+    id: "intro-stages",
+    "data-nav-target": "intro-stages",
+    "data-content-id": "intro-stages",
+    "data-content-detail": "\u0627\u0644\u0645\u0631\u0627\u062D\u0644 \u0627\u0644\u0644\u063A\u0648\u064A\u0629 \u0627\u0644\u062E\u0645\u0633 (\u062C\u0627\u0631\u062F\u0646\u0631 \xA74)",
+    className: "bg-white border border-stone-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 scroll-mt-20"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-2 border-b border-stone-100 pb-3"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base sm:text-xl font-bold text-slate-900"
+  }, "\u0627\u0644\u0645\u0631\u0627\u062D\u0644 \u0627\u0644\u0644\u063A\u0648\u064A\u0629 \u0627\u0644\u062E\u0645\u0633 (Gardiner \xA74)"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-500"
+  }, "\u062A\u063A\u064A\u0651\u0631\u062A \u0627\u0644\u0644\u063A\u0629 \u0641\u064A \u0627\u0644\u0646\u062D\u0648 \u0648\u0627\u0644\u0635\u0631\u0641 \u0648\u0627\u0644\u0645\u0641\u0631\u062F\u0627\u062A \u0639\u0628\u0631 \u0627\u0644\u0632\u0645\u0646 \u2014 \u0641\u0631\u0651\u0642 \u0628\u064A\u0646 \u0627\u0644\u0645\u0631\u062D\u0644\u0629 \u0627\u0644\u0644\u063A\u0648\u064A\u0629 \u0648\u0627\u0644\u062E\u0637")), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-amber-900 bg-amber-100 border border-amber-200 px-3 py-1 rounded-full"
+  }, "5 \u0645\u0631\u0627\u062D\u0644")), /*#__PURE__*/React.createElement("div", {
+    className: "space-y-3"
+  }, introData.stages.map(st => /*#__PURE__*/React.createElement("div", {
+    key: st.id,
+    className: "bg-stone-50/70 border border-stone-200 rounded-xl p-3.5 sm:p-4 space-y-1.5"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "w-6 h-6 rounded-md bg-amber-500 text-white font-bold text-xs flex items-center justify-center shrink-0"
+  }, st.order), /*#__PURE__*/React.createElement("h4", {
+    className: "font-bold text-slate-900 text-sm sm:text-base"
+  }, st.nameAr), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-semibold text-stone-500",
+    dir: "ltr"
+  }, "(", st.nameEn, ")")), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-amber-900 bg-amber-100/90 border border-amber-200 px-2.5 py-0.5 rounded-md"
+  }, st.dates)), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs font-semibold text-stone-600"
+  }, /*#__PURE__*/React.createElement("b", null, "\u0627\u0644\u0641\u062A\u0631\u0629:"), " ", st.dynasties), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-700 leading-relaxed"
+  }, /*#__PURE__*/React.createElement("b", null, "\u0646\u0635 \u062C\u0627\u0631\u062F\u0646\u0631 (\xA74):"), " ", st.gardinerSummary), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-amber-900 bg-amber-50/80 border border-amber-200/70 rounded-lg px-3 py-1.5 leading-relaxed"
+  }, /*#__PURE__*/React.createElement("b", null, "\u062E\u0644\u0627\u0635\u0629 \u0627\u0644\u0645\u062D\u0627\u0636\u0631\u0629:"), " ", st.lectureSummary))))), /*#__PURE__*/React.createElement("section", {
+    id: "intro-rosetta",
+    "data-nav-target": "intro-rosetta",
+    "data-content-id": "intro-rosetta",
+    "data-content-detail": "\u062D\u062C\u0631 \u0631\u0634\u064A\u062F \u0648\u0641\u0643 \u0627\u0644\u0631\u0645\u0648\u0632",
+    className: "bg-white border border-stone-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 scroll-mt-20"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base sm:text-xl font-bold text-slate-900 border-b border-stone-100 pb-2"
+  }, "\u062D\u062C\u0631 \u0631\u0634\u064A\u062F\u060C \u0641\u0643 \u0627\u0644\u0631\u0645\u0648\u0632\u060C \u0648\u062C\u0647\u0648\u062F \u0627\u0644\u0639\u0644\u0645\u0627\u0621 \u0627\u0644\u0639\u0631\u0628"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-amber-900 bg-amber-50 border border-amber-200 rounded-xl p-3 leading-relaxed"
+  }, /*#__PURE__*/React.createElement("b", null, "\u062A\u0646\u0628\u064A\u0647 \u0645\u0647\u0645:"), " ", introData.rosettaAndScholars.manethoNote), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-2 gap-4"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "bg-stone-50 border border-stone-200 rounded-xl p-4 space-y-2"
+  }, /*#__PURE__*/React.createElement("h4", {
+    className: "font-bold text-slate-800 text-sm sm:text-base"
+  }, "\u062D\u062C\u0631 \u0631\u0634\u064A\u062F \u0648\u0634\u0627\u0645\u0628\u0644\u064A\u0648\u0646"), /*#__PURE__*/React.createElement("ul", {
+    className: "space-y-1.5 text-xs sm:text-sm text-stone-700 list-disc pr-4 leading-relaxed"
+  }, introData.rosettaAndScholars.rosettaPoints.map((pt, i) => /*#__PURE__*/React.createElement("li", {
+    key: i
+  }, pt)))), /*#__PURE__*/React.createElement("div", {
+    className: "bg-stone-50 border border-stone-200 rounded-xl p-4 space-y-2"
+  }, /*#__PURE__*/React.createElement("h4", {
+    className: "font-bold text-slate-800 text-sm sm:text-base"
+  }, "\u0633\u0628\u0642 \u0627\u0644\u0639\u0644\u0645\u0627\u0621 \u0627\u0644\u0639\u0631\u0628"), /*#__PURE__*/React.createElement("ul", {
+    className: "space-y-1.5 text-xs sm:text-sm text-stone-700 list-disc pr-4 leading-relaxed"
+  }, introData.rosettaAndScholars.arabScholars.map((pt, i) => /*#__PURE__*/React.createElement("li", {
+    key: i
+  }, pt)))))), /*#__PURE__*/React.createElement("section", {
+    id: "intro-traps",
+    "data-nav-target": "intro-traps",
+    "data-content-id": "intro-traps",
+    "data-content-detail": "\u0641\u062E\u0627\u062E \u0627\u0644\u0635\u062D \u0648\u0627\u0644\u062E\u0637\u0623 \u0641\u064A \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646",
+    className: "bg-white border border-stone-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 scroll-mt-20"
+  }, /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base sm:text-xl font-bold text-slate-900"
+  }, "\u0641\u062E\u0627\u062E \u0627\u0644\u0635\u062D \u0648\u0627\u0644\u062E\u0637\u0623 \u0641\u064A \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-500"
+  }, "\u0627\u062E\u062A\u0628\u0631 \u0646\u0641\u0633\u0643 \u0623\u0648\u0644\u0627\u064B\u060C \u062B\u0645 \u0627\u0636\u063A\u0637 \u0639\u0644\u0649 \u0623\u064A \u0639\u0628\u0627\u0631\u0629 \u0644\u0643\u0634\u0641 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0648\u0627\u0644\u062A\u0639\u0644\u064A\u0644")), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-1 md:grid-cols-2 gap-3"
+  }, introData.examTraps.map((trap, idx) => /*#__PURE__*/React.createElement("button", {
+    key: idx,
+    type: "button",
+    onClick: () => toggleTrap(idx),
+    className: "text-right bg-stone-50 hover:bg-amber-50/40 border border-stone-200 hover:border-amber-300 rounded-xl p-3.5 transition-all space-y-2 cursor-pointer"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-start justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "font-bold text-slate-900 text-xs sm:text-sm leading-relaxed"
+  }, idx + 1, ". ", trap.statement), /*#__PURE__*/React.createElement(Icon, {
+    name: "Eye",
+    size: 15,
+    className: "text-amber-600 shrink-0 mt-0.5"
+  })), revealedTraps[idx] ? /*#__PURE__*/React.createElement("p", {
+    className: `text-xs font-semibold px-2.5 py-1.5 rounded-lg border ${trap.isTrue ? 'bg-green-50 text-green-900 border-green-200' : 'bg-red-50 text-red-900 border-red-200'}`
+  }, trap.correction) : /*#__PURE__*/React.createElement("span", {
+    className: "text-[11px] font-bold text-amber-700 block"
+  }, "\u0627\u0636\u063A\u0637 \u0644\u0643\u0634\u0641 \u0627\u0644\u0625\u062C\u0627\u0628\u0629 \u0648\u0627\u0644\u062A\u0635\u062D\u064A\u062D"))))), /*#__PURE__*/React.createElement("section", {
+    id: "intro-essay",
+    "data-nav-target": "intro-essay",
+    "data-content-id": "intro-essay",
+    "data-content-detail": "\u062E\u0637\u0629 \u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u0642\u0627\u0644\u064A",
+    className: "bg-gradient-to-l from-amber-50 via-white to-stone-50 border border-amber-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-3 scroll-mt-20"
+  }, /*#__PURE__*/React.createElement("h3", {
+    className: "text-base sm:text-xl font-bold text-slate-900"
+  }, "\u062E\u0637\u0629 \u0625\u062C\u0627\u0628\u0629 \u0627\u0644\u0633\u0624\u0627\u0644 \u0627\u0644\u0645\u0642\u0627\u0644\u064A \u0641\u064A \u0627\u0644\u0627\u0645\u062A\u062D\u0627\u0646"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs sm:text-sm text-stone-600"
+  }, "\u0631\u062A\u0651\u0628 \u0625\u062C\u0627\u0628\u062A\u0643 \u0641\u064A \u0647\u0630\u0647 \u0627\u0644\u0639\u0646\u0627\u0635\u0631 \u0627\u0644\u0623\u0631\u0628\u0639\u0629 \u0644\u0636\u0645\u0627\u0646 \u0627\u0644\u062F\u0631\u062C\u0629 \u0627\u0644\u0643\u0627\u0645\u0644\u0629:"), /*#__PURE__*/React.createElement("ol", {
+    className: "space-y-2 text-xs sm:text-sm text-slate-800 leading-relaxed"
+  }, introData.essayPlan.map((step, i) => /*#__PURE__*/React.createElement("li", {
+    key: i,
+    className: "bg-white border border-amber-200/80 rounded-xl px-3.5 py-2.5 font-medium"
+  }, step)))));
+};
 
 // Source: src/app/MainApp.jsx
 function MainApp() {
   const getInitialTab = () => {
     try {
       const hash = window.location.hash.replace('#', '');
-      if (['learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
+      if (['intro', 'learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
         return hash;
       }
       const saved = localStorage.getItem('tourismguide_active_tab');
-      if (saved && ['learn', 'vocab', 'grammar', 'exercises'].includes(saved)) {
+      if (saved && ['intro', 'learn', 'vocab', 'grammar', 'exercises'].includes(saved)) {
         return saved;
       }
     } catch (e) {}
-    return 'learn';
+    return 'intro';
   };
   const getInitialShowLanding = () => {
     try {
       const hash = window.location.hash.replace('#', '');
-      if (['learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
+      if (['intro', 'learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
         return false;
       }
       const hasStarted = localStorage.getItem('tourismguide_has_started');
@@ -10481,12 +10826,50 @@ function MainApp() {
   });
   const contentTriggerRef = useRef(null);
   const sectionNames = {
+    intro: 'تمهيد',
     learn: 'الرموز',
     vocab: 'الكلمات',
     grammar: 'القواعد',
     exercises: 'التدريبات'
   };
   const contentGroups = useMemo(() => {
+    if (activeTab === 'intro') return [{
+      id: 'intro-basics',
+      label: 'القاعدة الذهبية ونشأة الكتابة',
+      detail: 'الهيروغليفية خط لا لغة',
+      anchor: 'intro-basics',
+      children: []
+    }, {
+      id: 'intro-scripts',
+      label: 'الخطوط الأربعة',
+      detail: 'الهيروغليفي، الهيراطيقي، الديموطيقي، القبطي',
+      anchor: 'intro-scripts',
+      children: []
+    }, {
+      id: 'intro-stages',
+      label: 'المراحل اللغوية الخمس',
+      detail: 'جاردنر §4 (القديمة حتى القبطية)',
+      anchor: 'intro-stages',
+      children: []
+    }, {
+      id: 'intro-rosetta',
+      label: 'حجر رشيد وفك الرموز',
+      detail: 'توماس يونج، شامبليون، والعلماء العرب',
+      anchor: 'intro-rosetta',
+      children: []
+    }, {
+      id: 'intro-traps',
+      label: 'فخاخ الصح والخطأ',
+      detail: '6 أسئلة تدريبية للامتحان',
+      anchor: 'intro-traps',
+      children: []
+    }, {
+      id: 'intro-essay',
+      label: 'خطة إجابة المقالي',
+      detail: 'عناصر الإجابة الكاملة',
+      anchor: 'intro-essay',
+      children: []
+    }];
     if (activeTab === 'grammar') return [{
       id: 'all',
       label: 'جميع الدروس',
@@ -10575,6 +10958,8 @@ function MainApp() {
     } else if (activeTab === 'exercises') {
       setExerciseSelection(group.id);
       anchor = anchor || `exercise-${group.id}`;
+    } else if (activeTab === 'intro') {
+      anchor = anchor || group.anchor || group.id;
     } else {
       setLearnSubTab(group.sub);
       anchor = anchor || group.id;
@@ -10787,13 +11172,18 @@ function MainApp() {
     className: "study-tabs",
     "aria-label": "\u0623\u0642\u0633\u0627\u0645 \u0627\u0644\u062A\u0637\u0628\u064A\u0642"
   }, [{
+    id: 'intro',
+    icon: 'BookOpen',
+    label: 'المقدمة: اللغة والخطوط',
+    mobileLabel: 'تمهيد'
+  }, {
     id: 'learn',
     icon: 'Compass',
     label: 'مسار التعلم والرموز',
     mobileLabel: 'الرموز'
   }, {
     id: 'vocab',
-    icon: 'BookOpen',
+    icon: 'Search',
     label: 'قاموس الكلمات',
     mobileLabel: 'الكلمات'
   }, {
@@ -10888,7 +11278,7 @@ function MainApp() {
     sectionName: sectionNames[activeTab]
   }), !selectedSign && /*#__PURE__*/React.createElement("main", {
     className: "w-full"
-  }, activeTab === 'learn' && /*#__PURE__*/React.createElement("div", {
+  }, activeTab === 'intro' && /*#__PURE__*/React.createElement(IntroSection, null), activeTab === 'learn' && /*#__PURE__*/React.createElement("div", {
     className: "space-y-4"
   }, /*#__PURE__*/React.createElement("div", {
     className: "learn-view-tabs",

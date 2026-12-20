@@ -106,6 +106,15 @@
     "path": "src/components/SignPicker.jsx"
   },
   {
+    "kind": "data",
+    "name": "introData",
+    "path": "src/data/shared/intro-stages.json"
+  },
+  {
+    "kind": "code",
+    "path": "src/sections/IntroSection.jsx"
+  },
+  {
     "kind": "code",
     "path": "src/app/MainApp.jsx"
   },

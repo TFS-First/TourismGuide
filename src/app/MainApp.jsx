@@ -2,21 +2,21 @@ function MainApp() {
   const getInitialTab = () => {
     try {
       const hash = window.location.hash.replace('#', '');
-      if (['learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
+      if (['intro', 'learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
         return hash;
       }
       const saved = localStorage.getItem('tourismguide_active_tab');
-      if (saved && ['learn', 'vocab', 'grammar', 'exercises'].includes(saved)) {
+      if (saved && ['intro', 'learn', 'vocab', 'grammar', 'exercises'].includes(saved)) {
         return saved;
       }
     } catch (e) {}
-    return 'learn';
+    return 'intro';
   };
 
   const getInitialShowLanding = () => {
     try {
       const hash = window.location.hash.replace('#', '');
-      if (['learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
+      if (['intro', 'learn', 'vocab', 'grammar', 'exercises'].includes(hash)) {
         return false;
       }
       const hasStarted = localStorage.getItem('tourismguide_has_started');
@@ -39,8 +39,16 @@ function MainApp() {
   const [contentJump,setContentJump] = useState(null);
   const [contentLocation,setContentLocation] = useState({id:'',detail:''});
   const contentTriggerRef = useRef(null);
-  const sectionNames = {learn:'الرموز',vocab:'الكلمات',grammar:'القواعد',exercises:'التدريبات'};
+  const sectionNames = {intro:'تمهيد',learn:'الرموز',vocab:'الكلمات',grammar:'القواعد',exercises:'التدريبات'};
   const contentGroups = useMemo(() => {
+    if(activeTab==='intro') return [
+      {id:'intro-basics',label:'القاعدة الذهبية ونشأة الكتابة',detail:'الهيروغليفية خط لا لغة',anchor:'intro-basics',children:[]},
+      {id:'intro-scripts',label:'الخطوط الأربعة',detail:'الهيروغليفي، الهيراطيقي، الديموطيقي، القبطي',anchor:'intro-scripts',children:[]},
+      {id:'intro-stages',label:'المراحل اللغوية الخمس',detail:'جاردنر §4 (القديمة حتى القبطية)',anchor:'intro-stages',children:[]},
+      {id:'intro-rosetta',label:'حجر رشيد وفك الرموز',detail:'توماس يونج، شامبليون، والعلماء العرب',anchor:'intro-rosetta',children:[]},
+      {id:'intro-traps',label:'فخاخ الصح والخطأ',detail:'6 أسئلة تدريبية للامتحان',anchor:'intro-traps',children:[]},
+      {id:'intro-essay',label:'خطة إجابة المقالي',detail:'عناصر الإجابة الكاملة',anchor:'intro-essay',children:[]}
+    ];
     if(activeTab==='grammar') return [{id:'all',label:'جميع الدروس',detail:`${grammarData.length} درس`,children:[]},...grammarData.map(g=>({id:g.id,label:g.titleAr.split(':')[0],detail:g.titleAr.split(':').slice(1).join(':').trim(),children:g.rules.map((r,i)=>({id:r.id || `${g.id}-rule-${i}`,label:r.badgeAr || r.titleAr || r.badgeEn,detail:r.titleEn,anchor:r.id}))}))];
     if(activeTab==='vocab') return vocabularyData.map((g,i)=>({id:`vocab-${i}`,label:g.lesson,detail:`${g.words.length} كلمة`,children:g.words.map((w,j)=>({id:`word-${i}-${j}`,label:w.meanAr || w.meanEn || w.trans,detail:w.trans,anchor:`word-${i}-${j}`}))}));
     if(activeTab==='exercises') return exerciseNavigation();
@@ -53,6 +61,7 @@ function MainApp() {
     if(activeTab==='grammar') {setGrammarSelection(group.id);if(group.id==='all'){setGrammarExpanded(Object.fromEntries(grammarData.map(g=>[g.id,true])));anchor='grammar-top';}else{setGrammarExpanded(p=>({...p,[group.id]:true}));anchor=anchor || `grammar-${group.id}`;}}
     else if(activeTab==='vocab'){setVocabQuery('');anchor=anchor || group.id;}
     else if(activeTab==='exercises'){setExerciseSelection(group.id);anchor=anchor || `exercise-${group.id}`;}
+    else if(activeTab==='intro'){anchor=anchor || group.anchor || group.id;}
     else {setLearnSubTab(group.sub);anchor=anchor || group.id;}
     setContentLocation({id:group.id,detail:child?.label || ''});
     setContentJump({anchor,stamp:Date.now()});
@@ -183,8 +192,9 @@ function MainApp() {
             <div className="study-tab-row">
             <nav className="study-tabs" aria-label="أقسام التطبيق">
               {[
+                { id: 'intro', icon: 'BookOpen', label: 'المقدمة: اللغة والخطوط', mobileLabel: 'تمهيد' },
                 { id: 'learn', icon: 'Compass', label: 'مسار التعلم والرموز', mobileLabel: 'الرموز' },
-                { id: 'vocab', icon: 'BookOpen', label: 'قاموس الكلمات', mobileLabel: 'الكلمات' },
+                { id: 'vocab', icon: 'Search', label: 'قاموس الكلمات', mobileLabel: 'الكلمات' },
                 { id: 'grammar', icon: 'FileText', label: 'القواعد النحوية', mobileLabel: 'القواعد' },
                 { id: 'exercises', icon: 'Award', label: 'التدريبات والاختبارات', mobileLabel: 'التدريبات' }
               ].map(tab => (
@@ -215,6 +225,7 @@ function MainApp() {
       {!selectedSign && <ContentDrawer open={contentOpen} onClose={closeContent} groups={contentGroups} current={contentLocation.id} onChoose={chooseContent} sectionName={sectionNames[activeTab]}/>}
       {!selectedSign && (
         <main className="w-full">
+          {activeTab === 'intro' && <IntroSection />}
           {/* TAB 1: Learn Path & Signs (Timeline, Full Alphabet, Phonograms) */}
           {activeTab === 'learn' && (
             <div className="space-y-4">
