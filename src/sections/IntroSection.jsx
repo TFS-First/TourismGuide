@@ -20,6 +20,30 @@ const IntroSection = () => {
         <p className="text-xs sm:text-sm text-stone-700 mt-2 leading-relaxed">{introData.subtitleAr}</p>
       </div>
 
+      {/* Audio Summary Player */}
+      <div className="bg-white border border-amber-200 rounded-2xl p-4 sm:p-5 shadow-sm space-y-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center gap-2">
+            <span className="p-1.5 bg-amber-100 text-amber-800 rounded-lg text-base leading-none" aria-hidden="true">
+              🎧
+            </span>
+            <div>
+              <h3 className="font-bold text-slate-900 text-sm sm:text-base">الشرح الصوتي للمقدمة (ملخص المقالي والصح والخطأ)</h3>
+              <p className="text-xs text-stone-500">اسمع التسجيل أولاً لتثبيت الفرق بين اللغة والخطوط الأربعة والمراحل الخمس</p>
+            </div>
+          </div>
+          <span className="text-xs font-bold text-amber-900 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full">14 دقيقة</span>
+        </div>
+        <audio
+          controls
+          preload="metadata"
+          className="w-full"
+          src={typeof window !== 'undefined' && window.location.pathname.includes('/ancient-egyptian-language') ? '../assets/audio/lectures/ancient-egyptian-intro.mp3' : 'assets/audio/lectures/ancient-egyptian-intro.mp3'}
+        >
+          متصفحك لا يدعم تشغيل الصوت.
+        </audio>
+      </div>
+
       {/* Section 1: Golden Rule & Origins */}
       <section id="intro-basics" data-nav-target="intro-basics" data-content-id="intro-basics" data-content-detail="القاعدة الذهبية ونشأة الكتابة" className="bg-white border border-stone-200 rounded-2xl p-4 sm:p-6 shadow-sm space-y-4 scroll-mt-20">
         <div className="border-r-4 border-amber-500 bg-amber-50/70 p-3.5 sm:p-4 rounded-xl">

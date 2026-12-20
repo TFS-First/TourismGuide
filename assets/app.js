@@ -10598,7 +10598,27 @@ const IntroSection = () => {
     dir: "ltr"
   }, introData.titleEn), /*#__PURE__*/React.createElement("p", {
     className: "text-xs sm:text-sm text-stone-700 mt-2 leading-relaxed"
-  }, introData.subtitleAr)), /*#__PURE__*/React.createElement("section", {
+  }, introData.subtitleAr)), /*#__PURE__*/React.createElement("div", {
+    className: "bg-white border border-amber-200 rounded-2xl p-4 sm:p-5 shadow-sm space-y-2.5"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex flex-wrap items-center justify-between gap-2"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center gap-2"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "p-1.5 bg-amber-100 text-amber-800 rounded-lg text-base leading-none",
+    "aria-hidden": "true"
+  }, "\uD83C\uDFA7"), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("h3", {
+    className: "font-bold text-slate-900 text-sm sm:text-base"
+  }, "\u0627\u0644\u0634\u0631\u062D \u0627\u0644\u0635\u0648\u062A\u064A \u0644\u0644\u0645\u0642\u062F\u0645\u0629 (\u0645\u0644\u062E\u0635 \u0627\u0644\u0645\u0642\u0627\u0644\u064A \u0648\u0627\u0644\u0635\u062D \u0648\u0627\u0644\u062E\u0637\u0623)"), /*#__PURE__*/React.createElement("p", {
+    className: "text-xs text-stone-500"
+  }, "\u0627\u0633\u0645\u0639 \u0627\u0644\u062A\u0633\u062C\u064A\u0644 \u0623\u0648\u0644\u0627\u064B \u0644\u062A\u062B\u0628\u064A\u062A \u0627\u0644\u0641\u0631\u0642 \u0628\u064A\u0646 \u0627\u0644\u0644\u063A\u0629 \u0648\u0627\u0644\u062E\u0637\u0648\u0637 \u0627\u0644\u0623\u0631\u0628\u0639\u0629 \u0648\u0627\u0644\u0645\u0631\u0627\u062D\u0644 \u0627\u0644\u062E\u0645\u0633"))), /*#__PURE__*/React.createElement("span", {
+    className: "text-xs font-bold text-amber-900 bg-amber-50 border border-amber-200 px-2.5 py-0.5 rounded-full"
+  }, "14 \u062F\u0642\u064A\u0642\u0629")), /*#__PURE__*/React.createElement("audio", {
+    controls: true,
+    preload: "metadata",
+    className: "w-full",
+    src: typeof window !== 'undefined' && window.location.pathname.includes('/ancient-egyptian-language') ? '../assets/audio/lectures/ancient-egyptian-intro.mp3' : 'assets/audio/lectures/ancient-egyptian-intro.mp3'
+  }, "\u0645\u062A\u0635\u0641\u062D\u0643 \u0644\u0627 \u064A\u062F\u0639\u0645 \u062A\u0634\u063A\u064A\u0644 \u0627\u0644\u0635\u0648\u062A.")), /*#__PURE__*/React.createElement("section", {
     id: "intro-basics",
     "data-nav-target": "intro-basics",
     "data-content-id": "intro-basics",
