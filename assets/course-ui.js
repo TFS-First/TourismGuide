@@ -31,6 +31,10 @@
     'modern-history/lecture-03',
     'modern-history/lecture-04',
     'modern-history/lecture-05',
+    'modern-history/lecture-06',
+    'modern-history/lecture-07',
+    'modern-history/lecture-08',
+    'modern-history/lecture-09',
   ]);
 
   const addAudioSummary = () => {
