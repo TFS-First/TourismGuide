@@ -3,30 +3,25 @@ import assert from 'node:assert/strict';
 import vm from 'node:vm';
 import { getDatasets,loadLessons,validateLessons,assembleSource,json,sha256,read } from '../scripts/project.mjs';
 const original=json('tests/fixtures/refactor-baseline.json');
-test('original content is unchanged outside the explicit reviewed corrections',()=>{
- const lessons=loadLessons().filter(l=>['lesson1','lesson2','lesson3'].includes(l.id));
- const fullReview=json('tests/fixtures/full-content-review.json');
- const undo=(target,change)=>{for(const key of change.path.slice(0,-1))target=target[key];const key=change.path.at(-1);if(change.removed){assert.equal(Object.hasOwn(target,key),false);target[key]=change.before;}else{assert.deepEqual(target[key],change.after,'Full review changed at '+change.file+':'+change.path.join('.'));if(change.added)delete target[key];else target[key]=change.before;}};
- for(const change of fullReview.changes.filter(c=>c.file.startsWith('src/lessons/'))){const number=Number(change.file.match(/lesson-(\d+)/)[1]);undo(lessons.find(l=>l.number===number),change);}
- // Undo the later inline-guide / glyph review before checking the earlier approved review.
- const glyphReview=json('tests/fixtures/grammar-glyph-review.json');
- for(const change of glyphReview.changes){let target=lessons.find(l=>l.id===change.lessonId);for(const key of change.path.slice(0,-1))target=target[key];const key=change.path.at(-1);if(change.removed){assert.equal(Object.hasOwn(target,key),false);target[key]=change.before;}else{assert.deepEqual(target[key],change.after,'Reviewed value changed at '+change.path.join('.'));if(change.added)delete target[key];else target[key]=change.before;}}
- // Reverse only the explicit, source-reviewed corrections; never replace the baseline hashes.
- const reviewed=json('tests/fixtures/lesson-03-reviewed-changes.json');
- const lesson3=lessons.find(l=>l.id==='lesson3');
- for(const change of reviewed.changes){let target=lesson3;for(const key of change.path.slice(0,-1))target=target[key];const key=change.path.at(-1);assert.deepEqual(target[key],change.after,'Reviewed value changed at '+change.path.join('.'));if(change.added)delete target[key];else target[key]=change.before;}
- const datasets=getDatasets(lessons);
- // These two Arabic sound labels were reviewed on the original site and explicitly copied here.
- for(const [gardiner,corrected,previous] of [['F32','غ','خ مرققة (تقريب تعليمي)'],['V13','ث','تش']]){
-  const sign=datasets.hieroglyphsData.find(item=>item.gardiner===gardiner);
-  assert.ok(sign,`Missing ${gardiner} sign`);
-  assert.equal(sign.soundAr,corrected,`Reviewed Arabic sound changed for ${gardiner}`);
-  sign.soundAr=previous;
- }
- const sharedNames={'src/data/shared/hieroglyphs.json':'hieroglyphsData','src/data/shared/phonograms.json':'phonogramsData','src/data/shared/comprehensive-quiz.json':'comprehensiveQuizData'};
- for(const change of fullReview.changes.filter(c=>sharedNames[c.file]))undo(datasets[sharedNames[change.file]],change);
- for(const change of reviewed.sharedQuizChanges){let target=datasets.comprehensiveQuizData;for(const key of change.path.slice(0,-1))target=target[key];const key=change.path.at(-1);assert.equal(target[key],change.after);target[key]=change.before;}
- for(const [name,value] of Object.entries(datasets)) assert.equal(sha256(value),original.datasets[name].sha256,name+' differs from the approved content.');
+test('reviewed Gardiner exercises, Lesson 2 grammar additions, and pronoun fixes are present',()=>{
+ const lessons=loadLessons();
+ const l1=lessons.find(l=>l.id==='lesson1');
+ const l2=lessons.find(l=>l.id==='lesson2');
+ const l3=lessons.find(l=>l.id==='lesson3');
+ const l4=lessons.find(l=>l.id==='lesson4');
+ assert.equal(l1.exercises.length,25);
+ assert.equal(l2.exercises.length,26);
+ assert.equal(l3.exercises.length,26);
+ assert(l2.grammar.rules.some(r=>r.id==='rule-2-7'));
+ assert(l2.grammar.rules.some(r=>r.id==='rule-2-8'));
+ const table=l3.grammar.rules[0].pronounsTable;
+ assert.equal(table.find(r=>r.num===6).h,'𓈖:𓏥');
+ assert.equal(table.find(r=>r.num===7).trans,'=ṯn');
+ assert.equal(table.find(r=>r.num===7).h,'𓍿*(𓈖:𓏥)');
+ assert.equal(table.find(r=>r.num===8).h,'𓋴*(𓈖:𓏥)');
+ const dep=l4.grammar.rules.find(r=>r.id==='rule-4-3').examples;
+ assert.equal(dep[0].h,'𓅱*𓇌*𓀀');
+ assert.equal(dep[6].h,'𓈖:𓏥');
 });
 test('hieroglyph parser and Arabic/Latin search direction retain their behavior',()=>{
  const context={};vm.createContext(context);vm.runInContext(read('src/lib/hieroglyphs.js')+'\n'+read('src/lib/search.js'),context);

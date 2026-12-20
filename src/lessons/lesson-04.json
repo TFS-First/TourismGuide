@@ -314,7 +314,7 @@
         "summaryAr": "الضمير التابع أقل اتصالًا بالكلمة السابقة من الضمير المتصل، لكنه لا يبدأ الجملة في الاستعمال الأساسي هنا. مثل wi «إياي» وsw «إياه». ṯn قد تكون مخاطبة مفردة مؤنثة أو جمعًا، وتساعد الكتابة والسياق على التمييز. ويذكر جاردنر استعمالات متأخرة استثنائية خارج القاعدة التمهيدية.",
         "examples": [
           {
-            "h": "𓅱*𓀀",
+            "h": "𓅱*𓇌*𓀀",
             "trans": "wi",
             "meanEn": "I, me",
             "meanAr": "أنا / إياي؛ متكلم مفرد",
@@ -362,7 +362,7 @@
             "noteEn": ""
           },
           {
-            "h": "𓈖",
+            "h": "𓈖:𓏥",
             "trans": "n",
             "meanEn": "we, us",
             "meanAr": "نحن / إيانا",
@@ -370,7 +370,7 @@
             "noteEn": ""
           },
           {
-            "h": "𓍿*𓈖*𓏥",
+            "h": "𓍿*(𓈖:𓏥)",
             "trans": "ṯn",
             "meanEn": "you (plural)",
             "meanAr": "أنتم / إياكم؛ جمع",
@@ -378,7 +378,7 @@
             "noteEn": ""
           },
           {
-            "h": "𓋴*𓈖*𓏥",
+            "h": "𓋴*(𓈖:𓏥)",
             "trans": "sn",
             "meanEn": "they, them",
             "meanAr": "هم / إياهم؛ جمع",
@@ -396,7 +396,7 @@
           "explanationEn": "Dependent pronouns are less closely attached than suffix pronouns. In the basic construction they cannot stand first. Gender, number, spelling and context distinguish forms; §43 notes later exceptions.",
           "source": "Gardiner, Egyptian Grammar, 3rd ed., pp44–49 (§§41–52). Teaching paraphrase, not a verbatim quotation.",
           "example": {
-            "h": "𓅱*𓀀",
+            "h": "𓅱*𓇌*𓀀",
             "trans": "wi",
             "meanEn": "I, me",
             "meanAr": "أنا / إياي؛ متكلم مفرد",

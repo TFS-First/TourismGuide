@@ -72,8 +72,8 @@
           {
             "num": "2",
             "titleEn": "The 8 Suffix Pronouns Table",
-            "descEn": "Middle Egyptian has 8 standard suffix pronouns covering 1st, 2nd, and 3rd persons, singular and plural (see table below).",
-            "indicatorAr": "جدول الضمائر المتصلة الثمانية"
+            "descEn": "Middle Egyptian has 8 standard suffix pronouns covering 1st, 2nd, and 3rd persons, singular and plural (see table below). Gardiner (§34) also notes a later 3rd plur. '.w' (𓏥 / 𓅱*𓏥, from Dyn. XVIII) and 3 obsolete dual suffixes (.ny, .ṯny, .sny) normally replaced by plurals in Middle Egyptian.",
+            "indicatorAr": "جدول الضمائر المتصلة الثمانية (مع تنبيه على المثنى و.w)"
           }
         ],
         "pronounsTable": [
@@ -126,7 +126,7 @@
             "num": 6,
             "person": "1st plur. c. (متكلمون جمع)",
             "trans": "=n",
-            "h": "𓈖",
+            "h": "𓈖:𓏥",
             "meanEn": "we, us, our",
             "meanAr": "نحن / نا الفاعلين",
             "ex": "sḏm=n (We hear)"
@@ -134,17 +134,17 @@
           {
             "num": 7,
             "person": "2nd plur. c. (مخاطبون جمع)",
-            "trans": "=tn",
-            "h": "𓏏:𓈖",
-            "meanEn": "you, your (plur.)",
-            "meanAr": "أنتم / كاف الجمع",
-            "ex": "sḏm=tn (You hear)"
+            "trans": "=ṯn",
+            "h": "𓍿*(𓈖:𓏥)",
+            "meanEn": "you, your (plur.) [later also =tn]",
+            "meanAr": "أنتم / كاف الجمع (وتُكتب لاحقًا =tn)",
+            "ex": "sḏm=ṯn (You hear)"
           },
           {
             "num": 8,
             "person": "3rd plur. c. (غائبون جمع)",
             "trans": "=sn",
-            "h": "𓋴:𓈖",
+            "h": "𓋴*(𓈖:𓏥)",
             "meanEn": "they, them, their",
             "meanAr": "هم / هاء الغائبين",
             "ex": "sḏm=sn (They hear)"
@@ -176,7 +176,7 @@
             "noteAr": "فعل + ضمير =s + مفعول به"
           },
           {
-            "h": "𓋴*𓄔*𓅓*𓈖 𓂋:𓈖 𓊪:𓈖",
+            "h": "𓋴*𓄔*𓅓*(𓈖:𓏥) 𓂋:𓈖 𓊪:𓈖",
             "trans": "sḏm=n rn pn",
             "meanEn": "We hear this name.",
             "meanAr": "نسمع هذا الاسم",
@@ -184,7 +184,7 @@
             "noteAr": "فعل + ضمير =n + مفعول به"
           },
           {
-            "h": "(𓌳:𓁹)*𓄿*𓄿*(𓋴:𓈖) 𓇋*(𓏏:𓂋)*𓅱*(𓈘:𓈘:𓈘)",
+            "h": "(𓌳:𓁹)*𓄿*𓄿*(𓋴*(𓈖:𓏥)) 𓇋*(𓏏:𓂋)*𓅱*(𓈘:𓈘:𓈘)",
             "trans": "m33=sn ỉtrw",
             "meanEn": "They see the river.",
             "meanAr": "يرون النهر",
@@ -535,7 +535,7 @@
             "noteAr": "فعل لازم + .n + فاعل + جار ومجرور"
           },
           {
-            "h": "(𓌳:𓁹)*𓄿*𓄿*(𓈖:𓈖) 𓅭:𓏏*𓁐",
+            "h": "(𓌳:𓁹)*𓄿*𓄿*𓈖*(𓈖:𓏥) 𓅭:𓏏*𓁐",
             "trans": "m33.n=n s3t",
             "meanEn": "We saw (have seen) the daughter.",
             "meanAr": "رأينا الابنة",
@@ -543,7 +543,7 @@
             "noteAr": "فعل + .n + ضمير =n + مفعول به"
           },
           {
-            "h": "𓍑*𓄿*𓈖 𓏞*𓀀 𓅓 𓂧*𓊪:𓏏*𓊛",
+            "h": "𓍑*𓄿*𓊛*𓈖 𓏞*𓀀 𓅓 𓂧*𓊪:𓏏*𓊛",
             "trans": "ḏ3.n sš m dpt",
             "meanEn": "The scribe crossed in a boat.",
             "meanAr": "عَبَرَ الكاتب في قارب",
@@ -829,6 +829,159 @@
       "trans": "m33.tw pt ỉn s",
       "meanEn": "The sky is seen by a man.",
       "meanAr": "تُرى السماء بواسطة رجل (Passive with Agent ỉn)"
+    },
+    {
+      "h": "𓆓:𓂧*𓍿*(𓈖:𓏥) 𓂋:𓈖*𓍿*(𓈖:𓏥) 𓈖 𓏞*𓀀 𓊪:𓈖",
+      "trans": "ḏd=ṯn rn=ṯn n sš pn",
+      "meanEn": "You say your name to this scribe.",
+      "meanAr": "تقولون اسمكم لهذا الكاتب",
+      "noteAr": "ḏd=ṯn (فعل + ضمير الجمع المخاطب =ṯn) + rn=ṯn + n sš pn.",
+      "sourceLabel": "III(a)1"
+    },
+    {
+      "h": "(𓌳:𓁹)*𓄿*𓄿 𓊃*𓀀 𓅭:𓏏*𓁐*𓆑 𓅓 𓉐:𓏤*𓆑 𓇋*𓅱*𓆑 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+      "trans": "m33 s s3t=f m pr=f ỉw=f m ršwt",
+      "meanEn": "When a man sees his daughter in his house, he is in joy.",
+      "meanAr": "حين يرى الرجل ابنته في بيته يكون في سعادة",
+      "noteAr": "m33 s s3t=f m pr=f + ỉw=f m ršwt.",
+      "sourceLabel": "III(a)2"
+    },
+    {
+      "h": "𓍑*𓄿*𓊛 𓂋:𓂝*𓇳*𓁛 𓊪:𓏏*𓇯 𓅓 𓅱*𓇋*𓄿*𓊛*𓆑",
+      "trans": "ḏ3 Rʿ pt m wỉ3=f",
+      "meanEn": "Rēʿ crosses the sky in his bark.",
+      "meanAr": "يعبر رع السماء في مركبه المقدس",
+      "noteAr": "ḏ3 (فعل) + Rʿ (فاعل) + pt (مفعول به) + m wỉ3=f.",
+      "sourceLabel": "III(a)3"
+    },
+    {
+      "h": "𓉔*𓄿*𓃀*𓂻 𓇋:𓏏*𓆑*𓀀 𓅭*𓀀*𓆑 𓂋 𓊖:(𓏏*𓏤) 𓆓:𓂧*𓆑 𓋴*𓐍:𓂋*𓏛 𓈖 𓏞*𓀀",
+      "trans": "h3b ỉt s3=f r nỉwt ḏd=f sḫr n sš",
+      "meanEn": "The father sends his son to the city that he may say the plan to the scribe.",
+      "meanAr": "يرسل الأب ابنه إلى المدينة ليقول الخطة للكاتب",
+      "noteAr": "الشرط/الغرض بدون أداة: ḏd=f sḫr n sš (لكي يقول).",
+      "sourceLabel": "III(a)4"
+    },
+    {
+      "h": "𓇋*𓐍*𓏛 𓄔*𓅓*𓎡 𓋴*(𓈙:𓏏)*𓄿*𓏛 𓊪:𓈖",
+      "trans": "ỉḫ sḏm=k sšt3 pn",
+      "meanEn": "Then shalt thou hear this secret.",
+      "meanAr": "حينئذ ستسمع هذا السر",
+      "noteAr": "ỉḫ + sḏm=k للمستقبل/النتيجة (§40, 3).",
+      "sourceLabel": "III(a)5"
+    },
+    {
+      "h": "𓂋:𓈙*𓂉*𓀁 𓍿*𓄿*𓏏:𓇌*𓀀 (𓌳:𓁹)*𓄿*𓄿*𓆑 𓁷:𓏤*𓋴",
+      "trans": "rš ṯ3ty m33=f ḥr=s",
+      "meanEn": "The vizier rejoices, when he sees her face.",
+      "meanAr": "يفرح الوزير حين يرى وجهها",
+      "noteAr": "rš ṯ3ty + m33=f ḥr=s (ضمير الغائبة =s بعد ḥr).",
+      "sourceLabel": "III(a)6"
+    },
+    {
+      "h": "𓆓:𓂧 𓊪:𓏏*𓎛*𓀭 𓅓 𓂋:𓏤*𓆑 𓆓:𓋴*𓆑",
+      "trans": "ḏd Ptḥ m r=f ḏs=f",
+      "meanEn": "Ptah speaks with his own mouth.",
+      "meanAr": "يتكلم بتاح بفمه نفسه",
+      "noteAr": "ḏs=f للتوكيد الذاتي (نفسه / §36).",
+      "sourceLabel": "III(a)7"
+    },
+    {
+      "h": "𓇋*𓅱*𓍿 𓅓 𓃀*𓄿:𓎡*𓏏*𓁐*𓀀",
+      "trans": "ỉw=ṯ m b3kt=ỉ",
+      "meanEn": "Thou (f.) art my maid-servant.",
+      "meanAr": "أنتِ خادمتي",
+      "noteAr": "ỉw=ṯ + m الخبرية (§38) + b3kt=ỉ.",
+      "sourceLabel": "III(a)8"
+    },
+    {
+      "h": "𓉔*𓄿*𓃀*𓂻*(𓏏:𓅱) 𓃀*𓄿:𓎡*𓀀 𓂋 𓊖:(𓏏*𓏤) 𓁷:𓏤 𓂓:𓏏*𓀜 𓏏:𓈖",
+      "trans": "h3b.tw b3k r nỉwt ḥr k3t tn",
+      "meanEn": "The man-servant is sent to the city concerning this work.",
+      "meanAr": "يُرسَل الخادم إلى المدينة بخصوص هذا العمل",
+      "noteAr": "مبني للمجهول بـ .tw: h3b.tw b3k.",
+      "sourceLabel": "III(a)9"
+    },
+    {
+      "trans": "The crocodile is in the river.",
+      "correctH": "𓇋*𓅱 𓅓*𓋴*𓎛*𓆊 𓅓 𓇋*(𓏏:𓂋)*𓅱*(𓈘:𓈘:𓈘)",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)1)",
+      "meanAr": "التمساح في النهر",
+      "answerTrans": "ỉw msḥ m ỉtrw",
+      "answerNote": "جملة اسمية مع ỉw.",
+      "sourceLabel": "III(b)1"
+    },
+    {
+      "trans": "The moon rejoices, when the sun is in his horizon.",
+      "correctH": "𓂋:𓈙*𓂉*𓀁 𓇋*𓂝*𓎛*𓇹 𓂋:𓂝*𓇳 𓅓 𓈌:(𓏏*𓏤)*𓆑",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)2)",
+      "meanAr": "يفرح القمر حين تكون الشمس في أفقه",
+      "answerTrans": "rš ỉʿḥ rʿ m 3ḫt=f",
+      "answerNote": "rš ỉʿḥ + rʿ m 3ḫt=f.",
+      "sourceLabel": "III(b)2"
+    },
+    {
+      "trans": "Then (ỉḫ) shall thy name be heard by the vizier.",
+      "correctH": "𓇋*𓐍*𓏛 𓄔*𓅓*(𓏏:𓅱) 𓂋:𓈖*𓎡 𓇋*𓈖 𓍿*𓄿*𓏏:𓇌*𓀀",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)3)",
+      "meanAr": "حينئذٍ يُسمع اسمك بواسطة الوزير",
+      "answerTrans": "ỉḫ sḏm.tw rn=k ỉn ṯ3ty",
+      "answerNote": "ỉḫ + مبني للمجهول .tw + نائب فاعل rn=k + ỉn ṯ3ty.",
+      "sourceLabel": "III(b)3"
+    },
+    {
+      "trans": "This scribe is in his office by day (and) by night.",
+      "correctH": "𓇋*𓅱 𓏞*𓀀 𓊪:𓈖 𓅓 𓆼*𓄿*𓉐*𓆑 𓅓 𓉔:𓂋*𓅱:𓇳 𓅓 𓎼:𓂋*𓎛*𓇰",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)4)",
+      "meanAr": "هذا الكاتب في ديوانه نهاراً وليلاً",
+      "answerTrans": "ỉw sš pn m ḫ3=f m hrw m grḥ",
+      "answerNote": "ỉw + sš pn + m ḫ3=f + m hrw m grḥ.",
+      "sourceLabel": "III(b)4"
+    },
+    {
+      "trans": "The donkey goes down to the city upon another road.",
+      "correctH": "𓉔*𓄿*𓂻 𓂝*𓄿*𓃛 𓂋 𓊖:(𓏏*𓏤) 𓁷:𓏤 𓎡:𓏏 𓍯*𓄿:𓏏*𓈐",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)5)",
+      "meanAr": "ينزل الحمار إلى المدينة على طريقٍ آخر",
+      "answerTrans": "h3 ʿ3 r nỉwt ḥr kt w3t",
+      "answerNote": "h3 + ʿ3 + r nỉwt + ḥr kt w3t (kt يسبق المؤنث).",
+      "sourceLabel": "III(b)5"
+    },
+    {
+      "trans": "The scribe sends this boat, that we may cross in it.",
+      "correctH": "𓉔*𓄿*𓃀*𓂻 𓏞*𓀀 𓂧*𓊪:𓏏*𓊛 𓏏:𓈖 𓍑*𓄿*𓊛*(𓈖:𓏥) 𓇋*𓅓*𓋴",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)6)",
+      "meanAr": "يرسل الكاتب هذا القارب لكي نعبر فيه",
+      "answerTrans": "h3b sš dpt tn ḏ3=n ỉm=s",
+      "answerNote": "جملة غرض بدون أداة: ḏ3=n ỉm=s (لاحظ ỉm قبل الضمير =s المؤنث العائد على dpt).",
+      "sourceLabel": "III(b)6"
+    },
+    {
+      "trans": "He rejoices because of thy utterance.",
+      "correctH": "𓂋:𓈙*𓂉*𓀁*𓆑 𓁷:𓏤 𓂋:𓏤*𓎡",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)7)",
+      "meanAr": "يفرح بسبب قولك",
+      "answerTrans": "rš=f ḥr r=k",
+      "answerNote": "rš=f + ḥr (بسبب) + r=k.",
+      "sourceLabel": "III(b)7"
+    },
+    {
+      "trans": "This land is in joy, when thou art in the sky.",
+      "correctH": "𓇋*𓅱 𓇾:𓏤*𓈇 𓊪:𓈖 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉 𓇋*𓅱*𓎡 𓅓 𓊪:𓏏*𓇯",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)8)",
+      "meanAr": "هذه الأرض في سعادة حين تكون في السماء",
+      "answerTrans": "ỉw t3 pn m ršwt ỉw=k m pt",
+      "answerNote": "ỉw=k m pt جملة ظرفية.",
+      "sourceLabel": "III(b)8"
+    },
+    {
+      "trans": "He fares down to this city, his daughter with him.",
+      "correctH": "𓐍:𓂧*𓊛*𓆑 𓂋 𓊖:(𓏏*𓏤) 𓏏:𓈖 𓅭:𓏏*𓁐*𓆑 𓎛*(𓈖:𓂝)*𓆑",
+      "meanEn": "Write in hieroglyphs and transliteration (III(b)9)",
+      "meanAr": "يبحر شمالاً إلى هذه المدينة وابنته معه",
+      "answerTrans": "ḫd=f r nỉwt tn s3t=f ḥnʿ=f",
+      "answerNote": "ḫd=f + r nỉwt tn + s3t=f ḥnʿ=f.",
+      "sourceLabel": "III(b)9"
     }
   ],
   "typingQuestions": [

@@ -1584,6 +1584,12 @@ const grammarData = [{
   }, {
     "id": "rule-2-6",
     "label": "Gender (التذكير والتأنيث)"
+  }, {
+    "id": "rule-2-7",
+    "label": "Adjectives & Adjectival Predicate (الصفة والخبر الوصفي)"
+  }, {
+    "id": "rule-2-8",
+    "label": "Dependence, Tense & Mood (التبعية والزمن والربط)"
   }],
   "rules": [{
     "id": "rule-2-1",
@@ -1685,6 +1691,31 @@ const grammarData = [{
           "trans": "ỉw sš m nỉwt",
           "mean": "The scribe is in the city"
         }]
+      }]
+    }, {
+      "num": "4",
+      "titleEn": "The Copula & 3 Types of Non-Verbal Sentences",
+      "descEn": "In non-verbal (nominal) sentences, the link ('copula', like English 'is/are') between Subject and Predicate is often omitted, or expressed by 'ỉw' (originally related to 'come'). Non-verbal sentences are classified by their predicate into three types:",
+      "indicatorAr": "الفعل الرابط (Copula) وأنواع الجملة الاسمية الثلاثة",
+      "subPoints": [{
+        "label": "1. Adverbial Predicate (خبر ظرفي أو شبه جملة)",
+        "text": "Predicate is an adverb (ỉm) or prepositional phrase (m pr, m pt); e.g. ỉw kt ḫt ỉm ('Another thing is there')",
+        "examples": [{
+          "h": "𓇋*𓅱 𓎡:𓏏 𓐍:𓏏 𓇋*𓅓",
+          "trans": "ỉw kt ḫt ỉm",
+          "mean": "Another thing is there"
+        }]
+      }, {
+        "label": "2. Adjectival Predicate (خبر وصفي مقدم)",
+        "text": "Predicate is an invariable adjective placed before its noun subject (see Rule 7); e.g. nfr s ('The man is good')",
+        "examples": [{
+          "h": "𓄤*𓆑:𓂋 𓊃*𓀀",
+          "trans": "nfr s",
+          "mean": "The man is good"
+        }]
+      }, {
+        "label": "3. Nominal / Pronominal Predicate (خبر اسمي أو ضميري)",
+        "text": "With 'ỉw' + noun, Gardiner §38 uses the m of predication (e.g. ỉw nḏs pn m sš 'This poor man is a scribe'); direct nominal predicates use pw or independent pronouns (taught in later lessons)."
       }]
     }],
     "examples": [{
@@ -1919,6 +1950,32 @@ const grammarData = [{
           "h": "𓅱*𓃀*𓈖:𓇳 𓂋:𓂝*𓇳 𓅓 𓊪:𓏏*𓇯",
           "trans": "wbn rʿ m pt",
           "mean": "Let the sun rise in the sky"
+        }]
+      }]
+    }, {
+      "num": "5",
+      "titleEn": "The Paradigm 'sḏm' (الوزن القياسي) & Voice",
+      "descEn": "Just as Arabic grammarians use 'faʿala' (فَعَلَ) as a measure for verb forms, Egyptologists use 'sḏm' (hear). The bare stem (e.g. pr 'goes out') has no tense suffix; adding .n after the determinative marks past action (pr.n 'went out', §67). Transitive verbs may also appear in the Passive Voice where the object becomes grammatical subject (see Lesson III).",
+      "indicatorAr": "الفعل sḏm كوزن قياسي، ودلالة الزمن والمبني للمجهول",
+      "subPoints": [{
+        "label": "Intransitive Example (فعل لازم)",
+        "text": "šm s r pr — The man goes to the house (Verb + Subject + Prepositional Phrase)",
+        "examples": [{
+          "h": "𓈝*𓅓 𓊃*𓀀 𓂋 𓉐:𓏤",
+          "trans": "šm s r pr",
+          "mean": "The man goes to the house"
+        }]
+      }, {
+        "label": "Tense Comparison (مضارع وماضٍ)",
+        "text": "pr (he goes out) vs. pr.n (he went out; .n follows the determinative)",
+        "examples": [{
+          "h": "𓉐:𓂋*𓂻",
+          "trans": "pr",
+          "mean": "goes out (present/general)"
+        }, {
+          "h": "𓉐:𓂋*𓂻*𓈖",
+          "trans": "pr.n",
+          "mean": "went out (past, .n after det.)"
         }]
       }]
     }],
@@ -2417,6 +2474,205 @@ const grammarData = [{
       "noteEn": "Feminine noun ending in 't'.",
       "noteAr": "اسم مؤنث بزيادة التاء"
     }]
+  }, {
+    "id": "rule-2-7",
+    "ruleNum": 7,
+    "type": "structured",
+    "badgeEn": "Adjectives & Predicate",
+    "badgeAr": "الصفة والخبر الوصفي",
+    "titleEn": "Rule 7: Uses of the Adjective & Adjectival Predicate",
+    "titleAr": "استخدامات الصفة والجملة الاسمية ذات الخبر الوصفي (شرح المحاضرة)",
+    "formulas": [{
+      "titleEn": "Attributive (النعت التابع)",
+      "titleAr": "يتبع الموصوف ويطابقه في النوع والعدد",
+      "formula": "[ Noun ] + [ Adjective (agrees in gender & number) ]"
+    }, {
+      "titleEn": "Adjectival Predicate (الخبر الوصفي المقدم)",
+      "titleAr": "يتقدم على المبتدأ ويبقى جامداً لا يتصرف",
+      "formula": "[ Adjective (invariable) ] + [ Noun Subject ]"
+    }],
+    "summaryEn": "Egyptian adjectives have five key syntactic uses: (1) attributive epithet following the noun and agreeing in gender/number, (2) pre-positive invariable adjectival predicate or accusative of respect, (3) independent noun with a determinative, (4) verb-like sḏm=f predicate, and (5) pre-positive ky/kt ('other').",
+    "summaryAr": "تتعدد وظائف الصفة في المصرية القديمة: نعتاً تابعاً يطابق الموصوف، أو خبراً وصفياً مقدماً جامداً لا يتصرف، أو تمييزاً (Accusative of Respect)، أو اسماً مستقلاً بمخصص، أو فعلاً بمعنى الصفة، مع كلمات مثل ky/kt.",
+    "points": [{
+      "num": "1",
+      "titleEn": "Attributive Adjective (النعت التابع)",
+      "descEn": "Follows the noun it qualifies and agrees with it in gender and number (just like Arabic). Plural is written by repeating the sign 3 times (𓊹𓊹𓊹) or adding three strokes (𓏥).",
+      "indicatorAr": "نعت يتبع الموصوف ويطابقه في التذكير والتأنيث والجمع",
+      "subPoints": [{
+        "label": "Masculine Singular (مفرد مذكر)",
+        "text": "nṯr nfr — good god",
+        "examples": [{
+          "h": "𓊹 𓄤",
+          "trans": "nṯr nfr",
+          "mean": "good god"
+        }]
+      }, {
+        "label": "Feminine Singular (مفرد مؤنث)",
+        "text": "st nfrt — beautiful/good woman (feminine .t added to both)",
+        "examples": [{
+          "h": "𓊃:𓏏*𓁐 𓄤*𓆑:𓂋*𓏏",
+          "trans": "st nfrt",
+          "mean": "beautiful woman"
+        }]
+      }, {
+        "label": "Masculine Plural (جمع مذكر)",
+        "text": "ḥḳ3w ʿ3w — great rulers (both take plural strokes)",
+        "examples": [{
+          "h": "𓋾*𓈎*𓄿*𓅱*𓏥 𓂝*𓄿*𓅱*𓏥",
+          "trans": "ḥḳ3w ʿ3w",
+          "mean": "great rulers"
+        }]
+      }]
+    }, {
+      "num": "2",
+      "titleEn": "Pre-positive Adjective: Predicate vs. Accusative of Respect",
+      "descEn": "When an adjective precedes its noun, it remains invariable (uninflected) regardless of the noun's gender or number. It functions either as (a) an Adjectival Predicate (خبر وصفي مقدم) or (b) an Accusative of Respect (التمييز) with body parts/attributes.",
+      "indicatorAr": "الصفة المقدمة تبقى جامدة لا تتصرف: خبر وصفي مقدم أو تمييز",
+      "subPoints": [{
+        "label": "(a) Adjectival Predicate (خبر وصفي مقدم)",
+        "text": "nfr s ('The man is good') and nfr st ('The woman is good') — nfr does not take .t before st!",
+        "examples": [{
+          "h": "𓄤*𓆑:𓂋 𓊃*𓀀",
+          "trans": "nfr s",
+          "mean": "The man is good"
+        }, {
+          "h": "𓄤*𓆑:𓂋 𓊃:𓏏*𓁐",
+          "trans": "nfr st",
+          "mean": "The woman is good (nfr stays invariable)"
+        }]
+      }, {
+        "label": "(b) Accusative of Respect (التمييز)",
+        "text": "nfr ỉb ('good of heart / طيب القلب') — not a complete sentence when used as an epithet; context decides between predicate ('the heart is good') and respect ('good as to heart').",
+        "examples": [{
+          "h": "𓄤*𓆑:𓂋 𓄣:𓏤",
+          "trans": "nfr ỉb",
+          "mean": "good of heart (طيب القلب)"
+        }]
+      }]
+    }, {
+      "num": "3",
+      "titleEn": "Independent Adjective as Noun (الصفة كاسم مستقل)",
+      "descEn": "When an adjective stands alone with a personal determinative (𓀀 or 𓁐), it functions as a noun ('the good man', 'the beautiful lady').",
+      "indicatorAr": "الصفة مستقلة بمخصص تُعامل كاسم",
+      "subPoints": [{
+        "label": "Noun Usage",
+        "text": "nfrt (the beautiful lady) / nfr (the good man)",
+        "examples": [{
+          "h": "𓄤*𓆑:𓂋*𓏏*𓁐",
+          "trans": "nfrt",
+          "mean": "the beautiful woman / lady"
+        }, {
+          "h": "𓄤*𓆑:𓂋*𓀀",
+          "trans": "nfr",
+          "mean": "the good man"
+        }]
+      }]
+    }, {
+      "num": "4",
+      "titleEn": "Adjective Treated as a Verb & Pre-positive 'ky / kt'",
+      "descEn": "An adjective can act as a verb in the sḏm=f form (e.g. dỉ.n Rꜥ nḫt Kmt 'Re caused Egypt to be strong'). Meanwhile, ky (m.) and kt (f.) 'other, another' always precede their noun (unlike normal attributive adjectives).",
+      "indicatorAr": "الصفة كفعل، وكلمتا ky / kt قبل الاسم",
+      "subPoints": [{
+        "label": "Adjective-Verb (الصفة كفعل)",
+        "text": "dỉ.n Rꜥ nḫt Kmt — Re caused Egypt to be strong (two verbal clauses: dỉ.n Rꜥ + nḫt Kmt)",
+        "examples": [{
+          "h": "𓂞*𓈖 𓂋:𓂝*𓇳*𓁛 𓈖*𓐍:𓏏*𓀜 𓆎*𓅓:𓏏*𓊖",
+          "trans": "dỉ.n Rꜥ nḫt Kmt",
+          "mean": "Re caused Egypt to be strong"
+        }]
+      }]
+    }],
+    "examples": [{
+      "h": "𓊹 𓄤",
+      "trans": "nṯr nfr",
+      "meanEn": "The good god (attributive, m.sg.).",
+      "meanAr": "الإله الطيب (نعت مفرد مذكر)",
+      "noteEn": "Adjective follows noun and agrees in gender/number.",
+      "noteAr": "صفة تابعة للموصوف المذكر"
+    }, {
+      "h": "𓄤*𓆑:𓂋 𓊃:𓏏*𓁐",
+      "trans": "nfr st",
+      "meanEn": "The woman is good (adjectival predicate).",
+      "meanAr": "المرأة طيبة (خبر وصفي مقدم)",
+      "noteEn": "Pre-positive predicate adjective stays invariable (no .t).",
+      "noteAr": "الخبر الوصفي المقدم يبقى جامداً لا يؤنث"
+    }, {
+      "h": "𓄤*𓆑:𓂋 𓄣:𓏤",
+      "trans": "nfr ỉb",
+      "meanEn": "Good of heart (accusative of respect).",
+      "meanAr": "طيب القلب (تمييز)",
+      "noteEn": "Distinguishes a quality of a part (heart).",
+      "noteAr": "تمييز يحدد صفة في جزء من كل"
+    }],
+    "quickSummary": {
+      "titleAr": "استخدامات الصفة والخبر الوصفي",
+      "titleEn": "Adjectives & Adjectival Predicate",
+      "explanationAr": "النعت يتبع الاسم ويطابقه في النوع والعدد (nṯr nfr، st nfrt)، أما الخبر الوصفي المقدم فيسبق المبتدأ ويبقى جامداً لا يتصرف (nfr st). وقد تأتي الصفة تمييزاً (nfr ỉb) أو اسماً مستقلاً بمخصص أو فعلاً.",
+      "explanationEn": "Attributive adjectives follow the noun and agree in gender and number. Predicate adjectives precede the subject and remain invariable (nfr st). Adjectives also appear in the accusative of respect (nfr ỉb), as nouns with determinatives, or as verbs.",
+      "source": "محاضرة الدرس الثاني (شرح الدكتور) وجاردنر §§48–52.",
+      "example": {
+        "h": "𓄤*𓆑:𓂋 𓊃:𓏏*𓁐",
+        "trans": "nfr st",
+        "meanEn": "The woman is good",
+        "meanAr": "المرأة طيبة (خبر وصفي مقدم جامد)",
+        "noteAr": "",
+        "noteEn": ""
+      }
+    }
+  }, {
+    "id": "rule-2-8",
+    "ruleNum": 8,
+    "type": "structured",
+    "badgeEn": "Dependence, Tense & Mood",
+    "badgeAr": "التبعية والزمن والربط",
+    "titleEn": "Rule 8: Dependence, Tense, Mood & Clause Linking (§29–30)",
+    "titleAr": "التبعية والزمن والصيغة والربط بين الجمل في المصرية القديمة",
+    "formula": "[ Clause 1 ] + (implicit nexus: when / if / and) + [ Clause 2 (often with ỉw) ]",
+    "summaryEn": "Egyptian is very sparing in conjunctions like 'when', 'if', 'though', and 'and', and does not mark tense/mood as explicitly as English. The translator supplies the logical connection from context.",
+    "summaryAr": "تستغني المصرية القديمة غالباً عن أدوات الربط الصريحة (عندما، إذا، رغم، و)، كما لا تميّز الأزمنة والصيغ دائماً بشكل صريح في البنية السطحية، فيستنتج المترجم الرابط المنطقي من السياق.",
+    "points": [{
+      "num": "1",
+      "titleEn": "Implicit Logical Nexus (أدوات الربط الضمنية)",
+      "descEn": "Words meaning 'when', 'if', 'though', and 'and' are frequently omitted; the reader supplies the logical connection between clauses, whether verbal or non-verbal.",
+      "indicatorAr": "استغناء المصرية عن أدوات الربط الظاهرة وتقديرها من السياق",
+      "subPoints": [{
+        "label": "Linking Two Clauses (ربط جملتين)",
+        "text": "wbn rꜥ ỉw tꜣ m ršwt — literally 'The sun rises; the land is in joy' = '(When) the sun rises, the land is in joy'",
+        "examples": [{
+          "h": "𓅱*𓃀*𓈖:𓇳 𓂋:𓂝*𓇳 𓇋*𓅱 𓇾:𓏤*𓈇 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+          "trans": "wbn rʿ ỉw t3 m ršwt",
+          "mean": "(When) the sun rises, the land is in joy"
+        }]
+      }]
+    }, {
+      "num": "2",
+      "titleEn": "Tense & Mood Ambiguity (تعدد أوجه الزمن والصيغة)",
+      "descEn": "Both verbal (wbn rʿ m pt) and non-verbal (rʿ m pt) sentences can be rendered as present, past, future (for verbal), temporal ('when'), conditional ('if'), optative ('let'), or circumstantial ('being') depending on context.",
+      "indicatorAr": "احتمال الجملة الفعلية والاسمية لأزمنة وصيغ متعددة حسب السياق"
+    }],
+    "examples": [{
+      "h": "𓅱*𓃀*𓈖:𓇳 𓂋:𓂝*𓇳 𓇋*𓅱 𓇾:𓏤*𓈇 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+      "trans": "wbn rʿ ỉw t3 m ršwt",
+      "meanEn": "(When) the sun rises, the land is in joy.",
+      "meanAr": "حين تشرق الشمس تكون الأرض في سعادة",
+      "noteEn": "Clause 1 (verbal) + Clause 2 (nominal with ỉw), linked without a conjunction.",
+      "noteAr": "جملة فعلية + جملة اسمية مع ỉw مربوطتان ضمنياً بدون أداة ربط"
+    }],
+    "quickSummary": {
+      "titleAr": "التبعية والزمن والربط بين الجمل",
+      "titleEn": "Dependence, Tense & Mood (§29–30)",
+      "explanationAr": "تُترك أدوات الربط (مثل: عندما، إذا، و) مقدّرة من السياق في كثير من الحالات، وتحتمل الجملة المجردة أزمنة وصيغاً متعددة. عند ربط جملتين غالباً ما تبدأ الثانية بـ ỉw مثل: wbn rʿ ỉw t3 m ršwt.",
+      "explanationEn": "Egyptian frequently omits explicit conjunctions ('when', 'if', 'and'), leaving the logical nexus to context. Both verbal and non-verbal sentences allow multiple tense/mood readings; linked second clauses often begin with ỉw.",
+      "source": "Gardiner, Egyptian Grammar, 3rd ed., §29–30 & محاضرة الدرس الثاني.",
+      "example": {
+        "h": "𓅱*𓃀*𓈖:𓇳 𓂋:𓂝*𓇳 𓇋*𓅱 𓇾:𓏤*𓈇 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+        "trans": "wbn rʿ ỉw t3 m ršwt",
+        "meanEn": "(When) the sun rises, the land is in joy",
+        "meanAr": "حين تشرق الشمس تكون الأرض في سعادة",
+        "noteAr": "",
+        "noteEn": ""
+      }
+    }
   }]
 }, {
   "id": "lesson3",
@@ -2472,8 +2728,8 @@ const grammarData = [{
     }, {
       "num": "2",
       "titleEn": "The 8 Suffix Pronouns Table",
-      "descEn": "Middle Egyptian has 8 standard suffix pronouns covering 1st, 2nd, and 3rd persons, singular and plural (see table below).",
-      "indicatorAr": "جدول الضمائر المتصلة الثمانية"
+      "descEn": "Middle Egyptian has 8 standard suffix pronouns covering 1st, 2nd, and 3rd persons, singular and plural (see table below). Gardiner (§34) also notes a later 3rd plur. '.w' (𓏥 / 𓅱*𓏥, from Dyn. XVIII) and 3 obsolete dual suffixes (.ny, .ṯny, .sny) normally replaced by plurals in Middle Egyptian.",
+      "indicatorAr": "جدول الضمائر المتصلة الثمانية (مع تنبيه على المثنى و.w)"
     }],
     "pronounsTable": [{
       "num": 1,
@@ -2519,23 +2775,23 @@ const grammarData = [{
       "num": 6,
       "person": "1st plur. c. (متكلمون جمع)",
       "trans": "=n",
-      "h": "𓈖",
+      "h": "𓈖:𓏥",
       "meanEn": "we, us, our",
       "meanAr": "نحن / نا الفاعلين",
       "ex": "sḏm=n (We hear)"
     }, {
       "num": 7,
       "person": "2nd plur. c. (مخاطبون جمع)",
-      "trans": "=tn",
-      "h": "𓏏:𓈖",
-      "meanEn": "you, your (plur.)",
-      "meanAr": "أنتم / كاف الجمع",
-      "ex": "sḏm=tn (You hear)"
+      "trans": "=ṯn",
+      "h": "𓍿*(𓈖:𓏥)",
+      "meanEn": "you, your (plur.) [later also =tn]",
+      "meanAr": "أنتم / كاف الجمع (وتُكتب لاحقًا =tn)",
+      "ex": "sḏm=ṯn (You hear)"
     }, {
       "num": 8,
       "person": "3rd plur. c. (غائبون جمع)",
       "trans": "=sn",
-      "h": "𓋴:𓈖",
+      "h": "𓋴*(𓈖:𓏥)",
       "meanEn": "they, them, their",
       "meanAr": "هم / هاء الغائبين",
       "ex": "sḏm=sn (They hear)"
@@ -2562,14 +2818,14 @@ const grammarData = [{
       "noteEn": "Verb (h3b) + Suffix (=s 'she') + Object (b3k).",
       "noteAr": "فعل + ضمير =s + مفعول به"
     }, {
-      "h": "𓋴*𓄔*𓅓*𓈖 𓂋:𓈖 𓊪:𓈖",
+      "h": "𓋴*𓄔*𓅓*(𓈖:𓏥) 𓂋:𓈖 𓊪:𓈖",
       "trans": "sḏm=n rn pn",
       "meanEn": "We hear this name.",
       "meanAr": "نسمع هذا الاسم",
       "noteEn": "Verb (sḏm) + Suffix (=n 'we') + Object (rn pn).",
       "noteAr": "فعل + ضمير =n + مفعول به"
     }, {
-      "h": "(𓌳:𓁹)*𓄿*𓄿*(𓋴:𓈖) 𓇋*(𓏏:𓂋)*𓅱*(𓈘:𓈘:𓈘)",
+      "h": "(𓌳:𓁹)*𓄿*𓄿*(𓋴*(𓈖:𓏥)) 𓇋*(𓏏:𓂋)*𓅱*(𓈘:𓈘:𓈘)",
       "trans": "m33=sn ỉtrw",
       "meanEn": "They see the river.",
       "meanAr": "يرون النهر",
@@ -2848,14 +3104,14 @@ const grammarData = [{
       "noteEn": "Intransitive verb (wbn) + .n + Subject (rʿ) + Prepositional phrase.",
       "noteAr": "فعل لازم + .n + فاعل + جار ومجرور"
     }, {
-      "h": "(𓌳:𓁹)*𓄿*𓄿*(𓈖:𓈖) 𓅭:𓏏*𓁐",
+      "h": "(𓌳:𓁹)*𓄿*𓄿*𓈖*(𓈖:𓏥) 𓅭:𓏏*𓁐",
       "trans": "m33.n=n s3t",
       "meanEn": "We saw (have seen) the daughter.",
       "meanAr": "رأينا الابنة",
       "noteEn": "Verb (m33) + .n + Suffix (=n 'we') + Object (s3t).",
       "noteAr": "فعل + .n + ضمير =n + مفعول به"
     }, {
-      "h": "𓍑*𓄿*𓈖 𓏞*𓀀 𓅓 𓂧*𓊪:𓏏*𓊛",
+      "h": "𓍑*𓄿*𓊛*𓈖 𓏞*𓀀 𓅓 𓂧*𓊪:𓏏*𓊛",
       "trans": "ḏ3.n sš m dpt",
       "meanEn": "The scribe crossed in a boat.",
       "meanAr": "عَبَرَ الكاتب في قارب",
@@ -3199,7 +3455,7 @@ const grammarData = [{
     "titleAr": "الضمائر التابعة: شكل غير الضمير المتصل",
     "summaryAr": "الضمير التابع أقل اتصالًا بالكلمة السابقة من الضمير المتصل، لكنه لا يبدأ الجملة في الاستعمال الأساسي هنا. مثل wi «إياي» وsw «إياه». ṯn قد تكون مخاطبة مفردة مؤنثة أو جمعًا، وتساعد الكتابة والسياق على التمييز. ويذكر جاردنر استعمالات متأخرة استثنائية خارج القاعدة التمهيدية.",
     "examples": [{
-      "h": "𓅱*𓀀",
+      "h": "𓅱*𓇌*𓀀",
       "trans": "wi",
       "meanEn": "I, me",
       "meanAr": "أنا / إياي؛ متكلم مفرد",
@@ -3241,21 +3497,21 @@ const grammarData = [{
       "noteAr": "",
       "noteEn": ""
     }, {
-      "h": "𓈖",
+      "h": "𓈖:𓏥",
       "trans": "n",
       "meanEn": "we, us",
       "meanAr": "نحن / إيانا",
       "noteAr": "",
       "noteEn": ""
     }, {
-      "h": "𓍿*𓈖*𓏥",
+      "h": "𓍿*(𓈖:𓏥)",
       "trans": "ṯn",
       "meanEn": "you (plural)",
       "meanAr": "أنتم / إياكم؛ جمع",
       "noteAr": "",
       "noteEn": ""
     }, {
-      "h": "𓋴*𓈖*𓏥",
+      "h": "𓋴*(𓈖:𓏥)",
       "trans": "sn",
       "meanEn": "they, them",
       "meanAr": "هم / إياهم؛ جمع",
@@ -3270,7 +3526,7 @@ const grammarData = [{
       "explanationEn": "Dependent pronouns are less closely attached than suffix pronouns. In the basic construction they cannot stand first. Gender, number, spelling and context distinguish forms; §43 notes later exceptions.",
       "source": "Gardiner, Egyptian Grammar, 3rd ed., pp44–49 (§§41–52). Teaching paraphrase, not a verbatim quotation.",
       "example": {
-        "h": "𓅱*𓀀",
+        "h": "𓅱*𓇌*𓀀",
         "trans": "wi",
         "meanEn": "I, me",
         "meanAr": "أنا / إياي؛ متكلم مفرد",
@@ -4125,6 +4381,112 @@ const exercisesData = {
     "trans": "rn",
     "correctH": "𓂋:𓈖",
     "meanEn": "name"
+  }, {
+    "trans": "my",
+    "correctH": "𓅓*𓇌",
+    "meanEn": "I(b): phonetic combination m + y",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي my",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "ḫrd",
+    "correctH": "𓐍:𓂋*𓂧",
+    "meanEn": "I(b): phonetic combination ḫ + r + d",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي ḫrd",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "dsf",
+    "correctH": "𓂧*𓋴*𓆑",
+    "meanEn": "I(b): phonetic combination d + s + f",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي dsf",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "ḳnd",
+    "correctH": "𓈎:𓈖*𓂧",
+    "meanEn": "I(b): phonetic combination ḳ + n + d",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي ḳnd",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "ptpt",
+    "correctH": "𓊪:𓏏*𓊪:𓏏",
+    "meanEn": "I(b): phonetic combination p + t + p + t",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي ptpt",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "wšb",
+    "correctH": "𓅱*𓈙*𓃀",
+    "meanEn": "I(b): phonetic combination w + š + b",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي wšb",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "ṯsm",
+    "correctH": "𓍿*𓋴*𓅓",
+    "meanEn": "I(b): phonetic combination ṯ + s + m",
+    "meanAr": "تدريب كتابة I(b): التركيب الصوتي ṯsm",
+    "sourceLabel": "I(b)"
+  }, {
+    "trans": "To another place.",
+    "correctH": "𓂋 𓎡*𓇌 𓃀*𓅱",
+    "meanEn": "Translate into Egyptian (I(c)1)",
+    "meanAr": "إلى مكانٍ آخر",
+    "answerTrans": "r ky bw",
+    "answerNote": "r للأماكن + ky يسبق الاسم المذكر bw.",
+    "sourceLabel": "I(c)1"
+  }, {
+    "trans": "To Ptah.",
+    "correctH": "𓈖 𓊪:𓏏*𓎛*𓀭",
+    "meanEn": "Translate into Egyptian (I(c)2)",
+    "meanAr": "إلى بتاح",
+    "answerTrans": "n Ptḥ",
+    "answerNote": "n للأشخاص والآلهة + اسم الإله Ptḥ.",
+    "sourceLabel": "I(c)2"
+  }, {
+    "trans": "Another thing is there.",
+    "correctH": "𓇋*𓅱 𓎡:𓏏 𓐍:𓏏 𓇋*𓅓",
+    "meanEn": "Translate into Egyptian (I(c)3)",
+    "meanAr": "شيءٌ آخر هناك",
+    "answerTrans": "ỉw kt ḫt ỉm",
+    "answerNote": "ỉw + kt (يسبق المؤنث ḫt) + الظرف ỉm.",
+    "sourceLabel": "I(c)3"
+  }, {
+    "trans": "In this name.",
+    "correctH": "𓅓 𓂋:𓈖 𓊪:𓈖",
+    "meanEn": "Translate into Egyptian (I(c)4)",
+    "meanAr": "في هذا الاسم",
+    "answerTrans": "m rn pn",
+    "answerNote": "حرف الجر m + rn + اسم الإشارة pn بعد الاسم المذكر.",
+    "sourceLabel": "I(c)4"
+  }, {
+    "trans": "Ptah is there in this place.",
+    "correctH": "𓇋*𓅱 𓊪:𓏏*𓎛*𓀭 𓇋*𓅓 𓅓 𓃀*𓅱 𓊪:𓈖",
+    "meanEn": "Translate into Egyptian (I(c)5)",
+    "meanAr": "بتاح هناك في هذا المكان",
+    "answerTrans": "ỉw Ptḥ ỉm m bw pn",
+    "answerNote": "ỉw + Ptḥ + ỉm + m bw pn.",
+    "sourceLabel": "I(c)5"
+  }, {
+    "trans": "Together with another name.",
+    "correctH": "𓎛*(𓈖:𓂝) 𓎡*𓇌 𓂋:𓈖",
+    "meanEn": "Translate into Egyptian (I(c)6)",
+    "meanAr": "مع اسمٍ آخر",
+    "answerTrans": "ḥnʿ ky rn",
+    "answerNote": "ḥnʿ (مع) + ky (يسبق الاسم المذكر rn).",
+    "sourceLabel": "I(c)6"
+  }, {
+    "trans": "A thing is in this place.",
+    "correctH": "𓇋*𓅱 𓐍:𓏏 𓅓 𓃀*𓅱 𓊪:𓈖",
+    "meanEn": "Translate into Egyptian (I(c)7)",
+    "meanAr": "شيءٌ في هذا المكان",
+    "answerTrans": "ỉw ḫt m bw pn",
+    "answerNote": "ỉw + المبتدأ ḫt + الخبر شبه الجملة m bw pn.",
+    "sourceLabel": "I(c)7"
+  }, {
+    "trans": "Ptah speak(s) in respect of this thing.",
+    "correctH": "𓆓:𓂧 𓊪:𓏏*𓎛*𓀭 𓂋 𓐍:𓏏 𓏏:𓈖",
+    "meanEn": "Translate into Egyptian (I(c)8)",
+    "meanAr": "يتكلم بتاح بخصوص هذا الشيء",
+    "answerTrans": "ḏd Ptḥ r ḫt tn",
+    "answerNote": "الفعل ḏd + الفاعل Ptḥ + r (بخصوص) + ḫt tn (مؤنث).",
+    "sourceLabel": "I(c)8"
   }],
   "lesson2": [{
     "h": "𓅱*𓃀*𓈖:𓇳 𓂋:𓂝*𓇳 𓅓 𓊪:𓏏*𓇯",
@@ -4166,6 +4528,141 @@ const exercisesData = {
     "trans": "s ḥnʿ st m pr",
     "meanEn": "A man and a woman are in the house.",
     "meanAr": "رجل مع امرأة في البيت (جملة اسمية)"
+  }, {
+    "h": "𓅱*𓃀*(𓈖:𓇳) 𓂋:𓂝*𓇳*𓁛 𓅓 𓈌:(𓏏*𓏤)",
+    "trans": "wbn Rʿ m 3ḫt",
+    "meanEn": "(The) sun-god Rēʿ rises in (the) horizon.",
+    "meanAr": "يشرق إله الشمس رع في الأفق",
+    "noteAr": "جملة فعلية: wbn (فعل لازم) + Rʿ (فاعل) + m 3ḫt (جار ومجرور شبه جملة).",
+    "sourceLabel": "II(a)1"
+  }, {
+    "h": "𓆓:𓂧 𓊃*𓀀*𓏤 𓎼:𓂋*𓀁 𓊃:𓏏*𓁐",
+    "trans": "ḏd s gr st",
+    "meanEn": "(When) (the) man speaks, (the) woman is silent.",
+    "meanAr": "عندما يتكلم الرجل تصمت المرأة",
+    "noteAr": "جملتان فعليتان مربوطتان ضمنياً: ḏd s (فعل + فاعل) ثم gr st (فعل + فاعل).",
+    "sourceLabel": "II(a)2"
+  }, {
+    "h": "𓐍:𓂧*𓊛 𓏞*𓀀 𓅓 𓂧*𓊪:𓏏*𓊛 𓂋 𓊖:(𓏏*𓏤) 𓏏:𓈖",
+    "trans": "ḫd sš m dpt r nỉwt tn",
+    "meanEn": "(The) scribe fares downstream in (the) boat to this city.",
+    "meanAr": "يبحر الكاتب شمالاً في القارب إلى هذه المدينة",
+    "noteAr": "جملة فعلية: ḫd (فعل لازم) + sš (فاعل) + m dpt + r nỉwt tn (tn اسم إشارة مؤنث يتبع nỉwt).",
+    "sourceLabel": "II(a)3"
+  }, {
+    "h": "𓄔*𓅓 𓏞*𓀀 𓊪:𓈖 𓈖 𓊪:𓏏*𓎛*𓀭",
+    "trans": "sḏm sš pn n Ptḥ",
+    "meanEn": "This scribe hearkens to Ptah.",
+    "meanAr": "يصغي هذا الكاتب إلى بتاح",
+    "noteAr": "جملة فعلية: sḏm (لازم هنا مع n) + sš pn (فاعل واسم إشارة مذكر) + n Ptḥ (جار ومجرور).",
+    "sourceLabel": "II(a)4"
+  }, {
+    "h": "𓇋*𓅱 𓂋:𓂝*𓇳 𓅓 𓊪:𓏏*𓇯 𓎛*(𓈖:𓂝) 𓇋*𓂝*𓎛*𓇹",
+    "trans": "ỉw rʿ m pt ḥnʿ ỉʿḥ",
+    "meanEn": "(The) sun is in (the) sky together with (the) moon.",
+    "meanAr": "الشمس في السماء مع القمر",
+    "noteAr": "جملة اسمية: ỉw (أداة ربط/توكيد) + rʿ (مبتدأ) + m pt (خبر شبه جملة) + ḥnʿ ỉʿḥ (شبه جملة).",
+    "sourceLabel": "II(a)5"
+  }, {
+    "h": "𓐍:𓅓*𓂜 𓏞*𓀀 𓎡*𓇌 𓋴*𓐍:𓂋*𓏛",
+    "trans": "ḫm sš ky sḫr",
+    "meanEn": "(The) scribe is ignorant of another counsel.",
+    "meanAr": "يجهل الكاتب خطةً أخرى",
+    "noteAr": "جملة فعلية: ḫm (فعل متعدٍ) + sš (فاعل) + ky sḫr (مفعول به، وky يسبق الاسم المذكر).",
+    "sourceLabel": "II(a)6"
+  }, {
+    "h": "𓉔*𓄿*𓂻 𓂧*𓊪:𓏏*𓊛 𓏏:𓈖 𓂋 𓈙:𓈘 𓇋*𓅱 𓊖:(𓏏*𓏤) 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+    "trans": "h3 dpt tn r š ỉw nỉwt m ršwt",
+    "meanEn": "(When) this boat goes down to (the) pool, (the) city is in joy.",
+    "meanAr": "حين ينزل هذا القارب إلى البحيرة تكون المدينة في سعادة",
+    "noteAr": "جملتان: الأولى فعلية (h3 dpt tn r š)، والثانية اسمية مع ỉw (ỉw nỉwt m ršwt).",
+    "sourceLabel": "II(a)7"
+  }, {
+    "h": "𓄔*𓅓 𓈖*𓆓*𓋴*𓅪*𓀀 𓊪:𓈖 𓂋:𓈖",
+    "trans": "sḏm nḏs pn rn",
+    "meanEn": "This poor man hears (the) name.",
+    "meanAr": "يسمع هذا الرجل الفقير الاسم",
+    "noteAr": "جملة فعلية: sḏm (متعدٍ) + nḏs pn (فاعل) + rn (مفعول به).",
+    "sourceLabel": "II(a)8"
+  }, {
+    "h": "𓇋*𓅱 𓎡*𓇌*𓀀 𓅓 𓉐:𓏤 𓊪:𓈖",
+    "trans": "ỉw ky m pr pn",
+    "meanEn": "Another (man) is in this house.",
+    "meanAr": "رجلٌ آخر في هذا البيت",
+    "noteAr": "جملة اسمية: ỉw + ky (مبتدأ بمعنى آخر/رجل آخر) + m pr pn (خبر شبه جملة).",
+    "sourceLabel": "II(a)9"
+  }, {
+    "trans": "The scribe goes down into another boat.",
+    "correctH": "𓉔*𓄿*𓂻 𓏞*𓀀 𓅓 𓎡:𓏏 𓂧*𓊪:𓏏*𓊛",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)1)",
+    "meanAr": "ينزل الكاتب إلى قارب آخر",
+    "answerTrans": "h3 sš m kt dpt",
+    "answerNote": "h3 (ينزل) + sš + m kt dpt (kt يسبق المؤنث dpt).",
+    "sourceLabel": "II(b)1"
+  }, {
+    "trans": "Ptah knows this counsel.",
+    "correctH": "𓂋:𓐍*𓏛 𓊪:𓏏*𓎛*𓀭 𓋴*𓐍:𓂋*𓏛 𓊪:𓈖",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)2)",
+    "meanAr": "يعرف بتاح هذه الخطة",
+    "answerTrans": "rḫ Ptḥ sḫr pn",
+    "answerNote": "rḫ (فعل متعدٍ) + Ptḥ (فاعل) + sḫr pn (مفعول به).",
+    "sourceLabel": "II(b)2"
+  }, {
+    "trans": "(When) this poor man fares downstream to the city, the house is in joy.",
+    "correctH": "𓐍:𓂧*𓊛 𓈖*𓆓*𓋴*𓅪*𓀀 𓊪:𓈖 𓂋 𓊖:(𓏏*𓏤) 𓇋*𓅱 𓉐:𓏤 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)3)",
+    "meanAr": "حين يبحر هذا الرجل الفقير شمالاً إلى المدينة يكون البيت في سعادة",
+    "answerTrans": "ḫd nḏs pn r nỉwt ỉw pr m ršwt",
+    "answerNote": "جملة فعلية + جملة اسمية مع ỉw.",
+    "sourceLabel": "II(b)3"
+  }, {
+    "trans": "The moon rises in the sky.",
+    "correctH": "𓅱*𓃀*(𓈖:𓇳) 𓇋*𓂝*𓎛*𓇹 𓅓 𓊪:𓏏*𓇯",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)4)",
+    "meanAr": "يشرق القمر في السماء",
+    "answerTrans": "wbn ỉʿḥ m pt",
+    "answerNote": "wbn + ỉʿḥ + m pt.",
+    "sourceLabel": "II(b)4"
+  }, {
+    "trans": "The scribe is silent by day and by night.",
+    "correctH": "𓎼:𓂋*𓀁 𓏞*𓀀 𓅓 𓉔:𓂋*𓅱:𓇳 𓅓 𓎼:𓂋*𓎛*𓇰",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)5)",
+    "meanAr": "يصمت الكاتب نهاراً وليلاً",
+    "answerTrans": "gr sš m hrw m grḥ",
+    "answerNote": "gr sš + m hrw + m grḥ (بدون واو عطف).",
+    "sourceLabel": "II(b)5"
+  }, {
+    "trans": "This land is in joy, (when) Rēʿ goes down into the bark.",
+    "correctH": "𓇋*𓅱 𓇾:𓏤*𓈇 𓊪:𓈖 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉 𓉔*𓄿*𓂻 𓂋:𓂝*𓇳*𓁛 𓅓 𓅱*𓇋*𓄿*𓊛",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)6)",
+    "meanAr": "هذه الأرض في سعادة حين ينزل رع إلى المركب المقدس",
+    "answerTrans": "ỉw t3 pn m ršwt h3 Rʿ m wỉ3",
+    "answerNote": "جملة اسمية مع ỉw + جملة فعلية.",
+    "sourceLabel": "II(b)6"
+  }, {
+    "trans": "A pool is in this city.",
+    "correctH": "𓇋*𓅱 𓈙:𓈘 𓅓 𓊖:(𓏏*𓏤) 𓏏:𓈖",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)7)",
+    "meanAr": "توجد بحيرة في هذه المدينة",
+    "answerTrans": "ỉw š m nỉwt tn",
+    "answerNote": "ỉw + š + m nỉwt tn.",
+    "sourceLabel": "II(b)7"
+  }, {
+    "trans": "This woman hearkens to the scribe.",
+    "correctH": "𓄔*𓅓 𓊃:𓏏*𓁐 𓏏:𓈖 𓈖 𓏞*𓀀",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)8)",
+    "meanAr": "تصغي هذه المرأة إلى الكاتب",
+    "answerTrans": "sḏm st tn n sš",
+    "answerNote": "sḏm + st tn + n sš.",
+    "sourceLabel": "II(b)8"
+  }, {
+    "trans": "A man is there in the house.",
+    "correctH": "𓇋*𓅱 𓊃*𓀀 𓇋*𓅓 𓅓 𓉐:𓏤",
+    "meanEn": "Write in hieroglyphs and transliteration (II(b)9)",
+    "meanAr": "رجلٌ هناك في البيت",
+    "answerTrans": "ỉw s ỉm m pr",
+    "answerNote": "ỉw + s + ỉm + m pr.",
+    "sourceLabel": "II(b)9"
   }],
   "lesson3": [{
     "h": "𓋴*𓄔*𓅓*𓆑 𓂋:𓈖 𓊪:𓈖",
@@ -4207,6 +4704,141 @@ const exercisesData = {
     "trans": "m33.tw pt ỉn s",
     "meanEn": "The sky is seen by a man.",
     "meanAr": "تُرى السماء بواسطة رجل (Passive with Agent ỉn)"
+  }, {
+    "h": "𓆓:𓂧*𓍿*(𓈖:𓏥) 𓂋:𓈖*𓍿*(𓈖:𓏥) 𓈖 𓏞*𓀀 𓊪:𓈖",
+    "trans": "ḏd=ṯn rn=ṯn n sš pn",
+    "meanEn": "You say your name to this scribe.",
+    "meanAr": "تقولون اسمكم لهذا الكاتب",
+    "noteAr": "ḏd=ṯn (فعل + ضمير الجمع المخاطب =ṯn) + rn=ṯn + n sš pn.",
+    "sourceLabel": "III(a)1"
+  }, {
+    "h": "(𓌳:𓁹)*𓄿*𓄿 𓊃*𓀀 𓅭:𓏏*𓁐*𓆑 𓅓 𓉐:𓏤*𓆑 𓇋*𓅱*𓆑 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉",
+    "trans": "m33 s s3t=f m pr=f ỉw=f m ršwt",
+    "meanEn": "When a man sees his daughter in his house, he is in joy.",
+    "meanAr": "حين يرى الرجل ابنته في بيته يكون في سعادة",
+    "noteAr": "m33 s s3t=f m pr=f + ỉw=f m ršwt.",
+    "sourceLabel": "III(a)2"
+  }, {
+    "h": "𓍑*𓄿*𓊛 𓂋:𓂝*𓇳*𓁛 𓊪:𓏏*𓇯 𓅓 𓅱*𓇋*𓄿*𓊛*𓆑",
+    "trans": "ḏ3 Rʿ pt m wỉ3=f",
+    "meanEn": "Rēʿ crosses the sky in his bark.",
+    "meanAr": "يعبر رع السماء في مركبه المقدس",
+    "noteAr": "ḏ3 (فعل) + Rʿ (فاعل) + pt (مفعول به) + m wỉ3=f.",
+    "sourceLabel": "III(a)3"
+  }, {
+    "h": "𓉔*𓄿*𓃀*𓂻 𓇋:𓏏*𓆑*𓀀 𓅭*𓀀*𓆑 𓂋 𓊖:(𓏏*𓏤) 𓆓:𓂧*𓆑 𓋴*𓐍:𓂋*𓏛 𓈖 𓏞*𓀀",
+    "trans": "h3b ỉt s3=f r nỉwt ḏd=f sḫr n sš",
+    "meanEn": "The father sends his son to the city that he may say the plan to the scribe.",
+    "meanAr": "يرسل الأب ابنه إلى المدينة ليقول الخطة للكاتب",
+    "noteAr": "الشرط/الغرض بدون أداة: ḏd=f sḫr n sš (لكي يقول).",
+    "sourceLabel": "III(a)4"
+  }, {
+    "h": "𓇋*𓐍*𓏛 𓄔*𓅓*𓎡 𓋴*(𓈙:𓏏)*𓄿*𓏛 𓊪:𓈖",
+    "trans": "ỉḫ sḏm=k sšt3 pn",
+    "meanEn": "Then shalt thou hear this secret.",
+    "meanAr": "حينئذ ستسمع هذا السر",
+    "noteAr": "ỉḫ + sḏm=k للمستقبل/النتيجة (§40, 3).",
+    "sourceLabel": "III(a)5"
+  }, {
+    "h": "𓂋:𓈙*𓂉*𓀁 𓍿*𓄿*𓏏:𓇌*𓀀 (𓌳:𓁹)*𓄿*𓄿*𓆑 𓁷:𓏤*𓋴",
+    "trans": "rš ṯ3ty m33=f ḥr=s",
+    "meanEn": "The vizier rejoices, when he sees her face.",
+    "meanAr": "يفرح الوزير حين يرى وجهها",
+    "noteAr": "rš ṯ3ty + m33=f ḥr=s (ضمير الغائبة =s بعد ḥr).",
+    "sourceLabel": "III(a)6"
+  }, {
+    "h": "𓆓:𓂧 𓊪:𓏏*𓎛*𓀭 𓅓 𓂋:𓏤*𓆑 𓆓:𓋴*𓆑",
+    "trans": "ḏd Ptḥ m r=f ḏs=f",
+    "meanEn": "Ptah speaks with his own mouth.",
+    "meanAr": "يتكلم بتاح بفمه نفسه",
+    "noteAr": "ḏs=f للتوكيد الذاتي (نفسه / §36).",
+    "sourceLabel": "III(a)7"
+  }, {
+    "h": "𓇋*𓅱*𓍿 𓅓 𓃀*𓄿:𓎡*𓏏*𓁐*𓀀",
+    "trans": "ỉw=ṯ m b3kt=ỉ",
+    "meanEn": "Thou (f.) art my maid-servant.",
+    "meanAr": "أنتِ خادمتي",
+    "noteAr": "ỉw=ṯ + m الخبرية (§38) + b3kt=ỉ.",
+    "sourceLabel": "III(a)8"
+  }, {
+    "h": "𓉔*𓄿*𓃀*𓂻*(𓏏:𓅱) 𓃀*𓄿:𓎡*𓀀 𓂋 𓊖:(𓏏*𓏤) 𓁷:𓏤 𓂓:𓏏*𓀜 𓏏:𓈖",
+    "trans": "h3b.tw b3k r nỉwt ḥr k3t tn",
+    "meanEn": "The man-servant is sent to the city concerning this work.",
+    "meanAr": "يُرسَل الخادم إلى المدينة بخصوص هذا العمل",
+    "noteAr": "مبني للمجهول بـ .tw: h3b.tw b3k.",
+    "sourceLabel": "III(a)9"
+  }, {
+    "trans": "The crocodile is in the river.",
+    "correctH": "𓇋*𓅱 𓅓*𓋴*𓎛*𓆊 𓅓 𓇋*(𓏏:𓂋)*𓅱*(𓈘:𓈘:𓈘)",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)1)",
+    "meanAr": "التمساح في النهر",
+    "answerTrans": "ỉw msḥ m ỉtrw",
+    "answerNote": "جملة اسمية مع ỉw.",
+    "sourceLabel": "III(b)1"
+  }, {
+    "trans": "The moon rejoices, when the sun is in his horizon.",
+    "correctH": "𓂋:𓈙*𓂉*𓀁 𓇋*𓂝*𓎛*𓇹 𓂋:𓂝*𓇳 𓅓 𓈌:(𓏏*𓏤)*𓆑",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)2)",
+    "meanAr": "يفرح القمر حين تكون الشمس في أفقه",
+    "answerTrans": "rš ỉʿḥ rʿ m 3ḫt=f",
+    "answerNote": "rš ỉʿḥ + rʿ m 3ḫt=f.",
+    "sourceLabel": "III(b)2"
+  }, {
+    "trans": "Then (ỉḫ) shall thy name be heard by the vizier.",
+    "correctH": "𓇋*𓐍*𓏛 𓄔*𓅓*(𓏏:𓅱) 𓂋:𓈖*𓎡 𓇋*𓈖 𓍿*𓄿*𓏏:𓇌*𓀀",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)3)",
+    "meanAr": "حينئذٍ يُسمع اسمك بواسطة الوزير",
+    "answerTrans": "ỉḫ sḏm.tw rn=k ỉn ṯ3ty",
+    "answerNote": "ỉḫ + مبني للمجهول .tw + نائب فاعل rn=k + ỉn ṯ3ty.",
+    "sourceLabel": "III(b)3"
+  }, {
+    "trans": "This scribe is in his office by day (and) by night.",
+    "correctH": "𓇋*𓅱 𓏞*𓀀 𓊪:𓈖 𓅓 𓆼*𓄿*𓉐*𓆑 𓅓 𓉔:𓂋*𓅱:𓇳 𓅓 𓎼:𓂋*𓎛*𓇰",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)4)",
+    "meanAr": "هذا الكاتب في ديوانه نهاراً وليلاً",
+    "answerTrans": "ỉw sš pn m ḫ3=f m hrw m grḥ",
+    "answerNote": "ỉw + sš pn + m ḫ3=f + m hrw m grḥ.",
+    "sourceLabel": "III(b)4"
+  }, {
+    "trans": "The donkey goes down to the city upon another road.",
+    "correctH": "𓉔*𓄿*𓂻 𓂝*𓄿*𓃛 𓂋 𓊖:(𓏏*𓏤) 𓁷:𓏤 𓎡:𓏏 𓍯*𓄿:𓏏*𓈐",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)5)",
+    "meanAr": "ينزل الحمار إلى المدينة على طريقٍ آخر",
+    "answerTrans": "h3 ʿ3 r nỉwt ḥr kt w3t",
+    "answerNote": "h3 + ʿ3 + r nỉwt + ḥr kt w3t (kt يسبق المؤنث).",
+    "sourceLabel": "III(b)5"
+  }, {
+    "trans": "The scribe sends this boat, that we may cross in it.",
+    "correctH": "𓉔*𓄿*𓃀*𓂻 𓏞*𓀀 𓂧*𓊪:𓏏*𓊛 𓏏:𓈖 𓍑*𓄿*𓊛*(𓈖:𓏥) 𓇋*𓅓*𓋴",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)6)",
+    "meanAr": "يرسل الكاتب هذا القارب لكي نعبر فيه",
+    "answerTrans": "h3b sš dpt tn ḏ3=n ỉm=s",
+    "answerNote": "جملة غرض بدون أداة: ḏ3=n ỉm=s (لاحظ ỉm قبل الضمير =s المؤنث العائد على dpt).",
+    "sourceLabel": "III(b)6"
+  }, {
+    "trans": "He rejoices because of thy utterance.",
+    "correctH": "𓂋:𓈙*𓂉*𓀁*𓆑 𓁷:𓏤 𓂋:𓏤*𓎡",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)7)",
+    "meanAr": "يفرح بسبب قولك",
+    "answerTrans": "rš=f ḥr r=k",
+    "answerNote": "rš=f + ḥr (بسبب) + r=k.",
+    "sourceLabel": "III(b)7"
+  }, {
+    "trans": "This land is in joy, when thou art in the sky.",
+    "correctH": "𓇋*𓅱 𓇾:𓏤*𓈇 𓊪:𓈖 𓅓 𓂋:𓈙*𓅱:𓏏*𓂉 𓇋*𓅱*𓎡 𓅓 𓊪:𓏏*𓇯",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)8)",
+    "meanAr": "هذه الأرض في سعادة حين تكون في السماء",
+    "answerTrans": "ỉw t3 pn m ršwt ỉw=k m pt",
+    "answerNote": "ỉw=k m pt جملة ظرفية.",
+    "sourceLabel": "III(b)8"
+  }, {
+    "trans": "He fares down to this city, his daughter with him.",
+    "correctH": "𓐍:𓂧*𓊛*𓆑 𓂋 𓊖:(𓏏*𓏤) 𓏏:𓈖 𓅭:𓏏*𓁐*𓆑 𓎛*(𓈖:𓂝)*𓆑",
+    "meanEn": "Write in hieroglyphs and transliteration (III(b)9)",
+    "meanAr": "يبحر شمالاً إلى هذه المدينة وابنته معه",
+    "answerTrans": "ḫd=f r nỉwt tn s3t=f ḥnʿ=f",
+    "answerNote": "ḫd=f + r nỉwt tn + s3t=f ḥnʿ=f.",
+    "sourceLabel": "III(b)9"
   }],
   "lesson4": [{
     "h": "𓄤*(𓆑:𓂋) 𓅭*𓀀 𓄔*𓅓*𓆑 𓈖 𓇋*𓏏*𓀀*𓆑 𓇋*𓅱*𓆑 𓅓 𓐍*𓂋*𓂧*𓀔 𓏙*𓆑 𓋴*𓐍:𓂋*𓏛 𓊪:𓈖 𓅓 𓄣:𓏤*𓆑 𓋴*𓐍*𓄿*𓀁*𓆑 𓇓*𓅱 𓂋*𓂝*𓇳 𓎟 𓅓*𓎡 𓏏*𓅱 𓆓*𓂧*𓏏*𓅱 𓂋*𓆑 𓆄*𓅱*𓅪 𓇓*𓅱 𓅓 𓈋*𓅱*𓏏*𓅪 𓎟*𓏏",

@@ -842,6 +842,127 @@
       "trans": "rn",
       "correctH": "𓂋:𓈖",
       "meanEn": "name"
+    },
+    {
+      "trans": "my",
+      "correctH": "𓅓*𓇌",
+      "meanEn": "I(b): phonetic combination m + y",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي my",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "ḫrd",
+      "correctH": "𓐍:𓂋*𓂧",
+      "meanEn": "I(b): phonetic combination ḫ + r + d",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي ḫrd",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "dsf",
+      "correctH": "𓂧*𓋴*𓆑",
+      "meanEn": "I(b): phonetic combination d + s + f",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي dsf",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "ḳnd",
+      "correctH": "𓈎:𓈖*𓂧",
+      "meanEn": "I(b): phonetic combination ḳ + n + d",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي ḳnd",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "ptpt",
+      "correctH": "𓊪:𓏏*𓊪:𓏏",
+      "meanEn": "I(b): phonetic combination p + t + p + t",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي ptpt",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "wšb",
+      "correctH": "𓅱*𓈙*𓃀",
+      "meanEn": "I(b): phonetic combination w + š + b",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي wšb",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "ṯsm",
+      "correctH": "𓍿*𓋴*𓅓",
+      "meanEn": "I(b): phonetic combination ṯ + s + m",
+      "meanAr": "تدريب كتابة I(b): التركيب الصوتي ṯsm",
+      "sourceLabel": "I(b)"
+    },
+    {
+      "trans": "To another place.",
+      "correctH": "𓂋 𓎡*𓇌 𓃀*𓅱",
+      "meanEn": "Translate into Egyptian (I(c)1)",
+      "meanAr": "إلى مكانٍ آخر",
+      "answerTrans": "r ky bw",
+      "answerNote": "r للأماكن + ky يسبق الاسم المذكر bw.",
+      "sourceLabel": "I(c)1"
+    },
+    {
+      "trans": "To Ptah.",
+      "correctH": "𓈖 𓊪:𓏏*𓎛*𓀭",
+      "meanEn": "Translate into Egyptian (I(c)2)",
+      "meanAr": "إلى بتاح",
+      "answerTrans": "n Ptḥ",
+      "answerNote": "n للأشخاص والآلهة + اسم الإله Ptḥ.",
+      "sourceLabel": "I(c)2"
+    },
+    {
+      "trans": "Another thing is there.",
+      "correctH": "𓇋*𓅱 𓎡:𓏏 𓐍:𓏏 𓇋*𓅓",
+      "meanEn": "Translate into Egyptian (I(c)3)",
+      "meanAr": "شيءٌ آخر هناك",
+      "answerTrans": "ỉw kt ḫt ỉm",
+      "answerNote": "ỉw + kt (يسبق المؤنث ḫt) + الظرف ỉm.",
+      "sourceLabel": "I(c)3"
+    },
+    {
+      "trans": "In this name.",
+      "correctH": "𓅓 𓂋:𓈖 𓊪:𓈖",
+      "meanEn": "Translate into Egyptian (I(c)4)",
+      "meanAr": "في هذا الاسم",
+      "answerTrans": "m rn pn",
+      "answerNote": "حرف الجر m + rn + اسم الإشارة pn بعد الاسم المذكر.",
+      "sourceLabel": "I(c)4"
+    },
+    {
+      "trans": "Ptah is there in this place.",
+      "correctH": "𓇋*𓅱 𓊪:𓏏*𓎛*𓀭 𓇋*𓅓 𓅓 𓃀*𓅱 𓊪:𓈖",
+      "meanEn": "Translate into Egyptian (I(c)5)",
+      "meanAr": "بتاح هناك في هذا المكان",
+      "answerTrans": "ỉw Ptḥ ỉm m bw pn",
+      "answerNote": "ỉw + Ptḥ + ỉm + m bw pn.",
+      "sourceLabel": "I(c)5"
+    },
+    {
+      "trans": "Together with another name.",
+      "correctH": "𓎛*(𓈖:𓂝) 𓎡*𓇌 𓂋:𓈖",
+      "meanEn": "Translate into Egyptian (I(c)6)",
+      "meanAr": "مع اسمٍ آخر",
+      "answerTrans": "ḥnʿ ky rn",
+      "answerNote": "ḥnʿ (مع) + ky (يسبق الاسم المذكر rn).",
+      "sourceLabel": "I(c)6"
+    },
+    {
+      "trans": "A thing is in this place.",
+      "correctH": "𓇋*𓅱 𓐍:𓏏 𓅓 𓃀*𓅱 𓊪:𓈖",
+      "meanEn": "Translate into Egyptian (I(c)7)",
+      "meanAr": "شيءٌ في هذا المكان",
+      "answerTrans": "ỉw ḫt m bw pn",
+      "answerNote": "ỉw + المبتدأ ḫt + الخبر شبه الجملة m bw pn.",
+      "sourceLabel": "I(c)7"
+    },
+    {
+      "trans": "Ptah speak(s) in respect of this thing.",
+      "correctH": "𓆓:𓂧 𓊪:𓏏*𓎛*𓀭 𓂋 𓐍:𓏏 𓏏:𓈖",
+      "meanEn": "Translate into Egyptian (I(c)8)",
+      "meanAr": "يتكلم بتاح بخصوص هذا الشيء",
+      "answerTrans": "ḏd Ptḥ r ḫt tn",
+      "answerNote": "الفعل ḏd + الفاعل Ptḥ + r (بخصوص) + ḫt tn (مؤنث).",
+      "sourceLabel": "I(c)8"
     }
   ],
   "typingQuestions": [
