@@ -111,10 +111,13 @@
         <span class="text-2xl sm:text-3xl" aria-hidden="true">🏛️</span>
         <span class="min-w-0"><b class="block text-sm sm:text-base text-slate-800">تاريخ وحضارة مصر القديمة</b><small class="block text-[10px] text-[#9b7949]" dir="ltr">ANCIENT EGYPTIAN HISTORY</small></span>
       </a>
-      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]"><a href="#lectures">فهرس المحاضرات</a></nav>
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]">
+        <a href="#exam-guide" class="text-rose-700 hover:text-rose-900 transition font-extrabold">📝 خريطة الامتحان</a>
+        <a href="#lectures" class="hover:text-teal-700 transition">فهرس المحاضرات</a>
+      </nav>
       <a href="../portal.html" class="inline-flex items-center gap-1.5 border border-[#b89a674f] px-3 py-1.5 rounded-full text-xs font-bold text-[#6d593a] bg-white shadow-sm"><span>🏛️</span><span class="hidden sm:inline">دليل السياحة</span><span>←</span></a>
     </div>
-    <details class="course-mobile-nav"><summary>تنقل بين المواد والمحاضرات</summary><nav class="course-mobile-nav-links" aria-label="تنقل المواد"><a href="../portal.html">بوابة المواد</a><a href="../ancient-egyptian-language/index.html">اللغة المصرية القديمة</a><a href="index.html">فهرس المادة</a><a href="../graeco-roman/index.html">اليوناني والروماني</a><a href="../islamic-history/index.html">التاريخ الإسلامي</a><a href="../modern-history/index.html">مصر الحديثة</a><span class="course-axis-title">محاور المادة</span><a href="#lectures">فهرس المحاضرات</a></nav></details>
+    <details class="course-mobile-nav"><summary>تنقل بين المواد والمحاضرات</summary><nav class="course-mobile-nav-links" aria-label="تنقل المواد"><a href="../portal.html">بوابة المواد</a><a href="../ancient-egyptian-language/index.html">اللغة المصرية القديمة</a><a href="index.html">فهرس المادة</a><a href="../graeco-roman/index.html">اليوناني والروماني</a><a href="../islamic-history/index.html">التاريخ الإسلامي</a><a href="../modern-history/index.html">مصر الحديثة</a><span class="course-axis-title">محاور المادة</span><a href="#exam-guide">📝 خريطة الامتحان</a><a href="#lectures">فهرس المحاضرات</a></nav></details>
   </header>
 
   <!-- Hero Main Section matching LandingHero.jsx -->
@@ -140,6 +143,11 @@
         <a href="#lectures" class="bg-[#277d80] hover:bg-[#1f686e] text-[#fff9ed] inline-flex items-center gap-4 px-8 py-3.5 rounded-lg text-base font-bold shadow-md hover:-translate-y-0.5 transition">
           <span>ابدأ رحلة التاريخ</span>
           <span>←</span>
+        </a>
+
+        <a href="#exam-guide" class="bg-rose-50 hover:bg-rose-100 text-rose-900 border border-rose-300 inline-flex items-center gap-2 px-5 py-3 rounded-lg text-sm font-extrabold shadow-sm transition">
+          <span>📝</span>
+          <span>خريطة الامتحان والمقالي</span>
         </a>
 
         <a href="lecture-01.html" class="text-sm font-bold text-[#7d715e] border-b border-[#bbaa8c] pb-0.5 hover:text-teal-700 transition">
@@ -169,16 +177,54 @@
 
   </main>
 
-  <!-- Lectures Section (The 3 Modules) -->
+  <!-- Exam & Essay Blueprint Section -->
+  <section id="exam-guide" class="max-w-[1280px] w-full mx-auto px-6 lg:px-16 pt-4 pb-8 scroll-mt-28">
+    <div class="bg-gradient-to-br from-amber-50 via-white to-rose-50 border-2 border-rose-300 rounded-3xl p-6 sm:p-8 shadow-sm space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 border-b border-rose-200 pb-4">
+        <div class="flex items-center gap-3">
+          <span class="w-11 h-11 rounded-2xl bg-rose-600 text-white flex items-center justify-center text-xl shadow">📝</span>
+          <div>
+            <span class="text-xs font-bold text-rose-800 uppercase tracking-wider block" dir="ltr">FINAL EXAM BLUEPRINT</span>
+            <h2 class="text-xl sm:text-2xl font-black text-slate-900">خريطة الامتحان النهائي والتركيز المقالي</h2>
+          </div>
+        </div>
+        <span class="text-xs font-extrabold bg-rose-100 text-rose-950 border border-rose-300 px-3 py-1.5 rounded-full">
+          توجيهات دكتور المادة للامتحان
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm">
+        <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-1.5">
+          <span class="inline-block bg-teal-100 text-teal-900 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">السؤال الأول (اختياري)</span>
+          <h3 class="font-black text-slate-900">٢٠ سؤال اختيار من متعدد</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">يغطي مختلف موضوعات المقرر الدراسي (يشمل المحاضرات من ١ إلى ٧).</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-1.5">
+          <span class="inline-block bg-amber-100 text-amber-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">السؤال الثاني (مقالي إجباري)</span>
+          <h3 class="font-black text-slate-900">الموضوع البحثي</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">سؤال مقالي إجباري: كتابة مقال مختصر <strong>١٠ سطور كحد أدنى</strong> عن الموضوع البحثي المكلف به الطالب.</p>
+        </div>
+
+        <div class="bg-rose-50/80 rounded-2xl p-4 border-2 border-rose-300 shadow-sm space-y-1.5">
+          <span class="inline-block bg-rose-600 text-white font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">السؤال الثالث (مقالي — تركيز هام)</span>
+          <h3 class="font-black text-rose-950">آخر محاضرتين + سؤال عام</h3>
+          <p class="text-rose-950 text-xs leading-relaxed">التركيز جيداً على آخر محاضرتين: <strong><a href="lecture-06.html" class="underline font-black">عصر الانتقال (المحاضرة ٦)</a></strong> و<strong><a href="lecture-07.html" class="underline font-black">الدولة الوسطى (المحاضرة ٧)</a></strong>، مع سؤال من محتوى المنهج بشكل عام.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lectures Section -->
   <section id="lectures" class="max-w-[1280px] w-full mx-auto px-6 lg:px-16 py-12 border-t border-[#b7a67e40]">
     
-    <div class="flex items-center justify-between mb-8">
+    <div class="flex items-center justify-between mb-8 flex-wrap gap-3">
       <div>
         <span class="text-xs font-bold text-[#9b7949] tracking-wider uppercase block">المحاضرات الدراسية المعتمدة</span>
         <h2 class="text-2xl font-black text-slate-800">منهج مادة تاريخ وحضارة مصر القديمة</h2>
       </div>
       <span class="text-xs font-bold bg-white border border-[#b7a67e40] text-teal-800 px-3 py-1.5 rounded-full">
-        ٦ محاضرات مكتملة في ملفات مستقلة
+        ٧ محاضرات مكتملة في ملفات مستقلة
       </span>
     </div>
 
@@ -314,19 +360,20 @@
         </div>
       </a>
 
-      <!-- Lecture 6 -->
-      <a href="lecture-06.html" class="bg-white rounded-2xl p-6 border border-[#b7a67e40] shadow-sm card-hover flex flex-col justify-between group">
+      <!-- Lecture 6 (Exam Focus) -->
+      <a href="lecture-06.html" class="bg-white rounded-2xl p-6 border-2 border-rose-300 shadow-sm card-hover flex flex-col justify-between group">
         <div>
-          <div class="flex items-center justify-between mb-4">
-            <span class="w-10 h-10 rounded-xl bg-teal-100 text-teal-800 flex items-center justify-center font-bold text-lg">
+          <div class="flex items-center justify-between mb-4 gap-2">
+            <span class="w-10 h-10 rounded-xl bg-rose-100 text-rose-900 flex items-center justify-center font-bold text-lg">
               ٦
             </span>
-            <span class="text-[11px] font-bold bg-teal-50 text-teal-800 border border-teal-200 px-2 py-0.5 rounded-full">
-              المبحث الرابع
+            <span class="text-[11px] font-extrabold bg-rose-100 text-rose-950 border border-rose-300 px-2.5 py-0.5 rounded-full flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-rose-600 animate-pulse"></span>
+              <span>📝 تركيز المقالي (س٣)</span>
             </span>
           </div>
 
-          <h3 class="text-lg font-black text-slate-900 group-hover:text-teal-600 transition mb-2">
+          <h3 class="text-lg font-black text-slate-900 group-hover:text-rose-700 transition mb-2">
             عصر الانتقال الأول والثورة الاجتماعية الأولى
           </h3>
           <p class="text-xs text-[#65726b] leading-relaxed mb-4">
@@ -334,8 +381,35 @@
           </p>
         </div>
 
-        <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-teal-700">
-          <span>دخول المحاضرة السادسة</span>
+        <div class="pt-4 border-t border-rose-100 flex items-center justify-between text-xs font-bold text-rose-700">
+          <span>دخول المحاضرة السادسة (مقرر الامتحان)</span>
+          <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
+        </div>
+      </a>
+
+      <!-- Lecture 7 (Exam Focus) -->
+      <a href="lecture-07.html" class="bg-white rounded-2xl p-6 border-2 border-rose-300 shadow-sm card-hover flex flex-col justify-between group">
+        <div>
+          <div class="flex items-center justify-between mb-4 gap-2">
+            <span class="w-10 h-10 rounded-xl bg-rose-100 text-rose-900 flex items-center justify-center font-bold text-lg">
+              ٧
+            </span>
+            <span class="text-[11px] font-extrabold bg-rose-100 text-rose-950 border border-rose-300 px-2.5 py-0.5 rounded-full flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-rose-600 animate-pulse"></span>
+              <span>📝 تركيز المقالي (س٣)</span>
+            </span>
+          </div>
+
+          <h3 class="text-lg font-black text-slate-900 group-hover:text-rose-700 transition mb-2">
+            الدولة الوسطى: الأسرتان الحادية عشرة والثانية عشرة
+          </h3>
+          <p class="text-xs text-[#65726b] leading-relaxed mb-4">
+            الأنانفة ومنتوحتب الثاني وإعادة التوحيد، أمنمحات الأول وإثت تاوي، سنوسرت الأول والمقصورة البيضاء، سنوسرت الثالث وقناة سيزوستريس، وأمنمحات الثالث بالفيوم وسوبك نفرو.
+          </p>
+        </div>
+
+        <div class="pt-4 border-t border-rose-100 flex items-center justify-between text-xs font-bold text-rose-700">
+          <span>دخول المحاضرة السابعة (مقرر الامتحان)</span>
           <span class="group-hover:translate-x-[-3px] transition-transform">←</span>
         </div>
       </a>

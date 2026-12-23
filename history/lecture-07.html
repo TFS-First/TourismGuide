@@ -1,0 +1,794 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>المحاضرة السابعة: الدولة الوسطى — الأسرتان الحادية عشرة والثانية عشرة | سياحة 2026</title>
+  <meta name="description" content="المحاضرة السابعة الأكاديمية: عصر الدولة الوسطى (الأسرتان الحادية عشرة والثانية عشرة)، الأنانفة ومنتوحتب الثاني وإعادة التوحيد، أمنمحات الأول وإثت تاوي، سنوسرت الثالث وقناة سيزوستريس، وأمنمحات الثالث وسوبك نفرو." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Noto+Sans+Egyptian+Hieroglyphs&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            nile: {
+              50: '#f0f9f9',
+              100: '#d7efef',
+              600: '#1e757c',
+              700: '#185f65',
+              800: '#144c51',
+              900: '#0e3437',
+            },
+            papyrus: {
+              50: '#fdfbf7',
+              100: '#faf5ea',
+              200: '#f4ebd4',
+              300: '#ebd9b4',
+              400: '#d8bd85',
+              500: '#c5a360',
+              800: '#644e27',
+              900: '#413217',
+            },
+          },
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+            hieroglyph: ['"Noto Sans Egyptian Hieroglyphs"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      font-family: 'Cairo', sans-serif;
+      overflow-x: hidden;
+      max-width: 100vw;
+      background-color: #faf5eb;
+      color: #243532;
+    }
+    h1, h2, h3, h4, h5, h6, .hero-title, .hero-title * { line-height: 1.75 !important; }
+    p, .leading-relaxed { line-height: 2.0 !important; }
+    .hieroglyph-font { font-family: '"Noto Sans Egyptian Hieroglyphs"', sans-serif; }
+    .teal-gradient { background: linear-gradient(135deg, #185f65 0%, #237e86 100%); }
+    .amber-gradient { background: linear-gradient(135deg, #996515 0%, #d4a343 100%); }
+    .card-hover { transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 30px -10px rgba(24, 95, 101, 0.15);
+    }
+    .vocab-card { transition: all 0.2s ease; }
+    .vocab-card:hover {
+      background-color: #ffffff;
+      border-color: #d97706;
+      box-shadow: 0 6px 16px -4px rgba(217, 119, 6, 0.15);
+    }
+    .story-box {
+      border-right: 4px solid #b8862d;
+      background: linear-gradient(to left, #fffdfa, #f8f3e8);
+    }
+  </style>
+  <link rel="stylesheet" href="../assets/course-ui.css">
+</head>
+<body class="selection:bg-nile-100 selection:text-nile-900 min-h-screen flex flex-col">
+
+  <!-- Top Navigation -->
+  <header class="course-header sticky top-0 z-50 bg-[#faf5ea]/90 backdrop-blur-md border-b border-[#ad8b5025] transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-4">
+      <a href="index.html" class="flex items-center gap-2.5 sm:gap-3 text-right group flex-shrink-0">
+        <span class="text-2xl sm:text-3xl leading-none group-hover:scale-105 transition-transform">🏛️</span>
+        <div>
+          <b class="text-sm sm:text-base font-bold block text-slate-800 leading-tight">تاريخ وحضارة مصر القديمة</b>
+          <small class="text-[9px] sm:text-[10px] tracking-[2px] uppercase block mt-0.5 font-semibold text-[#9b7949]" dir="ltr">ANCIENT EGYPTIAN CIVILIZATION</small>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-4 text-xs font-bold text-[#65726b]">
+        <a href="index.html" class="hover:text-teal-700 transition">فهرس المحاضرات</a>
+        <a href="index.html#exam-guide" class="text-rose-700 hover:text-rose-900 transition">📝 خريطة الامتحان</a>
+        <a href="#dynasty-11" class="hover:text-teal-700 transition">الأسرة ١١</a>
+        <a href="#dynasty-12" class="hover:text-teal-700 transition">الأسرة ١٢</a>
+        <a href="#vocabulary" class="hover:text-teal-700 transition">📖 القاموس</a>
+        <a href="#quiz" class="hover:text-teal-700 transition">🎯 الاختبار</a>
+      </nav>
+
+      <div class="flex items-center gap-2 flex-shrink-0">
+        <a href="index.html" class="hidden sm:inline-flex items-center gap-1.5 border border-[#b89a674f] px-3 py-1.5 rounded-full text-xs font-bold text-slate-700 bg-white/70 hover:bg-white hover:text-teal-700 shadow-sm transition">
+          <span>📜</span>
+          <span>فهرس المادة</span>
+        </a>
+        <a href="../portal.html" class="inline-flex items-center gap-1.5 border border-[#b89a674f] px-3.5 py-1.5 rounded-full text-xs font-bold text-[#6d593a] bg-white/70 hover:bg-white hover:text-teal-700 shadow-sm transition">
+          <span>🏛️</span>
+          <span class="hidden sm:inline">دليل السياحة</span>
+          <span>←</span>
+        </a>
+      </div>
+    </div>
+
+    <details class="course-mobile-nav">
+      <summary>تنقل بين المواد والمحاضرات</summary>
+      <nav class="course-mobile-nav-links" aria-label="تنقل المواد">
+        <a href="../portal.html">بوابة المواد</a>
+        <a href="../ancient-egyptian-language/index.html">اللغة المصرية القديمة</a>
+        <a href="index.html">فهرس المادة</a>
+        <a href="index.html#exam-guide">📝 خريطة الامتحان</a>
+        <a href="../graeco-roman/index.html">اليوناني والروماني</a>
+        <a href="../islamic-history/index.html">التاريخ الإسلامي</a>
+        <a href="../modern-history/index.html">مصر الحديثة</a>
+      </nav>
+    </details>
+  </header>
+
+  <!-- Hero Banner -->
+  <section class="relative overflow-hidden py-14 sm:py-20 border-b border-papyrus-300 bg-gradient-to-b from-papyrus-100 via-papyrus-50 to-papyrus-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="max-w-4xl">
+        <div class="flex flex-wrap items-center gap-2 mb-6">
+          <span class="inline-flex items-center gap-2 bg-amber-100 border border-amber-300/80 text-amber-900 px-3.5 py-1.5 rounded-full text-xs font-bold">
+            <span>👑</span>
+            <span>المحاضرة السابعة • ص ٨٢ – ٩٦</span>
+          </span>
+          <span class="inline-flex items-center gap-1.5 bg-rose-100 border border-rose-300 text-rose-900 px-3.5 py-1.5 rounded-full text-xs font-extrabold">
+            <span class="w-2 h-2 rounded-full bg-rose-600 animate-pulse"></span>
+            <span>تركيز الامتحان — السؤال الثالث المقالي: الدولة الوسطى</span>
+          </span>
+        </div>
+
+        <h1 class="hero-title text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-normal mb-6">
+          <span class="block mb-2 sm:mb-3">عصر الدولة الوسطى: إعادة التوحيد والنهضة الكبرى</span>
+          <span class="block text-transparent bg-clip-text bg-gradient-to-l from-nile-700 via-nile-600 to-amber-700 pb-1">
+            الأسرة الحادية عشرة والأسرة الثانية عشرة
+          </span>
+        </h1>
+
+        <p class="text-base sm:text-lg text-slate-700 leading-relaxed mb-8">
+          يمثل عصر الدولة الوسطى بداية عودة اتحاد الدولة المصرية بعد انهيارها وتفككها منذ أواخر عصر الأسرة السادسة وحتى نهاية الأسرة العاشرة. استكشف كيف نجح البيت الطيبي في القضاء على البيت الإهناسي وإعادة التوحيد على يد منتوحتب الثاني، ثم عصر الازدهار والمركزية والنهضة العمرانية والاقتصادية في عهد ملوك الأسرة الثانية عشرة، وصولاً إلى الملكة سوبك نفرو وبداية عصر الانتقال الثاني.
+        </p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
+          <a href="#dynasty-11" class="bg-white/80 backdrop-blur-sm p-3.5 rounded-xl border border-papyrus-300 card-hover block">
+            <span class="text-xl block mb-1">🦅</span>
+            <span class="text-xs text-slate-500 font-semibold block">الأسرة الحادية عشرة</span>
+            <span class="text-sm font-bold text-nile-800">الأنانفة ومنتوحتب الثاني</span>
+          </a>
+          <a href="#amenemhat-1" class="bg-white/80 backdrop-blur-sm p-3.5 rounded-xl border border-papyrus-300 card-hover block">
+            <span class="text-xl block mb-1">🏛️</span>
+            <span class="text-xs text-slate-500 font-semibold block">الأسرة الثانية عشرة</span>
+            <span class="text-sm font-bold text-nile-800">أمنمحات الأول وإثت تاوي</span>
+          </a>
+          <a href="#senusret-3" class="bg-white/80 backdrop-blur-sm p-3.5 rounded-xl border border-papyrus-300 card-hover block">
+            <span class="text-xl block mb-1">⚓</span>
+            <span class="text-xs text-slate-500 font-semibold block">ذروة القوة والري</span>
+            <span class="text-sm font-bold text-nile-800">سنوسرت ٣ وأمنمحات ٣</span>
+          </a>
+          <a href="#quiz" class="bg-rose-50/90 backdrop-blur-sm p-3.5 rounded-xl border-2 border-rose-300 card-hover block shadow-sm">
+            <span class="text-xl block mb-1">📝</span>
+            <span class="text-xs text-rose-800 font-semibold block">مراجعة الامتحان</span>
+            <span class="text-sm font-bold text-rose-950">اختبار + نموذج مقالي</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 space-y-16 w-full">
+
+    <!-- ==================== قاموس ومصطلحات الدرس (مطوي افتراضياً) ==================== -->
+    <section id="vocabulary" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح قاموس ومصطلحات الدرس</summary>
+        <div class="course-fold-body">
+          <div class="space-y-5">
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              💡 <strong>تنبيه للمرشد السياحي:</strong> مصطلحات عصر الدولة الوسطى والأسرتين الحادية عشرة والثانية عشرة بالإنجليزية والعربية لربط المادة العلمية بالإرشاد السياحي:
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Middle Kingdom</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">الدولة الوسطى</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">يشمل الأسرتين الحادية عشرة والثانية عشرة بعد إعادة التوحيد.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Double Crown (Pschent)</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">التاج المزدوج</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">تاج مصر العليا والسفلى الذي ارتداه الملك إنتف الأول إعلاناً لطموح البيت الطيبي.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Itjtawy (Lisht)</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">إثت تاوي (اللشت)</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">«القابضة على الأرضين»؛ العاصمة الاستراتيجية الجديدة التي أسسها أمنمحات الأول.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Co-regency</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">الحكم المشترك</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">نظام وضعه ملوك الأسرة ١٢ بإشراك ولي العهد في الحكم لضمان سلمية انتقال السلطة.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Prophecy of Neferti</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">نبوءة نفرتي</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">نص أدبي سياسي كُتب بإيعاز من أمنمحات الأول لتثبيت شرعيته باسم المخلّص «أميني».</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">White Chapel (Karnak)</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">المقصورة البيضاء</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">بناء رائع النقوش شيّده سنوسرت الأول بالكرنك لاستراحة مركب المعبود آمون.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Story of Sinuhe</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">قصة سنوحي</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">من أعظم كلاسيكيات الأدب المصري؛ أشارت لاغتيال أمنمحات الأول وعودة سنوحي في عهد سنوسرت الأول.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Canal of the Pharaohs (Sesostris)</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">قناة سيزوستريس</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">ربطت النيل بالبحر الأحمر في عهد سنوسرت الثالث، فكانت أقدم طريق مائي يربط البحرين.</p>
+              </div>
+
+              <div class="vocab-card p-4 rounded-2xl border border-papyrus-300 bg-white shadow-sm">
+                <div class="flex items-center justify-between mb-1">
+                  <span class="font-bold text-nile-800 text-sm" dir="ltr">Lake Moeris &amp; El-Lahun Dam</span>
+                  <span class="text-[10px] bg-teal-100 text-teal-800 px-2 py-0.5 rounded-full font-bold">سد اللاهون وبحيرة موريس</span>
+                </div>
+                <p class="text-xs text-slate-700 leading-relaxed">مشروع الري العملاق لأمنمحات الثالث لتخزين مياه الفيضان واستصلاح آلاف الأفدنة بالفيوم.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ==================== للاستزادة بالإنجليزية (مطوي افتراضياً) ==================== -->
+    <section id="guide-briefing" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">للاستزادة: شرح المرشد السياحي بالإنجليزية</summary>
+        <div class="course-fold-body" dir="ltr" style="text-align: left">
+          <div class="space-y-4 text-sm text-slate-700 leading-relaxed">
+            <h3 class="text-lg font-black text-nile-800">Tour Guide Briefing: The Middle Kingdom (Dynasties 11 &amp; 12)</h3>
+            <p>
+              The <strong>Middle Kingdom</strong> marks the reunification of Egypt after the collapse and fragmentation of the First Intermediate Period (late 6th through 10th Dynasties). Reunification was achieved by <strong>Mentuhotep II</strong> of the Theban House, who defeated the Herakleopolitan rulers in the north.
+            </p>
+            <p>
+              <strong>The 11th Dynasty (The Intefs &amp; Reunification):</strong> Before Mentuhotep II, three kings named <em>Intef</em> gradually expanded Theban power and elevated the local god <strong>Amun</strong>. Mentuhotep I (the father) was a symbolic founder honored posthumously, while <strong>Intef I</strong> assumed royal titles and the Double Crown. <strong>Intef II</strong> is known for his famous stela in the Egyptian Museum showing him with five dogs and for building a temple to Montu. <strong>Mentuhotep II (Nebhepetra)</strong> reunited the Two Lands, curtailed the power of regional nomarchs, and built his innovative funerary complex at <strong>Deir el-Bahari</strong>—later inspiring Queen Hatshepsut's architects.
+            </p>
+            <p>
+              <strong>The 12th Dynasty (Golden Age of Stability &amp; Development):</strong> Following civil strife at the end of the 11th Dynasty, <strong>Amenemhat I</strong> (probably the vizier who led Mentuhotep IV's expedition of 10,000 soldiers to Wadi Hammamat) founded the 12th Dynasty. To secure legitimacy, he used political propaganda such as the <em>Prophecy of Neferti</em> and adopted the title <em>Wehem-Mesut</em> ("Repeater of Births"). He moved the capital from Thebes to a strategic central site at <strong>El-Lisht (Itjtawy)</strong>, "Seizer of the Two Lands," and introduced <strong>co-regency</strong> with his son <strong>Senusret I</strong>, builder of the White Chapel at Karnak and protagonist-era backdrop of the <em>Story of Sinuhe</em>.
+            </p>
+            <p>
+              <strong>Peak Power &amp; Faiyum Development:</strong> <strong>Amenemhat II</strong> built the White Pyramid at Dahshur (era of the <em>Tale of the Shipwrecked Sailor</em>). <strong>Senusret II</strong> built the mudbrick pyramid at El-Lahun (excavated by Flinders Petrie). <strong>Senusret III</strong> abolished hereditary nomarchs, built twin fortresses at <strong>Semna and Kumma</strong> in Nubia, and dug the <strong>Canal of Sesostris</strong> linking the Nile to the Red Sea. <strong>Amenemhat III</strong> became the true architect of Faiyum's prosperity via the <strong>El-Lahun Dam</strong> regulating water into Lake Moeris, the temple of <strong>Medinet Madi</strong>, and his pyramid at <strong>Hawara</strong>. After <strong>Amenemhat IV</strong>, <strong>Queen Sobekneferu</strong> became the first woman to rule Egypt officially with full royal titles; her death without an heir ended the 12th Dynasty and ushered in the Second Intermediate Period.
+            </p>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ==================== المحور الأول: تمهيد والأسرة الحادية عشرة ==================== -->
+    <section id="dynasty-11" class="scroll-mt-36 space-y-8">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-xl teal-gradient text-white flex items-center justify-center font-bold text-2xl shadow-md">١</div>
+        <div>
+          <span class="text-xs font-bold text-nile-700 tracking-wider uppercase block">المحور الأول • ص ٨٢ – ٨٦</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900">مفهوم الدولة الوسطى والأسرة الحادية عشرة (عصر الأنانفة وإعادة التوحيد)</h2>
+        </div>
+      </div>
+
+      <!-- Intro Box -->
+      <div class="story-box rounded-2xl p-6 shadow-sm space-y-3">
+        <h3 class="text-lg font-black text-slate-900">بداية عودة اتحاد الدولة المصرية</h3>
+        <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+          يمثل عصر <strong>الدولة الوسطى</strong> بداية عودة اتحاد الدولة المصرية بعد انهيارها وتفككها منذ أواخر عصر الأسرة السادسة وحتى نهاية الأسرة العاشرة. وقد تحقق هذا التوحيد مجدداً على يد <strong>«منتوحتب الثاني»</strong> (حاكم البيت الطيبي)، بعدما نجح في القضاء على البيت الإهناسي الحاكم في الشمال. ويشمل عصر الدولة الوسطى <strong>الأسرتين الحادية عشرة والثانية عشرة</strong>.
+        </p>
+      </div>
+
+      <!-- Intefs Period & Symbolic Founder -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-black text-nile-800">فترة الأنانفة وصعود طيبة</h3>
+            <span class="text-xs font-bold bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full">قبل التوحيد</span>
+          </div>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            قبل نجاح منتوحتب الثاني، سبقه إلى الحكم عدة ملوك يُشير البعض إلى أنهم المؤسسون الفعليون للأسرة الحادية عشرة، وقد حملوا جميعاً اسم <strong>«إنتف»</strong>، ولذلك يُطلق على فترتهم اسم <strong>«فترة الأنانفة»</strong>.
+          </p>
+          <ul class="space-y-2 text-sm text-slate-700 list-disc pr-5">
+            <li><strong>السياسة والتوسع:</strong> بدأ الأنانفة سياستهم بمهادنة ملوك إهناسيا حتى أحسوا بالبأس والقوة في أنفسهم، وحينذاك ابتغوا الزعامة وعملوا لها، ويبدو أنه تعاقب منهم ثلاثة ملوك.</li>
+            <li><strong>صعود طيبة وعبادة آمون:</strong> اتخذ الأنانفة من مدينة <strong>طيبة (الأقصر)</strong> مقر حكم وعاصمة لهم بعد أن كانت مجرد مدينة عادية في إقليم واست، كما بدأوا في رفع شأن المعبود <strong>«آمون»</strong> رب طيبة، وشأن معبده البسيط القديم.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="text-lg font-black text-nile-800">الأمير منتوحتب الأول (الأب)</h3>
+            <span class="text-xs font-bold bg-teal-100 text-teal-900 px-2.5 py-1 rounded-full">المؤسس الرمزي</span>
+          </div>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            يُعد الأمير <strong>«منتوحتب الأول» (الأب)</strong> الجد الأكبر والمؤسس الرمزي للأسرة الحادية عشرة؛ إذ لم يكن ملكاً فعلياً في حياته، بل كان مجرد حاكم لإقليم طيبة.
+          </p>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            غير أن أبناءه وأحفاده الملوك أضفوا عليه الألقاب الملكية بعد وفاته، وأدرجوا اسمه على رأس قوائمهم تكريماً له باعتباره مؤسس البيت الطيبي، وخلفه ابنه الملك <strong>إنتف الأول</strong>.
+          </p>
+        </div>
+      </div>
+
+      <!-- Kings 1-3 of Dynasty 11 -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full">١ — الملك إنتف الأول</span>
+          <h4 class="text-lg font-black text-slate-900">المؤسس الفعلي والتاج المزدوج</h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            يُعد الملك «إنتف الأول» المؤسس الفعلي للأسرة الحادية عشرة، إذ رأى في نفسه القوة التي تؤهله للاستقلال بحكم مصر كلها بعد أن كان حاكماً لإقليم طيبة. وعلى الرغم من أنه لم ينجح في توحيد البلاد شمالاً وجنوباً، إلا أنه تجرأ واتخذ الألقاب الملكية وارتدى <strong>«تاج مصر العليا والسفلى» (التاج المزدوج)</strong>، في إعلان صريح لطموح البيت الطيبي في حكم مصر كلها.
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full">٢ — الملك إنتف الثاني</span>
+          <h4 class="text-lg font-black text-slate-900">التوسع بالصعيد ولوحة الكلاب</h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            تولى العرش بعد وفاة أبيه وهو شاب؛ اقتصرت سلطته في بداية الأمر على طيبة و<strong>أربعة أقاليم</strong> من مصر العليا، ثم أضاف <strong>ستة أقاليم أخرى</strong> في الصعيد وتطلع لبسط نفوذه على بقية مصر العليا. تُنسب إليه <strong>اللوحة الشهيرة بالمتحف المصري بالتحرير</strong> التي تمثله واقفاً وبجواره <strong>خمسة من الكلاب</strong>، كما أنشأ معبداً للمعبود <strong>«مونتو»</strong> (معبود الحرب المحلي بطيبة).
+          </p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-amber-100 text-amber-900 px-2.5 py-1 rounded-full">٣ — الملك إنتف الثالث</span>
+          <h4 class="text-lg font-black text-slate-900">فترة حكم قصيرة</h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            تولى العرش بعد وفاة إنتف الثاني، وحمل العديد من الألقاب الملكية مثل: <strong>«ملك مصر العليا والسفلى»</strong> و<strong>«ابن رع»</strong>. ولم تسمح له فترة حكمه القصيرة بالقيام بالكثير من الأعمال، ودُفن في جبانة طيبة.
+          </p>
+        </div>
+      </div>
+
+      <!-- King 4: Mentuhotep II -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-nile-600/30 shadow-sm space-y-6">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-papyrus-200 pb-4">
+          <div>
+            <span class="text-xs font-black bg-nile-100 text-nile-900 px-3 py-1 rounded-full">٤ — الملك منتوحتب الثاني (نب حبت رع)</span>
+            <h3 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">مُعيد توحيد القطرين ومبتكر معبد الدير البحري</h3>
+          </div>
+          <span class="text-xs font-bold bg-papyrus-100 text-papyrus-900 border border-papyrus-300 px-3 py-1.5 rounded-full">
+            ورد في بردية تورين كملك رابع في الأسرة ١١
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="bg-papyrus-50 rounded-2xl p-5 border border-papyrus-200 space-y-2.5">
+            <h4 class="font-black text-nile-800 text-base">١. السياسة الداخلية وإعادة المركزية</h4>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+              <li><strong>تقليص نفوذ الأقاليم:</strong> تركيز سلطان الحكم في عاصمته والحد من سلطات حكام الأقاليم كلما تيسر ذلك.</li>
+              <li><strong>اختفاء ألقاب اللامركزية:</strong> اختفى لقب «حاكم الإقليم العظيم» وغيره من النعوت الضخمة التي اتخذها حكام الأقاليم خلال عصر اللامركزية الأول.</li>
+              <li><strong>تبعية المقابر للعاصمة:</strong> ندرت إقامة مقابر الأمراء وحكام الأقاليم في أقاليمهم، ونحتوا أغلبها حول مقابر الملوك في غرب طيبة تأكيداً لتبعيتهم للملك والتفافهم حوله.</li>
+            </ul>
+          </div>
+
+          <div class="bg-papyrus-50 rounded-2xl p-5 border border-papyrus-200 space-y-2.5">
+            <h4 class="font-black text-nile-800 text-base">٢. الحروب وتوحيد البلاد</h4>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+              <li><strong>القضاء على إهناسيا:</strong> استطاع توحيد قطري البلاد بعد انتصاره الحاسم على البيت الإهناسي.</li>
+              <li><strong>دليل شراسة الصراع:</strong> كشفت حفائر الأثري <strong>«هيربرت وينلوك»</strong> عن مقبرة تضم ما يقرب من <strong>ستين جثة لجنود</strong> دُفنوا بالقرب من العاصمة، مما يشير بوضوح إلى شراسة الصراع العسكري مع إهناسيا.</li>
+              <li><strong>تأمين الحدود:</strong> خاض حروباً مع البدو في الشرق والغرب، وسيّر حملات عسكرية نحو النوبة ووادي حلفا.</li>
+            </ul>
+          </div>
+
+          <div class="bg-papyrus-50 rounded-2xl p-5 border border-papyrus-200 space-y-2.5">
+            <h4 class="font-black text-nile-800 text-base">٣. النشاط والابتكار المعماري</h4>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+              <li>شيّد معبداً للمعبودة <strong>«ساتت»</strong> في جزيرة إلفنتين بأسوان، وعُثر له على آثار في الكاب والطود.</li>
+              <li><strong>الابتكار المعماري:</strong> لم يشيد معبده الجنائزي على طراز معابد من سبقوه، بل اختار مكاناً حصيناً بـ <strong>«الدير البحري»</strong> في الضفة الغربية للأقصر لتشييد معبده (إلى الجنوب من معبد الملكة حتشبسوت، وهو المعبد الذي تأثر مهندسوه لاحقاً بتصميم معبد منتوحتب).</li>
+              <li>يُحفظ له تمثال شهير بالمتحف المصري بالتحرير.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-sm text-amber-950">
+          <strong>٥- الملك منتوحتب الثالث، و٦- الملك منتوحتب الرابع:</strong> آخر ملوك الأسرة الحادية عشرة؛ وقد تعرضت الأسرة في أواخر عهدها لنهاية فجائية ومضطربة تتفق الشذرات القليلة على أنها شهدت اندلاع <strong>حرب أهلية</strong>.
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== المحور الثاني: الأسرة الثانية عشرة ==================== -->
+    <section id="dynasty-12" class="scroll-mt-36 space-y-10">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 rounded-xl amber-gradient text-white flex items-center justify-center font-bold text-2xl shadow-md">٢</div>
+        <div>
+          <span class="text-xs font-bold text-amber-800 tracking-wider uppercase block">المحور الثاني • ص ٨٦ – ٩٦</span>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900">الأسرة الثانية عشرة: العصر الذهبي للدولة الوسطى</h2>
+        </div>
+      </div>
+
+      <!-- 1. Amenemhat I -->
+      <div id="amenemhat-1" class="bg-white rounded-3xl p-6 sm:p-8 border border-papyrus-300 shadow-sm space-y-6 scroll-mt-36">
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-papyrus-200 pb-4">
+          <div>
+            <span class="text-xs font-black bg-teal-100 text-teal-900 px-3 py-1 rounded-full">١ — الملك أمنمحات الأول</span>
+            <h3 class="text-xl sm:text-2xl font-black text-slate-900 mt-2">مؤسس الأسرة الثانية عشرة وباني «إثت تاوي»</h3>
+          </div>
+          <span class="text-xs font-bold text-slate-600">وضع أسس النهضة والاستقرار بعد فوضى أواخر الأسرة ١١</span>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+          <div class="bg-papyrus-50 rounded-2xl p-5 border border-papyrus-200 space-y-3">
+            <h4 class="font-black text-slate-900">الوصول إلى العرش والجدل حول الشرعية</h4>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              يُرجّح المؤرخون أن أمنمحات هو نفسه الوزير الذي قاد بعثة الملك <strong>«منتوحتب الرابع»</strong> إلى محاجر <strong>«وادي الحمامات»</strong> على رأس <strong>عشرة آلاف جندي</strong>. وقد انقسم الباحثون حول كيفية وصوله للسلطة:
+            </p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+              <li><strong>فرضية الانقلاب:</strong> يرى بعض الباحثين المحدثين أنه استغل العشرة آلاف جندي في الإطاحة بملكه أو قتله والاستيلاء على العرش، مستندين إلى الدعاية السياسية التي لجأ إليها لاحقاً.</li>
+              <li><strong>فرضية الانتقال السلمي:</strong> ينفي فريق آخر هذه التهمة لعدم وجود دليل أثري قاطع؛ فلو أراد الثورة على ملكه لما مجّده أمام نفس الجنود في نصوص وادي الحمامات حتى كاد يرفعه لمصاف الآلهة، كما أن خلفاءه من الأسرة ١٢ جروا على سُنّته في تمجيد ذكرى ملوك الأسرة ١١.</li>
+            </ul>
+          </div>
+
+          <div class="bg-papyrus-50 rounded-2xl p-5 border border-papyrus-200 space-y-3">
+            <h4 class="font-black text-slate-900">الدعاية السياسية لتثبيت الشرعية</h4>
+            <p class="text-sm text-slate-700 leading-relaxed">
+              لأن أمنمحات لم يكن من صلب الأسرة المالكة السابقة، لجأ إلى الدعاية السياسية الذكية عبر وسيلتين:
+            </p>
+            <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+              <li><strong>نبوءة «نفرتي» (أو نفر رحو):</strong> نص أدبي سياسي كُتب بإيعاز من أمنمحات الأول، تدور أحداثه افتراضياً في عصر الأسرة الرابعة، حيث يصوّر الحكيم «نفرتي» للملك «سنفرو» أياماً عصيبة يشيع فيها الفساد والفوضى، حتى ترسل العناية الإلهية مخلّصاً من أهل الجنوب يُدعى <strong>«أميني»</strong> (الاسم المختصر لأمنمحات) يولد لسيدة من إقليم <strong>«تاستي»</strong> (أحد أقاليم النوبة) فيصلح الحال.</li>
+              <li><strong>الأصل الجنوبي ولقب النهضة:</strong> اتخذ لقب <strong>«وحم مسوت»</strong> (مُعيد النهضة / مجدد الميلاد)، ويُزكّي أصله الجنوبي (من أم نوبية) ما ظهر في تماثيله وتماثيل أسرته من ملامح مميزة: غلظ الشفاه، وسعة الأنوف، وبروز الوجنات.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+          <div class="p-4 rounded-xl bg-white border border-papyrus-300 space-y-1.5">
+            <h5 class="font-black text-nile-800">توطيد الأمن</h5>
+            <p class="text-slate-700 leading-relaxed text-xs sm:text-sm">أخمد الحروب الأهلية، ووصف لابنه سنوسرت الأول في تعاليمه الشهيرة أنه بلغ إلفنتين جنوباً والدلتا شمالاً، وأخضع الأسود وقمع أبناء واوات (النوبة) والآسيويين.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-white border border-papyrus-300 space-y-1.5">
+            <h5 class="font-black text-nile-800">العاصمة الجديدة: اللشت (إثت تاوي)</h5>
+            <p class="text-slate-700 leading-relaxed text-xs sm:text-sm">نقل مقر حكمه من طيبة لموقع استراتيجي يتوسط مصر العليا والسفلى في <strong>«اللشت»</strong> (شمال الفيوم، ٥٦ كم جنوب القاهرة، ٢٢ كم شمال دهشور، ٢١ كم جنوب ميدوم) وسماها <strong>«إثت تاوي»</strong> (القابضة على الأرضين)، وبنى هرمه شمال غربها.</p>
+          </div>
+          <div class="p-4 rounded-xl bg-rose-50 border border-rose-200 space-y-1.5">
+            <h5 class="font-black text-rose-900">النهاية المأساوية</h5>
+            <p class="text-rose-950 leading-relaxed text-xs sm:text-sm">تعرّض للاغتيال في القصر الملكي إثر مؤامرة دُبّرت ضده، وهو الحدث الدرامي الذي أشارت إليه بوضوح <strong>«قصة سنوحي»</strong> الشهيرة. ويُحفظ تمثاله بالمتحف المصري الكبير حالياً.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2, 3, 4: Senusret I, Amenemhat II, Senusret II -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-teal-100 text-teal-900 px-2.5 py-1 rounded-full">٢ — الملك سنوسرت الأول</span>
+          <h4 class="text-lg font-black text-slate-900">الحكم المشترك والمقصورة البيضاء</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+            <li>تولى منفرداً بعد اغتيال والده، وكان قد اشترك معه في الحكم خلال السنوات العشر الأخيرة من عهده (<strong>نظام الحكم المشترك</strong> لضمان استقرار وسلمية انتقال السلطة).</li>
+            <li>جدد معبد «أتوم» وأنشأ معبداً لآمون بطيبة وبنى قصراً في <strong>«أون» (عين شمس)</strong>.</li>
+            <li>قاد حملات عسكرية جنوباً حتى وصل جنوده إلى <strong>الجندل الثاني</strong> في النوبة.</li>
+            <li><strong>أبرز آثاره:</strong> مسلّته الشهيرة في <strong>أبجيج بالفيوم</strong>، و<strong>المقصورة البيضاء في الكرنك</strong> (لاستراحة مركب آمون)، ومجموعة تماثيله بالمتحف المصري الكبير حالياً.</li>
+            <li>في عصره أُلفت <strong>«قصة سنوحي»</strong> (نحو ٢٠٠٠ ق.م) من أعظم كلاسيكيات الأدب المصري.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-teal-100 text-teal-900 px-2.5 py-1 rounded-full">٣ — الملك أمنمحات الثاني</span>
+          <h4 class="text-lg font-black text-slate-900">الهرم الأبيض والملاح الناجي</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+            <li>ابن الملك سنوسرت الأول من زوجته الملكية <strong>«نفرو»</strong>.</li>
+            <li>تبرع بسخاء للمعابد في منف، وقام بعدة حملات على <strong>فلسطين ضد الكنعانيين</strong>.</li>
+            <li>تصاعد في عهده <strong>نفوذ حكام الأقاليم</strong> مجدداً مثل حاكمي إقليمي <strong>«الأشمونين»</strong> و<strong>«بني حسن»</strong>.</li>
+            <li>تخلى عن اللشت وبنى <strong>«الهرم الأبيض»</strong> في دهشور قرب الهرم المنكسر لسنفرو (ربما لإثبات انتمائه الروحي لملوك الأسرة الرابعة العظام).</li>
+            <li>تعود لعصره قصة <strong>«الملاح الناجي»</strong> (المعروفة أيضاً بالملاح الغريق، والتسمية الأدق «الملاح الناجي» لأنه نجا بالفعل).</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-teal-100 text-teal-900 px-2.5 py-1 rounded-full">٤ — الملك سنوسرت الثاني</span>
+          <h4 class="text-lg font-black text-slate-900">هرم اللاهون بالفيوم</h4>
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-700 list-disc pr-4">
+            <li>تتركز أهم إنجازاته الأثرية والمعمارية في منطقة <strong>«اللاهون» بالفيوم</strong>.</li>
+            <li>اكتشف عالم الآثار <strong>«فلندرز بتري»</strong> هرم اللاهون وتمكن من العثور على مدخله وفتحه.</li>
+            <li>كشف فتح الهرم عن العديد من الغرف والأنفاق والسراديب؛ وتعرّض معبده للتدمير لاحقاً على يد رجال <strong>رمسيس الثاني</strong> الذين أخذوا كتله الحجرية لبناء معبده في إهناسيا.</li>
+            <li>بُني الهرم من <strong>الطوب اللبن</strong> ودُعّم بعدة صخور من الحجر الجيري، ثم غُطّي بطبقة خارجية من الحجر الجيري (ويظهر حالياً كبقايا من الطوب اللبن).</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 5 & 6: Senusret III & Amenemhat III -->
+      <div id="senusret-3" class="grid grid-cols-1 lg:grid-cols-2 gap-6 scroll-mt-36">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-nile-600/30 shadow-sm space-y-4">
+          <span class="inline-block text-xs font-black bg-nile-100 text-nile-900 px-3 py-1 rounded-full">٥ — الملك سنوسرت الثالث</span>
+          <h3 class="text-xl font-black text-slate-900">أحد أعظم ملوك الدولة الوسطى وأقواهم</h3>
+          <ul class="space-y-2.5 text-sm text-slate-700 list-disc pr-5">
+            <li><strong>القضاء على نفوذ حكام الأقاليم:</strong> ألغى منصب <strong>«حاكم الإقليم» الوراثي</strong> في خطوة حاسمة لكبح جماحهم بعد أن بلغ بهم الأمر حد التأريخ بسنوات حكمهم الخاصة بدلاً من سنوات حكم الملك.</li>
+            <li><strong>تأمين الحدود وقلاع النوبة:</strong> أنشأ سلسلة من القلاع الحصينة في الجنوب، أبرزها قلعتا <strong>«سمنة» و«قمنة»</strong>، وأدت دوراً مزدوجاً (عسكرياً وتجارياً) لحماية القوافل ومراقبة الحدود.</li>
+            <li><strong>حفر قناة سيزوستريس:</strong> ربطت بين نهر النيل والبحر الأحمر، مما جعلها أقدم طريق مائي يربط بين البحرين الأحمر والمتوسط، وأدى ذلك إلى ازدهار التجارة الخارجية مع <strong>بلاد بونت وجزر البحر المتوسط</strong>.</li>
+            <li>يُحفظ له تمثال شهير بالمتحف المصري بالتحرير.</li>
+          </ul>
+        </div>
+
+        <div class="bg-white rounded-3xl p-6 sm:p-8 border-2 border-amber-400/50 shadow-sm space-y-4">
+          <span class="inline-block text-xs font-black bg-amber-100 text-amber-900 px-3 py-1 rounded-full">٦ — الملك أمنمحات الثالث</span>
+          <h3 class="text-xl font-black text-slate-900">المهندس الحقيقي لنهضة إقليم الفيوم</h3>
+          <ul class="space-y-2.5 text-sm text-slate-700 list-disc pr-5">
+            <li>اشترك مع والده سنوسرت الثالث فترة طويلة في الحكم، واستثمر هيبة مصر العسكرية للتركيز على التنمية الاقتصادية والداخلية.</li>
+            <li><strong>التعدين والمحاجر:</strong> نشاط واضح في <strong>وادي الحمامات</strong> (أحجار الديوريت)، ومحاجر <strong>طرة</strong>، وتكثيف بعثات الفيروز والنحاس في سيناء (<strong>سرابيط الخادم</strong>).</li>
+            <li><strong>سد اللاهون وبحيرة موريس:</strong> سد مائي ضخم عند مدخل الفيوم لتنظيم تدفق مياه الفيضان إلى <strong>بحيرة «موريس» (قارون)</strong> لتخزينها واستخدامها في الجفاف، مما أسفر عن استصلاح آلاف الأفدنة الزراعية.</li>
+            <li><strong>معبد مدينة ماضي:</strong> في الفيوم، وكرّسه لعبادة الثالوث: <strong>سوبك، وحورس، والمعبودة رننوتت (معبودة الحصاد)</strong>.</li>
+            <li><strong>هرم هوارة:</strong> في قرية هوارة بالفيوم (فتحه <strong>فلندرز بتري</strong>)؛ بُني من الطوب اللبن وكُسي بالحجر الجيري مع غرف متراصة من حجر صعيد مصر.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 7 & 8: Amenemhat IV & Queen Sobekneferu -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <div class="bg-white rounded-2xl p-6 border border-papyrus-300 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-papyrus-200 text-papyrus-900 px-2.5 py-1 rounded-full">٧ — الملك أمنمحات الرابع</span>
+          <h4 class="text-lg font-black text-slate-900">استثمار السلام والاستقرار</h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            سابع ملوك الأسرة الثانية عشرة؛ اشترك في الحكم مع والده أمنمحات الثالث نحو <strong>٩ سنوات تقريباً</strong> قبل أن ينفرد بالعرش. أكمل بناء معبد <strong>«مدينة ماضي»</strong> في الفيوم، وأرسل البعثات التعدينية إلى سيناء ومناجم «سرابيط الخادم»، وامتاز عصره في مجمله بالسلام والهدوء استثماراً للاستقرار الذي أرساه والده وجده.
+          </p>
+        </div>
+
+        <div class="bg-rose-50/70 rounded-2xl p-6 border-2 border-rose-200 shadow-sm space-y-3">
+          <span class="inline-block text-xs font-black bg-rose-100 text-rose-900 px-2.5 py-1 rounded-full">٨ — الملكة سوبك نفرو</span>
+          <h4 class="text-lg font-black text-slate-900">أول امرأة تحكم مصر رسمياً بألقاب ملكية كاملة</h4>
+          <p class="text-sm text-slate-700 leading-relaxed">
+            آخر حكام الأسرة الثانية عشرة؛ ابنة الملك أمنمحات الثالث، وعلى الأرجح تزوجت من أخيها أمنمحات الرابع الذي توفي دون أن يترك أبناءً ذكوراً، فانتقلت إليها السلطة بعد وفاته. وأدى انقطاع النسل المباشر بعد وفاتها دون وريث شرعي إلى فراغ سياسي حاد وتراجع سريع في هيبة السلطة المركزية، لتدخل مصر في <strong>«عصر الانتقال الثاني»</strong> وسيطرة <strong>«الهكسوس»</strong> على شمال البلاد حتى انتفاضة أمراء طيبة وحرب التحرير الكبرى.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== المحور الثالث: تدريبات وأسئلة الدرس (مطوي افتراضياً) ==================== -->
+    <section id="quiz" class="scroll-mt-36">
+      <details class="course-fold">
+        <summary dir="rtl">افتح تدريبات وأسئلة الدرس</summary>
+        <div class="course-fold-body">
+          <div class="space-y-8">
+            <div class="flex items-center justify-between flex-wrap gap-3">
+              <div>
+                <span class="text-xs font-bold text-amber-700 tracking-wider uppercase block">التقييم الأكاديمي الشامل</span>
+                <h3 class="text-xl sm:text-2xl font-black text-slate-900">اختبر فهمك: بنك أسئلة المحاضرة السابعة + نموذج السؤال المقالي</h3>
+              </div>
+              <span id="quizScore" class="text-xs font-black bg-nile-100 text-nile-800 px-3.5 py-1.5 rounded-full border border-nile-300">
+                النتيجة: لم تبدأ بعد
+              </span>
+            </div>
+
+            <!-- Essay Exam Focus Box -->
+            <div class="bg-gradient-to-br from-rose-50 via-white to-amber-50 border-2 border-rose-200 rounded-2xl p-5 sm:p-6 space-y-3">
+              <div class="flex items-center gap-2">
+                <span class="text-lg">📝</span>
+                <h4 class="font-black text-rose-950 text-base">نموذج تدريبي للسؤال الثالث المقالي (الدولة الوسطى):</h4>
+              </div>
+              <p class="text-sm font-bold text-slate-800">
+                س: «تحقق لمصر في عصر الدولة الوسطى نهضة سياسية وعمرانية واقتصادية كبرى». وضّح جهود الملك <u>منتوحتب الثاني</u> في إعادة التوحيد، وإنجازات <u>أمنمحات الأول</u> و<u>سنوسرت الثالث</u> و<u>أمنمحات الثالث</u> في تثبيت الدولة وتنمية الموارد.
+              </p>
+              <details class="bg-white rounded-xl border border-rose-200 p-3.5 text-xs sm:text-sm text-slate-700">
+                <summary class="cursor-pointer font-bold text-rose-800">اضغط لعرض عناصر الإجابة المقالية النموذجية</summary>
+                <ol class="list-decimal pr-5 mt-3 space-y-1.5 leading-relaxed">
+                  <li><strong>منتوحتب الثاني (الأسرة ١١):</strong> القضاء على البيت الإهناسي وتوحيد القطرين، تقليص نفوذ حكام الأقاليم وإلغاء ألقاب اللامركزية ونقل مقابر الأمراء لغرب طيبة، تأمين الحدود، وابتكار تصميم معبده الجنائزي بالدير البحري.</li>
+                  <li><strong>أمنمحات الأول (مؤسس الأسرة ١٢):</strong> إعادة الاستقرار بعد الحرب الأهلية، استخدام الدعاية السياسية (نبوءة نفرتي ولقب وحم مسوت)، ونقل العاصمة إلى «اللشت / إثت تاوي» (القابضة على الأرضين).</li>
+                  <li><strong>سنوسرت الثالث:</strong> إلغاء منصب حاكم الإقليم الوراثي، تأمين الحدود الجنوبية بقلعتي سمنة وقمنة، وحفر قناة سيزوستريس لربط النيل بالبحر الأحمر وتنشيط التجارة.</li>
+                  <li><strong>أمنمحات الثالث:</strong> النهضة الاقتصادية بالفيوم (سد اللاهون وبحيرة موريس)، معبد مدينة ماضي، هرم هوارة، وتنشيط بعثات التعدين بسيناء (سرابيط الخادم) ووادي الحمامات وطرة.</li>
+                </ol>
+              </details>
+            </div>
+
+            <!-- Interactive MCQ Container -->
+            <div id="quizContainer" class="space-y-5"></div>
+
+            <div class="flex items-center justify-between pt-4 border-t border-papyrus-200 flex-wrap gap-3">
+              <button onclick="resetQuiz()" class="text-xs font-bold text-slate-600 hover:text-slate-900 bg-papyrus-100 px-4 py-2 rounded-lg transition">
+                🔄 إعادة تعيين الاختبار
+              </button>
+              <span class="text-xs font-bold text-amber-800">
+                ✨ ١٠ أسئلة اختيار من متعدد مطابقة لنص المحاضرة السابعة
+              </span>
+            </div>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <!-- Bottom Navigation Rail -->
+    <div class="flex items-center justify-between border-t border-papyrus-300 pt-8 flex-wrap gap-4">
+      <a href="lecture-06.html" class="flex items-center gap-3 bg-white px-5 py-3 rounded-xl border border-papyrus-300 hover:border-nile-600 transition card-hover">
+        <span class="text-xl">←</span>
+        <div class="text-right">
+          <span class="text-[11px] text-slate-400 block font-bold">المحاضرة السابقة</span>
+          <span class="text-sm font-black text-slate-800">عصر الانتقال الأول والثورة الاجتماعية (المحاضرة ٦)</span>
+        </div>
+      </a>
+
+      <a href="index.html" class="flex items-center gap-2 bg-nile-700 text-white px-6 py-3 rounded-xl font-bold text-sm shadow hover:bg-nile-800 transition">
+        <span>📖 فهرس محاضرات التاريخ</span>
+        <span>↑</span>
+      </a>
+
+      <a href="index.html#exam-guide" class="flex items-center gap-2 bg-rose-50 text-rose-900 border border-rose-200 px-5 py-3 rounded-xl font-bold text-xs hover:bg-rose-100 transition">
+        <span>📝 خريطة الامتحان والمقالي</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-papyrus-200 border-t-2 border-amber-600 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-8 flex flex-col items-center justify-center gap-4 text-center">
+      <div class="flex flex-col items-center justify-center gap-1" aria-label="فارس محمد — Fares Mohamed">
+        <b class="text-lg font-bold text-white tracking-wide">فارس محمد</b>
+        <small class="text-xs text-amber-400 font-serif tracking-[2.5px] uppercase" lang="en" dir="ltr">Fares Mohamed</small>
+      </div>
+      <div class="text-xs text-slate-400 flex flex-wrap items-center justify-center gap-3 border-t border-slate-800 pt-4 w-full">
+        <span>منصة سياحة 2026</span>
+        <span>•</span>
+        <span>تاريخ وحضارة مصر القديمة — المرجع الأكاديمي لطلبة وخريجي الإرشاد السياحي</span>
+        <span>•</span>
+        <span class="text-slate-500 font-serif" dir="ltr">ROOTED IN EGYPT • MADE FOR YOU</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const quizData = [
+      {
+        q: "على يد من تحقق التوحيد مجدداً لمصر في بداية عصر الدولة الوسطى بعد القضاء على البيت الإهناسي؟",
+        options: ["إنتف الأول", "منتوحتب الثاني", "أمنمحات الأول", "سنوسرت الثالث"],
+        correct: 1,
+        explanation: "تحقق التوحيد مجدداً على يد الملك منتوحتب الثاني (حاكم البيت الطيبي) بعدما قضى على البيت الإهناسي في الشمال."
+      },
+      {
+        q: "من هو الملك الذي يُعد المؤسس الفعلي للأسرة الحادية عشرة وتجرأ على ارتداء التاج المزدوج؟",
+        options: ["منتوحتب الأول (الأب)", "إنتف الأول", "إنتف الثاني", "إنتف الثالث"],
+        correct: 1,
+        explanation: "يُعد الملك إنتف الأول المؤسس الفعلي للأسرة الحادية عشرة، وقد اتخذ الألقاب الملكية وارتدى تاج مصر العليا والسفلى (التاج المزدوج)."
+      },
+      {
+        q: "تُنسب إلى الملك إنتف الثاني اللوحة الشهيرة الموجودة بالمتحف المصري بالتحرير والتي تمثله واقفاً وبجواره:",
+        options: ["أسود محاربة", "خمسة من الكلاب", "فرس النهر", "صقران ملكيان"],
+        correct: 1,
+        explanation: "تُنسب للملك إنتف الثاني اللوحة الشهيرة بالمتحف المصري بالتحرير التي تمثله واقفاً وبجواره خمسة من الكلاب، كما أنشأ معبداً للمعبود مونتو."
+      },
+      {
+        q: "أين شيّد الملك منتوحتب الثاني معبده الجنائزي المبتكر الذي تأثر به لاحقاً مهندسو معبد حتشبسوت؟",
+        options: ["سقارة", "الدير البحري بغرب الأقصر", "دهشور", "اللشت"],
+        correct: 1,
+        explanation: "اختار منتوحتب الثاني مكاناً حصيناً بالدير البحري في الضفة الغربية للأقصر لتشييد معبده الجنائزي إلى الجنوب من معبد الملكة حتشبسوت."
+      },
+      {
+        q: "ما اسم النص الأدبي السياسي الذي كُتب بإيعاز من أمنمحات الأول لتثبيت شرعيته والتبشير بالمخلّص «أميني»؟",
+        options: ["قصة سنوحي", "نبوءة نفرتي (نفر رحو)", "قصة الملاح الناجي", "تعاليم بتاح حتب"],
+        correct: 1,
+        explanation: "نبوءة نفرتي (أو نفر رحو) هي نص أدبي سياسي تدور أحداثه افتراضياً في عصر الملك سنفرو للتبشير بمخلّص من الجنوب يُدعى «أميني» (أمنمحات الأول)."
+      },
+      {
+        q: "ما هي العاصمة الجديدة التي أسسها الملك أمنمحات الأول في موقع يتوسط مصر العليا والسفلى؟",
+        options: ["طيبة (واست)", "إهناسيا", "اللشت (إثت تاوي)", "منف"],
+        correct: 2,
+        explanation: "نقل أمنمحات الأول مقر حكمه إلى منطقة «اللشت» وأطلق عليها اسم «إثت تاوي» أي «القابضة على الأرضين»."
+      },
+      {
+        q: "أيٌّ من ملوك الأسرة الثانية عشرة بنى «المقصورة البيضاء» في الكرنك ووصل جنوده إلى الجندل الثاني بالنوبة؟",
+        options: ["سنوسرت الأول", "أمنمحات الثاني", "سنوسرت الثاني", "أمنمحات الرابع"],
+        correct: 0,
+        explanation: "سنوسرت الأول هو الذي بنى المقصورة البيضاء بالكرنك لاستراحة مركب آمون، وأقام مسلة أبجيج بالفيوم، ومد نفوذه حتى الجندل الثاني."
+      },
+      {
+        q: "من هو الملك الذي ألغى منصب «حاكم الإقليم» الوراثي، وأنشأ قلعتي سمنة وقمنة، وحفر قناة سيزوستريس؟",
+        options: ["سنوسرت الثاني", "سنوسرت الثالث", "أمنمحات الثالث", "منتوحتب الثاني"],
+        correct: 1,
+        explanation: "قام الملك سنوسرت الثالث بإلغاء منصب حاكم الإقليم الوراثي، وبنى قلعتي سمنة وقمنة بالنوبة، وحفر قناة سيزوستريس التي ربطت النيل بالبحر الأحمر."
+      },
+      {
+        q: "لماذا يُعد الملك أمنمحات الثالث «المهندس الحقيقي لنهضة إقليم الفيوم»؟",
+        options: ["لأنه نقل العاصمة إلى اللاهون", "لأنه أنشأ سد اللاهون لتنظيم المياه إلى بحيرة موريس ومعبد مدينة ماضي وهرم هوارة", "لأنه حفر قناة سيزوستريس", "لأنه بنى الهرم الأبيض بدهشور"],
+        correct: 1,
+        explanation: "أقام أمنمحات الثالث سد اللاهون عند مدخل الفيوم لتنظيم تدفق مياه الفيضان إلى بحيرة موريس (قارون)، وكرّس معبد مدينة ماضي، وبنى هرمه بهوارة."
+      },
+      {
+        q: "من هي آخر حكام الأسرة الثانية عشرة وتُعد أول امرأة تحكم مصر رسمياً بألقاب ملكية كاملة؟",
+        options: ["حتشبسوت", "نفرو", "سوبك نفرو", "ني ماعت حب"],
+        correct: 2,
+        explanation: "الملكة سوبك نفرو هي آخر حكام الأسرة الثانية عشرة وأول امرأة تحكم مصر رسمياً بألقاب ملكية كاملة، وبوفاتها دون وريث بدأت مرحلة عصر الانتقال الثاني."
+      }
+    ];
+
+    let userAnswers = {};
+
+    function renderQuiz() {
+      const container = document.getElementById('quizContainer');
+      container.innerHTML = quizData.map((item, idx) => `
+        <div class="p-5 rounded-2xl bg-papyrus-50 border border-papyrus-200 space-y-3" id="q-box-${idx}">
+          <div class="font-bold text-sm sm:text-base text-slate-900">
+            <span class="text-teal-700 ml-1">س${idx + 1}:</span> ${item.q}
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+            ${item.options.map((opt, oIdx) => `
+              <button onclick="handleAnswer(${idx}, ${oIdx})"
+                      id="opt-${idx}-${oIdx}"
+                      class="text-right p-3 rounded-xl border border-papyrus-300 bg-white hover:bg-papyrus-100 text-xs sm:text-sm font-semibold transition-colors flex items-center justify-between gap-2">
+                <span>${opt}</span>
+                <span class="text-slate-300 text-xs select-none">⚪</span>
+              </button>
+            `).join('')}
+          </div>
+          <div id="exp-${idx}" class="hidden p-3 rounded-xl bg-amber-50 border border-amber-200 text-xs text-amber-900 leading-relaxed font-medium"></div>
+        </div>
+      `).join('');
+    }
+
+    function handleAnswer(qIdx, optIdx) {
+      userAnswers[qIdx] = optIdx;
+      const q = quizData[qIdx];
+      const isCorrect = optIdx === q.correct;
+
+      for (let i = 0; i < q.options.length; i++) {
+        const btn = document.getElementById(`opt-${qIdx}-${i}`);
+        btn.disabled = true;
+        btn.classList.remove('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'bg-rose-100', 'border-rose-500', 'text-rose-950', 'bg-white');
+
+        if (i === q.correct) {
+          btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-950', 'font-bold');
+          btn.querySelector('span:last-child').textContent = '✅';
+        } else if (i === optIdx && !isCorrect) {
+          btn.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-950');
+          btn.querySelector('span:last-child').textContent = '❌';
+        } else {
+          btn.classList.add('opacity-50');
+        }
+      }
+
+      const exp = document.getElementById(`exp-${qIdx}`);
+      exp.classList.remove('hidden');
+      exp.innerHTML = `<strong>${isCorrect ? 'إجابة صحيحة! 🎉' : 'إجابة خاطئة. 💡'}</strong> ${q.explanation}`;
+      updateScore();
+    }
+
+    function updateScore() {
+      let score = 0;
+      const total = quizData.length;
+      const answered = Object.keys(userAnswers).length;
+      for (let i = 0; i < total; i++) {
+        if (userAnswers[i] === quizData[i].correct) score++;
+      }
+      const badge = document.getElementById('quizScore');
+      badge.textContent = `النتيجة: ${score} من ${total} (أجبت عن ${answered})`;
+      if (answered === total) {
+        badge.className = score >= 8
+          ? 'text-xs font-black bg-emerald-600 text-white px-3.5 py-1.5 rounded-full shadow'
+          : 'text-xs font-black bg-amber-600 text-white px-3.5 py-1.5 rounded-full shadow';
+        if (score >= 8) badge.textContent = `ممتاز! أحسنت: ${score} من ${total} 🎉`;
+      }
+    }
+
+    function resetQuiz() {
+      userAnswers = {};
+      renderQuiz();
+      const badge = document.getElementById('quizScore');
+      badge.className = 'text-xs font-black bg-nile-100 text-nile-800 px-3.5 py-1.5 rounded-full border border-nile-300';
+      badge.textContent = 'النتيجة: لم تبدأ بعد';
+    }
+
+    document.addEventListener('DOMContentLoaded', renderQuiz);
+  </script>
+  <script src="../assets/course-ui.js" defer></script>
+</body>
+</html>
