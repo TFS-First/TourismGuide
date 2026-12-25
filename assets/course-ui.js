@@ -18,6 +18,7 @@
     'history/lecture-04',
     'history/lecture-05',
     'history/lecture-06',
+    'history/lecture-07',
     'islamic-history/lecture-01',
     'islamic-history/lecture-02',
     'islamic-history/lecture-03',
