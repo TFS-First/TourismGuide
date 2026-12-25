@@ -200,16 +200,10 @@
           <p class="text-slate-600 text-xs leading-relaxed">يغطي مختلف موضوعات المقرر الدراسي (يشمل المحاضرات من ١ إلى ٧).</p>
         </div>
 
-        <a href="#research-essay" onclick="const d=document.getElementById('research-essay'); if(d){d.open=true;}" class="bg-white rounded-2xl p-4 border-2 border-amber-300 hover:border-amber-500 hover:shadow-md transition shadow-sm space-y-2 flex flex-col justify-between group cursor-pointer text-right">
-          <div class="space-y-1.5">
-            <span class="inline-block bg-amber-100 text-amber-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">السؤال الثاني (مقالي إجباري)</span>
-            <h3 class="font-black text-slate-900 group-hover:text-teal-700 transition">الموضوع البحثي</h3>
-            <p class="text-slate-600 text-xs leading-relaxed">سؤال مقالي إجباري: كتابة مقال مختصر <strong>١٠ سطور كحد أدنى</strong> عن الموضوع البحثي المكلف به الطالب.</p>
-          </div>
-          <span class="inline-flex items-center gap-1.5 text-[11px] font-extrabold text-amber-800 group-hover:text-teal-700 transition pt-1">
-            <span>اضغط لفتح ومذاكرة الموضوع البحثي</span>
-            <span aria-hidden="true">↓</span>
-          </span>
+        <a href="#research-essay" onclick="event.preventDefault(); const el=document.getElementById('research-essay'); if(el){ const willShow=el.classList.contains('hidden'); el.classList.toggle('hidden'); if(willShow){ el.open=true; el.scrollIntoView({behavior:'smooth', block:'start'}); } }" class="bg-white rounded-2xl p-4 border border-amber-200 shadow-sm space-y-1.5 block text-right cursor-pointer">
+          <span class="inline-block bg-amber-100 text-amber-950 font-extrabold px-2.5 py-0.5 rounded-full text-[11px]">السؤال الثاني (مقالي إجباري)</span>
+          <h3 class="font-black text-slate-900">الموضوع البحثي</h3>
+          <p class="text-slate-600 text-xs leading-relaxed">سؤال مقالي إجباري: كتابة مقال مختصر <strong>١٠ سطور كحد أدنى</strong> عن الموضوع البحثي المكلف به الطالب.</p>
         </a>
 
         <div class="bg-rose-50/80 rounded-2xl p-4 border-2 border-rose-300 shadow-sm space-y-1.5">
@@ -219,8 +213,8 @@
         </div>
       </div>
 
-      <!-- Structured Research Essay Study Guide -->
-      <details id="research-essay" class="course-fold border border-amber-300 bg-white/95 scroll-mt-28" open>
+      <!-- Structured Research Essay Study Guide (hidden until Question 2 card is clicked) -->
+      <details id="research-essay" class="hidden course-fold border border-amber-300 bg-white/95 scroll-mt-28" ontoggle="if(!this.open){this.classList.add('hidden');}">
         <summary dir="rtl">
           <span class="flex flex-wrap items-center gap-2">
             <span aria-hidden="true">📜</span>
